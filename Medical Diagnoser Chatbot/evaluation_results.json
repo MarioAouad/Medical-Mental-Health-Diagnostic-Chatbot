@@ -1,0 +1,154 @@
+{
+  "mental_vs_physical": {
+    "accuracy": 0.9546599496221663,
+    "precision": 0.9584295612009237,
+    "recall": 0.9546599496221663,
+    "f1_score": 0.9545665511650825,
+    "classification_report": {
+      "MENTAL": {
+        "precision": 0.9168591224018475,
+        "recall": 1.0,
+        "f1-score": 0.9566265060240964,
+        "support": 397.0
+      },
+      "PHYSICAL": {
+        "precision": 1.0,
+        "recall": 0.9093198992443325,
+        "f1-score": 0.9525065963060686,
+        "support": 397.0
+      },
+      "accuracy": 0.9546599496221663,
+      "macro avg": {
+        "precision": 0.9584295612009237,
+        "recall": 0.9546599496221663,
+        "f1-score": 0.9545665511650825,
+        "support": 794.0
+      },
+      "weighted avg": {
+        "precision": 0.9584295612009237,
+        "recall": 0.9546599496221663,
+        "f1-score": 0.9545665511650825,
+        "support": 794.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        397,
+        0
+      ],
+      [
+        36,
+        361
+      ]
+    ],
+    "class_labels": [
+      "MENTAL",
+      "PHYSICAL"
+    ],
+    "num_samples": 794
+  },
+  "mental_subtype": {
+    "accuracy": 0.8618705035971223,
+    "precision": 0.8996448541155232,
+    "recall": 0.8618705035971223,
+    "f1_score": 0.8686940243878489,
+    "classification_report": {
+      "ADHD": {
+        "precision": 0.9105691056910569,
+        "recall": 0.7943262411347518,
+        "f1-score": 0.8484848484848485,
+        "support": 141.0
+      },
+      "ASPERGERS": {
+        "precision": 0.9652173913043478,
+        "recall": 0.8345864661654135,
+        "f1-score": 0.8951612903225806,
+        "support": 133.0
+      },
+      "DEPRESSION": {
+        "precision": 0.6273584905660378,
+        "recall": 0.9851851851851852,
+        "f1-score": 0.7665706051873199,
+        "support": 135.0
+      },
+      "OCD": {
+        "precision": 0.9854014598540146,
+        "recall": 0.8940397350993378,
+        "f1-score": 0.9375,
+        "support": 151.0
+      },
+      "PTSD": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 135.0
+      },
+      "accuracy": 0.8618705035971223,
+      "macro avg": {
+        "precision": 0.8977092894830914,
+        "recall": 0.8616275255169377,
+        "f1-score": 0.8673211265767276,
+        "support": 695.0
+      },
+      "weighted avg": {
+        "precision": 0.8996448541155232,
+        "recall": 0.8618705035971223,
+        "f1-score": 0.8686940243878489,
+        "support": 695.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        112,
+        4,
+        25,
+        0,
+        0
+      ],
+      [
+        6,
+        111,
+        15,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        133,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        15,
+        135,
+        0
+      ],
+      [
+        2,
+        0,
+        24,
+        1,
+        108
+      ]
+    ],
+    "class_labels": [
+      "ADHD",
+      "ASPERGERS",
+      "DEPRESSION",
+      "OCD",
+      "PTSD"
+    ],
+    "num_samples": 695,
+    "unknown_predictions": 305
+  },
+  "disease_matching": {
+    "top1_accuracy": 0.08,
+    "top3_accuracy": 0.18,
+    "num_test_cases": 100,
+    "top1_correct": 8,
+    "top3_correct": 18
+  }
+}

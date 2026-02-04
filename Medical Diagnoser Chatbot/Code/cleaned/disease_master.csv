@@ -1,0 +1,423 @@
+disease_id,disease_name,normalized_name,description,disease_code,contagious,chronic
+1,(Vertigo) Paroymsal Positional Vertigo,(Vertigo) Paroymsal Positional Vertigo,Benign paroxysmal positional vertigo (BPPV) is one of the most common causes of vertigo — the sudden sensation that you're spinning or that the inside of your head is spinning. Benign paroxysmal positional vertigo causes brief episodes of mild to intense dizziness.,,,
+2,AIDS,AIDS,"Acquired immunodeficiency syndrome (AIDS) is a chronic, potentially life-threatening condition caused by the human immunodeficiency virus (HIV). By damaging your immune system, HIV interferes with your body's ability to fight infection and disease.",,,
+3,Abdominal Hernia,Abdominal Hernia,,D087,False,True
+4,Abdominal Injury,Abdominal Injury,,D027,False,False
+5,Abscess,Abscess,,D264,True,False
+6,Abscess Of Nose,Abscess Of Nose,,D165,False,False
+7,Abscess Of The Lung,Abscess Of The Lung,,D011,True,False
+8,Achalasia,Achalasia,,D053,False,True
+9,Acinic Cell Carcinoma,Acinic Cell Carcinoma,,D126,False,True
+10,Acne,Acne,"Acne vulgaris is the formation of comedones, papules, pustules, nodules, and/or cysts as a result of obstruction and inflammation of pilosebaceous units (hair follicles and their accompanying sebaceous gland). Acne develops on the face and upper trunk. It most often affects adolescents.",,,
+11,Actinic Keratosis,Actinic Keratosis,,D243,False,True
+12,Acute Bronchospasm,Acute Bronchospasm,,D326,False,True
+13,Acute Glaucoma,Acute Glaucoma,,D185,False,True
+14,Acute Kidney Injury,Acute Kidney Injury,,D071,True,True
+15,Acute Otitis Media,Acute Otitis Media,,D305,True,False
+16,Acute Pancreatitis,Acute Pancreatitis,,D258,True,True
+17,Acute Sinusitis,Acute Sinusitis,,D341,True,True
+18,Adenoid Cystic Carcinoma,Adenoid Cystic Carcinoma,,D346,False,True
+19,Adrenal Cancer,Adrenal Cancer,,D344,False,True
+20,Alcohol Intoxication,Alcohol Intoxication,,D035,False,True
+21,Alcohol Use Disorder,Alcohol Use Disorder,,D093,False,True
+22,Alcoholic Hepatitis,Alcoholic Hepatitis,"Alcoholic hepatitis is a diseased, inflammatory condition of the liver caused by heavy alcohol consumption over an extended period of time. It's also aggravated by binge drinking and ongoing alcohol use. If you develop this condition, you must stop drinking alcohol",,,
+23,Allergy,Allergy,"An allergy is an immune system response to a foreign substance that's not typically harmful to your body.They can include certain foods, pollen, or pet dander. Your immune system's job is to keep you healthy by fighting harmful pathogens.",,,
+24,Alopecia,Alopecia,,D145,False,True
+25,Amyloidosis,Amyloidosis,,D151,True,False
+26,Anal Fissure,Anal Fissure,,D020,False,False
+27,Anemia,Anemia,,D303,True,False
+28,Anemia Due To Chronic Kidney Disease,Anemia Due To Chronic Kidney Disease,,D329,True,False
+29,Anemia Due To Malignancy,Anemia Due To Malignancy,,D314,True,True
+30,Anemia Of Chronic Disease,Anemia Of Chronic Disease,,D248,True,True
+31,Angle-Closure Glaucoma,Angle-Closure Glaucoma,,D069,False,True
+32,Anorexia Nervosa,Anorexia Nervosa,,D059,False,True
+33,Antihypertensives Poisoning,Antihypertensives Poisoning,,D131,False,False
+34,Antimicrobial Drugs Poisoning,Antimicrobial Drugs Poisoning,,D214,False,False
+35,Anxiety,Anxiety,,D016,False,True
+36,Aplastic Anemia,Aplastic Anemia,,D121,True,True
+37,Arthritis,Arthritis,"Arthritis is the swelling and tenderness of one or more of your joints. The main symptoms of arthritis are joint pain and stiffness, which typically worsen with age. The most common types of arthritis are osteoarthritis and rheumatoid arthritis.",D127,False,True
+38,Asthma,Asthma,"Bronchial asthma is a medical condition which causes the airway path of the lungs to swell and narrow. Due to this swelling, the air path produces excess mucus making it hard to breathe, which results in coughing, short breath, and wheezing. The disease is chronic and interferes with daily working.",D384,True,True
+39,Astigmatism,Astigmatism,,D207,False,False
+40,Atelectasis,Atelectasis,,D058,False,True
+41,Atrial Fibrillation,Atrial Fibrillation,,D383,True,True
+42,Atrophic Vaginitis,Atrophic Vaginitis,,D109,False,True
+43,Attention Deficit Hyperactivity Disorder (Adhd),Attention Deficit Hyperactivity Disorder (Adhd),,D378,False,True
+44,Autism,Autism,,D308,False,True
+45,Avoidant/Restrictive Food Intake Disorder (Arfid),Avoidant/Restrictive Food Intake Disorder (Arfid),,D005,False,True
+46,Balanitis,Balanitis,,D056,False,False
+47,Bell Palsy,Bell Palsy,,D164,False,True
+48,Benign Kidney Cyst,Benign Kidney Cyst,,D317,False,True
+49,Benzodiazepine Use Disorder,Benzodiazepine Use Disorder,,D178,False,True
+50,Binge Eating Disorder,Binge Eating Disorder,,D276,False,True
+51,Bipolar Disorder,Bipolar Disorder,,D360,False,True
+52,Bladder Cancer,Bladder Cancer,,D295,False,True
+53,Bladder Disorder,Bladder Disorder,,D166,False,True
+54,Bone Cancer,Bone Cancer,,D147,True,True
+55,Bone Spur Of The Calcaneus,Bone Spur Of The Calcaneus,,D075,False,True
+56,Breast Cancer,Breast Cancer,,D154,False,True
+57,Bronchitis,Bronchitis,,D055,True,False
+58,Bulimia Nervosa,Bulimia Nervosa,,D311,False,True
+59,Bursitis,Bursitis,,D174,False,True
+60,Cannabis Use Disorder,Cannabis Use Disorder,,D175,False,True
+61,Carbon Monoxide Poisoning,Carbon Monoxide Poisoning,,D211,False,True
+62,Carpal Tunnel Syndrome,Carpal Tunnel Syndrome,,D107,False,False
+63,Cat Scratch Disease,Cat Scratch Disease,,D118,True,False
+64,Cellulitis,Cellulitis,,D019,False,False
+65,Cervical Spondylosis,Cervical Spondylosis,"Cervical spondylosis is a general term for age-related wear and tear affecting the spinal disks in your neck. As the disks dehydrate and shrink, signs of osteoarthritis develop, including bony projections along the edges of bones (bone spurs).",,,
+66,Chagas Disease,Chagas Disease,,D298,True,True
+67,Chalazion,Chalazion,,D392,False,False
+68,Chancroid,Chancroid,,D268,False,False
+69,Chickenpox,Chickenpox,"Chickenpox is a highly contagious disease caused by the varicella-zoster virus (VZV). It can cause an itchy, blister-like rash. The rash first appears on the chest, back, and face, and then spreads over the entire body, causing between 250 and 500 itchy blisters.",,,
+70,Choledocholithiasis,Choledocholithiasis,,D244,False,True
+71,Cholesteatoma,Cholesteatoma,,D048,False,False
+72,Chorioretinitis,Chorioretinitis,,D062,False,True
+73,Chronic Cholestasis,Chronic Cholestasis,"Chronic cholestatic diseases, whether occurring in infancy, childhood or adulthood, are characterized by defective bile acid transport from the liver to the intestine, which is caused by primary damage to the biliary epithelium in most cases",,,
+74,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,,D271,True,True
+75,Chronic Glaucoma,Chronic Glaucoma,,D273,False,True
+76,Chronic Headache,Chronic Headache,,D070,False,True
+77,Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),,D111,False,True
+78,Chronic Kidney Disease,Chronic Kidney Disease,,D350,True,True
+79,Chronic Knee Pain,Chronic Knee Pain,,D319,False,True
+80,Chronic Migraine,Chronic Migraine,,D358,False,True
+81,Chronic Otitis Media,Chronic Otitis Media,,D137,False,False
+82,Chronic Rheumatic Fever,Chronic Rheumatic Fever,,D325,True,True
+83,Chronic Sinusitis,Chronic Sinusitis,,D223,True,True
+84,Cirrhosis,Cirrhosis,,D103,True,True
+85,Coagulation (Bleeding) Disorder,Coagulation (Bleeding) Disorder,,D201,False,True
+86,Cold Sore,Cold Sore,,D349,False,True
+87,Colonic Polyp,Colonic Polyp,,D183,False,True
+88,Common cold,Common Cold,"The common cold is a viral infection of your nose and throat (upper respiratory tract). It's usually harmless, although it might not feel that way. Many types of viruses can cause a common cold.",D022,True,True
+89,Complex Regional Pain Syndrome,Complex Regional Pain Syndrome,,D015,False,True
+90,Complex Regional Pain Syndrome (Crps),Complex Regional Pain Syndrome (Crps),,D100,False,True
+91,Concussion,Concussion,,D224,False,True
+92,Conductive Hearing Loss,Conductive Hearing Loss,,D218,False,True
+93,Congenital Glaucoma,Congenital Glaucoma,,D004,False,True
+94,Congenital Rubella,Congenital Rubella,,D012,False,False
+95,Conjunctivitis Due To Allergy,Conjunctivitis Due To Allergy,,D200,False,False
+96,Contact Dermatitis,Contact Dermatitis,,D355,False,False
+97,Conversion Disorder,Conversion Disorder,,D227,False,True
+98,Cornea Infection,Cornea Infection,,D009,False,True
+99,Corneal Abrasion,Corneal Abrasion,,D065,False,False
+100,Corneal Disorder,Corneal Disorder,,D105,False,True
+101,Coronary Atherosclerosis,Coronary Atherosclerosis,,D045,True,True
+102,Cranial Nerve Palsy,Cranial Nerve Palsy,,D064,False,True
+103,Crushing Injury,Crushing Injury,,D018,False,True
+104,Cryptococcosis,Cryptococcosis,,D236,True,True
+105,Cryptorchidism,Cryptorchidism,,D084,False,True
+106,Cyst Of The Eyelid,Cyst Of The Eyelid,,D198,False,False
+107,Cystic Fibrosis,Cystic Fibrosis,,D188,True,True
+108,Dengue,Dengue,"an acute infectious disease caused by a flavivirus (species Dengue virus of the genus Flavivirus), transmitted by aedes mosquitoes, and characterized by headache, severe joint pain, and a rash. — called also breakbone fever, dengue fever.",,,
+109,Dengue Fever,Dengue Fever,,D241,True,True
+110,Dental Caries,Dental Caries,,D370,False,False
+111,Dermatitis Due To Sun Exposure,Dermatitis Due To Sun Exposure,,D221,False,False
+112,Diabetes,Diabetes,"Diabetes is a disease that occurs when your blood glucose, also called blood sugar, is too high. Blood glucose is your main source of energy and comes from the food you eat. Insulin, a hormone made by the pancreas, helps glucose from food get into your cells to be used for energy.",,,
+113,Diabetic Kidney Disease,Diabetic Kidney Disease,,D237,True,True
+114,Diabetic Retinopathy,Diabetic Retinopathy,,D120,False,True
+115,Dislocation Of The Ankle,Dislocation Of The Ankle,,D253,False,False
+116,Dislocation Of The Elbow,Dislocation Of The Elbow,,D353,False,True
+117,Dislocation Of The Patella,Dislocation Of The Patella,,D199,False,True
+118,Diverticulosis,Diverticulosis,,D091,False,True
+119,Drug Abuse (Barbiturates),Drug Abuse (Barbiturates),,D123,False,False
+120,Drug Abuse (Cocaine),Drug Abuse (Cocaine),,D366,False,False
+121,Drug Abuse (Methamphetamine),Drug Abuse (Methamphetamine),,D239,False,True
+122,Drug Reaction,Drug Reaction,An adverse drug reaction (ADR) is an injury caused by taking medication. ADRs may occur following a single dose or prolonged administration of a drug or result from the combination of two or more drugs.,D340,True,False
+123,Drug Withdrawal,Drug Withdrawal,,D038,False,True
+124,Dry Skin,Dry Skin,,D092,False,False
+125,Dysthymic Disorder,Dysthymic Disorder,,D280,False,True
+126,Ectopic Pregnancy,Ectopic Pregnancy,,D057,False,True
+127,Eczema,Eczema,,D215,False,False
+128,Edward Syndrome,Edward Syndrome,,D385,False,False
+129,Emphysema,Emphysema,,D167,True,True
+130,Empyema,Empyema,,D086,True,False
+131,Encephalitis,Encephalitis,,D196,True,True
+132,Endometrial Cancer,Endometrial Cancer,,D161,False,True
+133,Endometriosis,Endometriosis,,D162,False,True
+134,Endophthalmitis,Endophthalmitis,,D232,True,True
+135,Ependymoma,Ependymoma,,D290,False,True
+136,Esophageal Cancer,Esophageal Cancer,,D034,False,True
+137,Esophageal Varices,Esophageal Varices,,D220,False,True
+138,Ethylene Glycol Poisoning-1,Ethylene Glycol Poisoning-1,,D281,False,False
+139,Ethylene Glycol Poisoning-2,Ethylene Glycol Poisoning-2,,D076,False,False
+140,Ethylene Glycol Poisoning-3,Ethylene Glycol Poisoning-3,,D152,False,False
+141,Exfoliation Glaucoma,Exfoliation Glaucoma,,D142,False,False
+142,Extrapyramidal Effect Of Drugs,Extrapyramidal Effect Of Drugs,,D168,False,True
+143,Eye Alignment Disorder,Eye Alignment Disorder,,D156,True,True
+144,Fat Embolism,Fat Embolism,,D197,False,True
+145,Female Infertility Of Unknown Cause,Female Infertility Of Unknown Cause,,D170,False,True
+146,Fetal Alcohol Syndrome,Fetal Alcohol Syndrome,,D039,False,True
+147,Fibromyalgia,Fibromyalgia,,D337,True,True
+148,Flat Feet,Flat Feet,,D210,True,True
+149,Food Allergy,Food Allergy,,D023,False,False
+150,Foreign Body In The Gastrointestinal Tract,Foreign Body In The Gastrointestinal Tract,,D044,True,True
+151,Foreign Body In The Throat,Foreign Body In The Throat,,D375,False,False
+152,Fracture,Fracture,,D306,False,False
+153,Fracture Of The Arm,Fracture Of The Arm,,D296,False,True
+154,Fracture Of The Neck,Fracture Of The Neck,,D042,False,False
+155,Fracture Of The Patella,Fracture Of The Patella,,D347,False,True
+156,Fracture Of The Rib,Fracture Of The Rib,,D153,False,True
+157,Fracture Of The Shoulder,Fracture Of The Shoulder,,D194,False,True
+158,Fungal Infection,Fungal Infection,"In humans, fungal infections occur when an invading fungus takes over an area of the body and is too much for the immune system to handle. Fungi can live in the air, soil, water, and plants. There are also some fungi that live naturally in the human body. Like many microbes, there are helpful fungi and harmful fungi.",,,
+159,Fungal Infection Of The Skin,Fungal Infection Of The Skin,,D269,False,True
+160,GERD,GERD,"Gastroesophageal reflux disease, or GERD, is a digestive disorder that affects the lower esophageal sphincter (LES), the ring of muscle between the esophagus and stomach. Many people, including pregnant women, suffer from heartburn or acid indigestion caused by GERD.",,,
+161,Gastroenteritis,Gastroenteritis,"Gastroenteritis is an inflammation of the digestive tract, particularly the stomach, and large and small intestines. Viral and bacterial gastroenteritis are intestinal infections associated with symptoms of diarrhea , abdominal cramps, nausea , and vomiting .",,,
+162,Gastroenteritis (Stomach Flu),Gastroenteritis (Stomach Flu),,D101,True,True
+163,Gastroesophageal Reflux Disease (GERD),Gastroesophageal Reflux Disease (GERD),,D017,False,True
+164,Gastrointestinal Hemorrhage,Gastrointestinal Hemorrhage,,D252,False,True
+165,Gastroparesis,Gastroparesis,,D267,False,True
+166,Gestational Cholestasis,Gestational Cholestasis,,D001,False,False
+167,Gestational Diabetes,Gestational Diabetes,,D037,False,True
+168,Gestational Hypertension,Gestational Hypertension,,D364,False,True
+169,Glucocorticoid Deficiency,Glucocorticoid Deficiency,,D206,True,True
+170,Goiter,Goiter,,D351,False,True
+171,Gonorrhea,Gonorrhea,,D222,False,True
+172,Gout,Gout,,D367,False,True
+173,Gum Disease,Gum Disease,,D259,False,True
+174,Hallucinogen Use Disorder,Hallucinogen Use Disorder,,D289,False,True
+175,Hashimoto Thyroiditis,Hashimoto Thyroiditis,,D082,True,True
+176,Head And Neck Cancer,Head And Neck Cancer,,D245,True,True
+177,Headache After Lumbar Puncture,Headache After Lumbar Puncture,,D209,False,False
+178,Heart Block,Heart Block,,D176,True,True
+179,Hemarthrosis,Hemarthrosis,,D088,False,False
+180,Hemolytic Anemia,Hemolytic Anemia,,D177,True,True
+181,Hemophilia,Hemophilia,,D356,False,True
+182,Hemorrhoids,Hemorrhoids,"Hemorrhoids, also spelled haemorrhoids, are vascular structures in the anal canal. In their ... Other names, Haemorrhoids, piles, hemorrhoidal disease .",D173,False,False
+183,Hepatic Encephalopathy,Hepatic Encephalopathy,,D139,False,True
+184,Hepatitis A,Hepatitis A,Hepatitis A is a highly contagious liver infection caused by the hepatitis A virus. The virus is one of several types of hepatitis viruses that cause inflammation and affect your liver's ability to function.,,,
+185,Hepatitis B,Hepatitis B,"Hepatitis B is an infection of your liver. It can cause scarring of the organ, liver failure, and cancer. It can be fatal if it isn't treated. It's spread when people come in contact with the blood, open sores, or body fluids of someone who has the hepatitis B virus.",,,
+186,Hepatitis C,Hepatitis C,"Inflammation of the liver due to the hepatitis C virus (HCV), which is usually spread via blood transfusion (rare), hemodialysis, and needle sticks. The damage hepatitis C does to the liver can lead to cirrhosis and its complications as well as cancer.",,,
+187,Hepatitis D,Hepatitis D,"Hepatitis D, also known as the hepatitis delta virus, is an infection that causes the liver to become inflamed. This swelling can impair liver function and cause long-term liver problems, including liver scarring and cancer. The condition is caused by the hepatitis D virus (HDV).",,,
+188,Hepatitis Due To A Toxin,Hepatitis Due To A Toxin,,D374,True,False
+189,Hepatitis E,Hepatitis E,A rare form of liver inflammation caused by infection with the hepatitis E virus (HEV). It is transmitted via food or drink handled by an infected person or through infected water supplies in areas where fecal matter may get into the water. Hepatitis E does not cause chronic liver disease.,,,
+190,Herpangina,Herpangina,,D226,True,False
+191,Hiatal Hernia,Hiatal Hernia,,D066,False,True
+192,Hirschsprung Disease,Hirschsprung Disease,,D229,False,True
+193,Hirsutism,Hirsutism,,D028,False,True
+194,Huntington Disease,Huntington Disease,,D287,False,True
+195,Hydrocele Of The Testicle,Hydrocele Of The Testicle,,D160,False,False
+196,Hydrocephalus,Hydrocephalus,,D135,False,True
+197,Hydronephrosis,Hydronephrosis,,D163,False,True
+198,Hypercalcemia,Hypercalcemia,,D338,True,True
+199,Hypercholesterolemia,Hypercholesterolemia,,D277,False,True
+200,Hyperemesis Gravidarum,Hyperemesis Gravidarum,,D119,False,True
+201,Hypergammaglobulinemia,Hypergammaglobulinemia,,D060,False,True
+202,Hyperhidrosis,Hyperhidrosis,,D315,False,True
+203,Hyperkalemia,Hyperkalemia,,D359,True,True
+204,Hyperopia,Hyperopia,,D390,False,False
+205,Hyperosmotic Hyperketotic State,Hyperosmotic Hyperketotic State,,D025,True,True
+206,Hypertension,Hypertension,"Hypertension (HTN or HT), also known as high blood pressure (HBP), is a long-term medical condition in which the blood pressure in the arteries is persistently elevated. High blood pressure typically does not cause symptoms.",D388,False,True
+207,Hypertensive Heart Disease,Hypertensive Heart Disease,,D046,True,True
+208,Hyperthyroidism,Hyperthyroidism,"Hyperthyroidism (overactive thyroid) occurs when your thyroid gland produces too much of the hormone thyroxine. Hyperthyroidism can accelerate your body's metabolism, causing unintentional weight loss and a rapid or irregular heartbeat.",,,
+209,Hypertrophic Obstructive Cardiomyopathy (Hocm),Hypertrophic Obstructive Cardiomyopathy (Hocm),,D149,True,True
+210,Hypocalcemia,Hypocalcemia,,D393,False,False
+211,Hypoglycemia,Hypoglycemia,Hypoglycemia is a condition in which your blood sugar (glucose) level is lower than normal. Glucose is your body's main energy source. Hypoglycemia is often related to diabetes treatment. But other drugs and a variety of conditions — many rare — can cause low blood sugar in people who don't have diabetes.,D186,False,True
+212,Hypospadias,Hypospadias,,D051,False,True
+213,Hypothyroidism,Hypothyroidism,"Hypothyroidism, also called underactive thyroid or low thyroid, is a disorder of the endocrine system in which the thyroid gland does not produce enough thyroid hormone.",D132,True,True
+214,Idiopathic Absence Of Menstruation,Idiopathic Absence Of Menstruation,,D202,False,True
+215,Idiopathic Nonmenstrual Bleeding,Idiopathic Nonmenstrual Bleeding,,D333,False,True
+216,Impetigo,Impetigo,"Impetigo (im-puh-TIE-go) is a common and highly contagious skin infection that mainly affects infants and children. Impetigo usually appears as red sores on the face, especially around a child's nose and mouth, and on hands and feet. The sores burst and develop honey-colored crusts.",,,
+217,Impulse Control Disorder,Impulse Control Disorder,,D282,False,True
+218,Indigestion,Indigestion,,D184,False,True
+219,Induced Abortion,Induced Abortion,,D078,True,True
+220,Infection Of Open Wound,Infection Of Open Wound,,D302,True,True
+221,Influenza (Flu),Influenza (Flu),,D117,True,True
+222,Injury To Internal Organ,Injury To Internal Organ,,D002,False,False
+223,Injury To The Finger,Injury To The Finger,,D323,False,True
+224,Injury To The Leg,Injury To The Leg,,D285,False,True
+225,Insect Bites,Insect Bites,,D014,False,False
+226,Insulin Overdose,Insulin Overdose,,D189,False,True
+227,Intertrigo,Intertrigo,,D013,False,False
+228,Intestinal Malabsorption,Intestinal Malabsorption,,D217,True,True
+229,Intracerebral hemorrhage,Intracerebral Hemorrhage,"Intracerebral hemorrhage (ICH) is when blood suddenly bursts into brain tissue, causing damage to your brain. Symptoms usually appear suddenly during ICH. They include headache, weakness, confusion, and paralysis, particularly on one side of your body.",,,
+230,Intracranial Abscess,Intracranial Abscess,,D345,True,False
+231,Intracranial Hemorrhage,Intracranial Hemorrhage,,D283,False,True
+232,Ischemia Of The Bowel,Ischemia Of The Bowel,,D159,True,True
+233,Jaundice,Jaundice,"Yellow staining of the skin and sclerae (the whites of the eyes) by abnormally high blood levels of the bile pigment bilirubin. The yellowing extends to other tissues and body fluids. Jaundice was once called the ""morbus regius"" (the regal disease) in the belief that only the touch of a king could cure it",,,
+234,Juvenile Rheumatoid Arthritis,Juvenile Rheumatoid Arthritis,,D050,True,True
+235,Kidney Failure,Kidney Failure,,D297,True,True
+236,Kidney Stone,Kidney Stone,,D114,False,True
+237,Labyrinthitis,Labyrinthitis,,D279,False,True
+238,Lateral Epicondylitis (Tennis Elbow),Lateral Epicondylitis (Tennis Elbow),,D377,False,True
+239,Lead Poisoning,Lead Poisoning,,D242,True,True
+240,Leishmaniasis,Leishmaniasis,,D191,True,True
+241,Leukemia,Leukemia,,D299,True,True
+242,Lice,Lice,,D261,False,True
+243,Liver Cancer,Liver Cancer,,D391,True,True
+244,Low-Tension Glaucoma,Low-Tension Glaucoma,,D208,False,True
+245,Ludwig'S Angina,Ludwig'S Angina,,D235,True,False
+246,Lung Contusion,Lung Contusion,,D104,True,True
+247,Lupus,Lupus,,D250,True,True
+248,Lymphedema,Lymphedema,,D228,False,True
+249,Lymphoma,Lymphoma,,D291,True,True
+250,Macular Degeneration,Macular Degeneration,,D108,False,True
+251,Magnesium Deficiency,Magnesium Deficiency,,D193,True,True
+252,Malaria,Malaria,An infectious disease caused by protozoan parasites from the Plasmodium family that can be transmitted by the bite of the Anopheles mosquito or by a contaminated needle or transfusion. Falciparum malaria is the most deadly type.,,,
+253,Marijuana Abuse,Marijuana Abuse,,D136,False,True
+254,Mastoiditis,Mastoiditis,,D125,True,True
+255,Meniere Disease,Meniere Disease,,D157,False,True
+256,Migraine,Migraine,"A migraine can cause severe throbbing pain or a pulsing sensation, usually on one side of the head. It's often accompanied by nausea, vomiting, and extreme sensitivity to light and sound. Migraine attacks can last for hours to days, and the pain can be so severe that it interferes with your daily activities.",D203,False,True
+257,Mitral Valve Disease,Mitral Valve Disease,,D179,True,True
+258,Mittelschmerz,Mittelschmerz,,D008,False,True
+259,Mononucleosis,Mononucleosis,,D288,True,False
+260,Mucocele,Mucocele,,D085,False,False
+261,Mucoepidermoid Carcinoma,Mucoepidermoid Carcinoma,,D106,False,True
+262,Mumps,Mumps,,D047,True,False
+263,Muscle Spasm,Muscle Spasm,,D090,False,True
+264,Muscular Dystrophy,Muscular Dystrophy,,D094,False,True
+265,Myasthenia Gravis,Myasthenia Gravis,,D098,True,True
+266,Myelodysplastic Syndrome,Myelodysplastic Syndrome,,D233,True,True
+267,Myocardial infarction,Myocardial Infarction,"The death of heart muscle due to the loss of blood supply. The loss of blood supply is usually caused by a complete blockage of a coronary artery, one of the arteries that supplies blood to the heart muscle.",,,
+268,Myoclonus,Myoclonus,,D043,False,True
+269,Myofascial Pain Syndrome,Myofascial Pain Syndrome,,D334,False,True
+270,Myopia,Myopia,,D010,False,False
+271,Myositis,Myositis,,D265,False,True
+272,Narcolepsy,Narcolepsy,,D368,False,True
+273,Neonatal Jaundice,Neonatal Jaundice,,D251,False,True
+274,Neuralgia,Neuralgia,,D029,False,True
+275,Neuromyelitis Optica,Neuromyelitis Optica,,D155,False,True
+276,Neuropathic Pain,Neuropathic Pain,,D021,False,True
+277,Nonalcoholic Liver Disease (Nash),Nonalcoholic Liver Disease (Nash),,D150,True,True
+278,Normal Pressure Hydrocephalus,Normal Pressure Hydrocephalus,,D113,False,True
+279,Normal-Tension Glaucoma,Normal-Tension Glaucoma,,D293,False,True
+280,Nose Disorder,Nose Disorder,,D141,True,True
+281,Obesity,Obesity,,D387,False,True
+282,Ocular Hypertension,Ocular Hypertension,,D182,False,False
+283,Omphalitis,Omphalitis,,D332,False,False
+284,Open Wound From Surgical Incision,Open Wound From Surgical Incision,,D357,False,False
+285,Open-Angle Glaucoma,Open-Angle Glaucoma,,D063,False,True
+286,Opioid Use Disorder,Opioid Use Disorder,,D032,False,True
+287,Optic Neuritis,Optic Neuritis,,D343,False,False
+288,Oral Leukoplakia,Oral Leukoplakia,,D133,False,True
+289,Orbital Cellulitis,Orbital Cellulitis,,D212,False,False
+290,Orthorexia Nervosa,Orthorexia Nervosa,,D255,False,True
+291,Osteoarthritis,Osteoarthritis,"Osteoarthritis is the most common form of arthritis, affecting millions of people worldwide. It occurs when the protective cartilage that cushions the ends of your bones wears down over time.",D041,False,True
+292,Osteochondrosis,Osteochondrosis,,D110,False,True
+293,Osteoporosis,Osteoporosis,,D096,False,True
+294,Other Specified Feeding Or Eating Disorder (Osfed),Other Specified Feeding Or Eating Disorder (Osfed),,D328,False,True
+295,Otitis Media,Otitis Media,,D316,True,False
+296,Otosclerosis,Otosclerosis,,D310,False,True
+297,Ovarian Torsion,Ovarian Torsion,,D249,True,True
+298,Overflow Incontinence,Overflow Incontinence,,D026,False,True
+299,Pain After An Operation,Pain After An Operation,,D318,False,True
+300,Panic Attack,Panic Attack,,D260,False,True
+301,Panic Disorder,Panic Disorder,,D033,False,True
+302,Parasitic Infections,Parasitic Infections,,D112,False,True
+303,Parathyroid Adenoma,Parathyroid Adenoma,,D225,True,True
+304,Parkinson Disease,Parkinson Disease,,D083,False,True
+305,Parotid Stones,Parotid Stones,,D052,False,False
+306,Pelvic Organ Prolapse,Pelvic Organ Prolapse,,D381,False,True
+307,Pemphigus,Pemphigus,,D330,False,False
+308,Peptic ulcer disease,Peptic Ulcer Disease,"Peptic ulcer disease (PUD) is a break in the inner lining of the stomach, the first part of the small intestine, or sometimes the lower esophagus. An ulcer in the stomach is called a gastric ulcer, while one in the first part of the intestines is a duodenal ulcer.",,,
+309,Pericarditis,Pericarditis,,D130,True,True
+310,Peritonitis,Peritonitis,,D247,True,False
+311,Peritonsillar Abscess,Peritonsillar Abscess,,D190,True,True
+312,Peyronie Disease,Peyronie Disease,,D373,False,True
+313,Pharyngitis,Pharyngitis,,D129,True,False
+314,Pica,Pica,,D077,False,True
+315,Pigmentary Glaucoma,Pigmentary Glaucoma,,D263,False,False
+316,Pilonidal Cyst,Pilonidal Cyst,,D036,False,True
+317,Pinguecula,Pinguecula,,D116,False,False
+318,Pinworm Infection,Pinworm Infection,,D219,False,True
+319,Pituitary Adenoma,Pituitary Adenoma,,D158,True,True
+320,Pituitary Disorder,Pituitary Disorder,,D115,False,True
+321,Placenta Previa,Placenta Previa,,D257,False,False
+322,Plantar Fasciitis,Plantar Fasciitis,,D362,False,True
+323,Pleomorphic Adenoma,Pleomorphic Adenoma,,D309,False,False
+324,Pneumonia,Pneumonia,"Pneumonia is an infection in one or both lungs. Bacteria, viruses, and fungi cause it. The infection causes inflammation in the air sacs in your lungs, which are called alveoli. The alveoli fill with fluid or pus, making it difficult to breathe.",D216,True,True
+325,Poisoning Due To Analgesics,Poisoning Due To Analgesics,,D312,False,False
+326,Poisoning Due To Antidepressants,Poisoning Due To Antidepressants,,D007,False,True
+327,Polycystic Kidney Disease,Polycystic Kidney Disease,,D049,False,False
+328,Polycystic Ovarian Syndrome,Polycystic Ovarian Syndrome,,D342,False,True
+329,Polycythemia Vera,Polycythemia Vera,,D040,True,True
+330,Polymyalgia Rheumatica,Polymyalgia Rheumatica,,D146,True,False
+331,Postpartum Depression,Postpartum Depression,,D284,True,True
+332,Preeclampsia,Preeclampsia,,D148,False,True
+333,Pregnancy-Induced Hypertension,Pregnancy-Induced Hypertension,,D061,False,True
+334,Pregnancy-Related Back Pain,Pregnancy-Related Back Pain,,D089,False,True
+335,Premature Ventricular Contractions (Pvcs),Premature Ventricular Contractions (Pvcs),,D234,False,True
+336,Premenstrual Tension Syndrome,Premenstrual Tension Syndrome,,D238,False,True
+337,Presbycusis,Presbycusis,,D031,False,False
+338,Priapism,Priapism,,D363,False,True
+339,Primary Insomnia,Primary Insomnia,,D124,False,True
+340,Protein Deficiency,Protein Deficiency,,D143,True,False
+341,Pseudohypoparathyroidism,Pseudohypoparathyroidism,,D313,False,True
+342,Psoriasis,Psoriasis,"Psoriasis is a common skin disorder that forms thick, red, bumpy patches covered with silvery scales. They can pop up anywhere, but most appear on the scalp, elbows, knees, and lower back. Psoriasis can't be passed from person to person. It does sometimes happen in members of the same family.",D301,False,True
+343,Pterygium,Pterygium,,D138,False,False
+344,Pulmonary Congestion,Pulmonary Congestion,,D192,True,True
+345,Pulmonary Eosinophilia,Pulmonary Eosinophilia,,D213,True,True
+346,Pulmonary Fibrosis,Pulmonary Fibrosis,,D024,True,True
+347,Pulmonic Valve Disease,Pulmonic Valve Disease,,D380,True,True
+348,Pyelonephritis,Pyelonephritis,,D365,True,True
+349,Pyloric Stenosis,Pyloric Stenosis,,D262,False,False
+350,Rabies,Rabies,,D354,True,True
+351,Recurrent Salivary Stones,Recurrent Salivary Stones,,D181,False,False
+352,Restless Leg Syndrome,Restless Leg Syndrome,,D348,False,True
+353,Retinal Detachment,Retinal Detachment,,D324,False,True
+354,Rheumatoid Arthritis,Rheumatoid Arthritis,,D230,True,True
+355,Rotator Cuff Injury,Rotator Cuff Injury,,D336,False,True
+356,Round Ligament Pain,Round Ligament Pain,,D307,False,False
+357,Rumination Disorder,Rumination Disorder,,D054,False,True
+358,Scabies,Scabies,,D003,False,True
+359,Scarlet Fever,Scarlet Fever,,D072,True,False
+360,Sciatica,Sciatica,,D187,False,False
+361,Scleritis,Scleritis,,D102,False,False
+362,Scleroderma,Scleroderma,,D074,False,True
+363,Scurvy,Scurvy,,D321,True,False
+364,Seborrheic Dermatitis,Seborrheic Dermatitis,,D134,False,False
+365,Secondary Glaucoma,Secondary Glaucoma,,D339,False,True
+366,"Sedative, Hypnotic, Or Anxiolytic Use Disorder","Sedative, Hypnotic, Or Anxiolytic Use Disorder",,D382,False,True
+367,Sedatives Poisoning,Sedatives Poisoning,,D361,False,False
+368,Sialolithiasis,Sialolithiasis,,D389,False,False
+369,Sjögren'S Syndrome,Sjögren'S Syndrome,,D246,True,True
+370,Spondylitis,Spondylitis,,D395,True,True
+371,Spondylosis,Spondylosis,,D304,False,True
+372,Stenosis Of The Tear Duct,Stenosis Of The Tear Duct,,D376,False,False
+373,Stimulant Use Disorder,Stimulant Use Disorder,,D270,False,True
+374,Stress Incontinence,Stress Incontinence,,D278,False,False
+375,Stroke,Stroke,,D286,False,True
+376,Subdural Hemorrhage,Subdural Hemorrhage,,D006,False,True
+377,Submandibular Stones,Submandibular Stones,,D369,False,False
+378,Syndrome Of Inappropriate Secretion Of Adh (Siadh),Syndrome Of Inappropriate Secretion Of Adh (Siadh),,D097,False,True
+379,Syphilis,Syphilis,,D331,True,False
+380,Syringomyelia,Syringomyelia,,D171,False,True
+381,Temporomandibular Joint Disorder,Temporomandibular Joint Disorder,,D204,False,True
+382,Tension Headache,Tension Headache,,D079,False,False
+383,Testicular Cancer,Testicular Cancer,,D372,False,True
+384,Thoracic Aortic Aneurysm,Thoracic Aortic Aneurysm,,D073,False,True
+385,Threatened Pregnancy,Threatened Pregnancy,,D272,False,True
+386,Thrombocytopenia,Thrombocytopenia,,D144,False,True
+387,Thrombophlebitis,Thrombophlebitis,,D195,True,True
+388,Thyroid Disease,Thyroid Disease,,D294,True,True
+389,Tietze Syndrome,Tietze Syndrome,,D140,False,True
+390,Torticollis,Torticollis,,D099,False,True
+391,Transient Ischemic Attack,Transient Ischemic Attack,,D292,False,True
+392,Tuberculosis,Tuberculosis,"Tuberculosis (TB) is an infectious disease usually caused by Mycobacterium tuberculosis (MTB) bacteria. Tuberculosis generally affects the lungs, but can also affect other parts of the body. Most infections show no symptoms, in which case it is known as latent tuberculosis.",D080,True,True
+393,Tuberous Sclerosis,Tuberous Sclerosis,,D379,False,True
+394,Turner Syndrome,Turner Syndrome,,D231,False,True
+395,Type 1 Diabetes,Type 1 Diabetes,,D352,False,True
+396,Type 2 Diabetes,Type 2 Diabetes,,D067,True,True
+397,Typhoid fever,Typhoid Fever,"An acute illness characterized by fever caused by infection with the bacterium Salmonella typhi. Typhoid fever has an insidious onset, with fever, headache, constipation, malaise, chills, and muscle pain. Diarrhea is uncommon, and vomiting is not usually severe.",,,
+398,Urethral Valves,Urethral Valves,,D081,False,True
+399,Urge Incontinence,Urge Incontinence,,D240,False,True
+400,Urinary Stones (Kidney Stones),Urinary Stones (Kidney Stones),,D322,False,True
+401,Urinary Tract Infection,Urinary Tract Infection,"Urinary tract infection: An infection of the kidney, ureter, bladder, or urethra. Abbreviated UTI. Not everyone with a UTI has symptoms, but common symptoms include a frequent urge to urinate and pain or burning when urinating.",,,
+402,Urinary Tract Infection (Uti),Urinary Tract Infection (Uti),,D256,False,False
+403,Urticaria (Hives),Urticaria (Hives),,D274,False,False
+404,Uterine Fibroids,Uterine Fibroids,,D068,False,True
+405,Vaginal Cyst,Vaginal Cyst,,D254,False,False
+406,Vaginal Yeast Infection,Vaginal Yeast Infection,,D095,False,True
+407,Varicose Veins,Varicose Veins,"A vein that has enlarged and twisted, often appearing as a bulging, blue blood vessel that is clearly visible through the skin. Varicose veins are most common in older adults, particularly women, and occur especially on the legs.",D180,False,False
+408,Vasculitis,Vasculitis,,D169,True,True
+409,Vesicoureteral Reflux,Vesicoureteral Reflux,,D300,False,False
+410,Viral Warts,Viral Warts,,D394,False,True
+411,Vitamin A Deficiency,Vitamin A Deficiency,,D205,False,False
+412,Vitamin B12 Deficiency,Vitamin B12 Deficiency,,D371,True,True
+413,Vitreous Hemorrhage,Vitreous Hemorrhage,,D275,False,False
+414,Vocal Cord Polyp,Vocal Cord Polyp,,D335,True,True
+415,Volvulus,Volvulus,,D320,False,False
+416,Von Hippel-Lindau Disease,Von Hippel-Lindau Disease,,D172,False,True
+417,Von Willebrand Disease,Von Willebrand Disease,,D266,False,True
+418,Vulvodynia,Vulvodynia,,D327,False,True
+419,Warthin Tumor,Warthin Tumor,,D030,False,False
+420,West Nile Virus,West Nile Virus,,D386,True,False
+421,Wharton'S Duct Stones,Wharton'S Duct Stones,,D128,False,False
+422,Wilson Disease,Wilson Disease,,D122,True,True

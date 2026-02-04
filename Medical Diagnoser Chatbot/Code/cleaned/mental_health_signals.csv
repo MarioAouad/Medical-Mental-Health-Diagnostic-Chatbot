@@ -1,0 +1,337 @@
+label,category,signal,count
+ADHD,diagnosis,\bdiagnos(e|ed|is)\b,11777
+ADHD,medication,\badderall\b,5385
+ADHD,medication,\bvyvanse\b,3680
+ADHD,treatment,\bpsychiatrist\b,2910
+ADHD,medication,\britalin\b,1952
+ADHD,trigger,\brelationship(s)?\b,1673
+ADHD,treatment,\btherapy\b,1307
+ADHD,trigger,\bstress\b,955
+ADHD,coping,\bschedule\b,846
+ADHD,symptom,\binattentive\b,774
+ADHD,medication,\bwellbutrin\b,760
+ADHD,diagnosis,\bassessment\b,734
+ADHD,symptom,\bprocrastinat(e|ion)\b,690
+ADHD,coping,\broutine\b,657
+ADHD,symptom,\bimpuls(iv(e)?|ivity)\b,615
+ADHD,medication,\bmethylphenidate\b,559
+ADHD,coping,\bexercise\b,539
+ADHD,impairment,\bexecutive dysfunction\b,498
+ADHD,symptom,\bhyperfocus\b,395
+ADHD,symptom,\bforgetful(ness)?\b,380
+ADHD,symptom,\bhyperactive\b,371
+ADHD,diagnosis,\bevaluat(e|ion)\b,356
+ADHD,symptom,\bpanic attack(s)?\b,343
+ADHD,symptom,\binsomnia\b,301
+ADHD,coping,\bmeditat(e|ion)\b,300
+ADHD,impairment,\bcan('?t| not) focus\b,277
+ADHD,symptom,\bnightmare(s)?\b,195
+ADHD,medication,\bssri(s)?\b,190
+ADHD,coping,\bjournal(ing)?\b,182
+ADHD,coping,\bplanner\b,180
+ADHD,medication,\blexapro\b,149
+ADHD,coping,\bto-?do list(s)?\b,137
+ADHD,symptom,\bintrusive thought(s)?\b,135
+ADHD,treatment,\bcounsel(l)?ing\b,130
+ADHD,medication,\bbupropion\b,117
+ADHD,symptom,\bmeltdown(s)?\b,117
+ADHD,medication,\bdexamphetamine\b,114
+ADHD,treatment,\bcbt\b,99
+ADHD,symptom,\bsensory overload\b,92
+ADHD,symptom,\btime blindness\b,91
+ADHD,coping,\bchecklist(s)?\b,85
+ADHD,impairment,\b(can('?t| not) (work|study))\b,82
+ADHD,coping,\bpomodoro\b,81
+ADHD,trigger,\bconflict(s)?\b,78
+ADHD,symptom,\binattention\b,77
+ADHD,coping,\bmindfulness\b,75
+ADHD,trigger,\bsocial situation(s)?\b,75
+ADHD,medication,\bsertraline\b,66
+ADHD,diagnosis,\b(adhd|asd|ocd|ptsd)\b test\b,65
+ADHD,symptom,\bavoidance\b,60
+ADHD,coping,\bsupport group(s)?\b,39
+ADHD,symptom,\britual(s|istic)?\b,32
+ADHD,medication,\bfluoxetine\b,30
+ADHD,trigger,\bloud noise(s)?\b,29
+ADHD,impairment,\bmiss(ed|ing) deadline(s)?\b,28
+ADHD,symptom,\banhedonia\b,26
+ADHD,symptom,\bshutdown(s)?\b,26
+ADHD,trigger,\bcrowd(s)?\b,26
+ADHD,symptom,\bcompulsion(s)?\b,24
+ADHD,treatment,\bpsychotherapy\b,23
+ADHD,medication,\bescitalopram\b,22
+ADHD,coping,\bsleep hygiene\b,19
+ADHD,medication,\bclonazepam\b,18
+ADHD,symptom,\bflashback(s)?\b,18
+ADHD,treatment,\bcognitive(-| )behavioral therapy\b,17
+ADHD,medication,\bbenzodiazepine(s)?\b,8
+ADHD,coping,\btime block(ing)?\b,6
+ADHD,impairment,\bjob (loss|issue|problem)s?\b,6
+ADHD,symptom,\bhypervigilance\b,6
+ADHD,impairment,\brelationship problem(s)?\b,5
+ADHD,treatment,\bexposure therapy\b,3
+ADHD,trigger,\btrauma trigger(s)?\b,2
+ADHD,medication,\bssnri(s)?\b,1
+ASPERGERS,diagnosis,\bdiagnos(e|ed|is)\b,4248
+ASPERGERS,trigger,\brelationship(s)?\b,1827
+ASPERGERS,symptom,\bmask(ing)?\b,1368
+ASPERGERS,coping,\bsp(eci|)al interest(s)?\b,794
+ASPERGERS,symptom,\bmeltdown(s)?\b,733
+ASPERGERS,coping,\broutine\b,700
+ASPERGERS,treatment,\btherapy\b,588
+ASPERGERS,trigger,\bstress\b,516
+ASPERGERS,symptom,\bsocial (anxiety|awkwardness|difficult(y|ies))\b,362
+ASPERGERS,treatment,\bpsychiatrist\b,296
+ASPERGERS,trigger,\bsocial situation(s)?\b,271
+ASPERGERS,symptom,\bsensory overload\b,213
+ASPERGERS,diagnosis,\bassessment\b,200
+ASPERGERS,coping,\bschedule\b,165
+ASPERGERS,symptom,\bpanic attack(s)?\b,152
+ASPERGERS,diagnosis,\bevaluat(e|ion)\b,139
+ASPERGERS,trigger,\bconflict(s)?\b,136
+ASPERGERS,coping,\bexercise\b,130
+ASPERGERS,symptom,\bshutdown(s)?\b,113
+ASPERGERS,trigger,\bcrowd(s)?\b,104
+ASPERGERS,symptom,\bnightmare(s)?\b,95
+ASPERGERS,trigger,\bloud noise(s)?\b,82
+ASPERGERS,coping,\bmeditat(e|ion)\b,70
+ASPERGERS,impairment,\bexecutive dysfunction\b,63
+ASPERGERS,coping,\bsupport group(s)?\b,58
+ASPERGERS,treatment,\bcounsel(l)?ing\b,58
+ASPERGERS,symptom,\bintrusive thought(s)?\b,44
+ASPERGERS,symptom,\bprocrastinat(e|ion)\b,44
+ASPERGERS,symptom,\binsomnia\b,35
+ASPERGERS,symptom,\britual(s|istic)?\b,35
+ASPERGERS,symptom,\bhyperfocus\b,32
+ASPERGERS,impairment,\bcan('?t| not) focus\b,29
+ASPERGERS,impairment,\b(can('?t| not) (work|study))\b,28
+ASPERGERS,coping,\bjournal(ing)?\b,27
+ASPERGERS,treatment,\bcbt\b,27
+ASPERGERS,symptom,\bavoidance\b,26
+ASPERGERS,symptom,\bcompulsion(s)?\b,24
+ASPERGERS,medication,\badderall\b,23
+ASPERGERS,symptom,\bflashback(s)?\b,21
+ASPERGERS,coping,\bmindfulness\b,19
+ASPERGERS,coping,\bchecklist(s)?\b,18
+ASPERGERS,symptom,\bforgetful(ness)?\b,17
+ASPERGERS,medication,\bssri(s)?\b,16
+ASPERGERS,symptom,\banhedonia\b,12
+ASPERGERS,medication,\britalin\b,9
+ASPERGERS,treatment,\bpsychotherapy\b,9
+ASPERGERS,coping,\bplanner\b,8
+ASPERGERS,coping,\bto-?do list(s)?\b,8
+ASPERGERS,medication,\bvyvanse\b,8
+ASPERGERS,coping,\bsleep hygiene\b,7
+ASPERGERS,impairment,\brelationship problem(s)?\b,7
+ASPERGERS,medication,\bsertraline\b,7
+ASPERGERS,medication,\bwellbutrin\b,7
+ASPERGERS,diagnosis,\b(adhd|asd|ocd|ptsd)\b test\b,6
+ASPERGERS,treatment,\bcognitive(-| )behavioral therapy\b,5
+ASPERGERS,coping,\bpomodoro\b,3
+ASPERGERS,medication,\blexapro\b,3
+ASPERGERS,medication,\bmethylphenidate\b,3
+ASPERGERS,treatment,\bexposure therapy\b,3
+ASPERGERS,medication,\bbenzodiazepine(s)?\b,2
+ASPERGERS,symptom,\binattention\b,2
+ASPERGERS,coping,\btime block(ing)?\b,1
+ASPERGERS,impairment,\bmiss(ed|ing) deadline(s)?\b,1
+ASPERGERS,trigger,\btrauma trigger(s)?\b,1
+DEPRESSION,symptom,\bsuicid(al|e)\b,2795
+DEPRESSION,trigger,\brelationship(s)?\b,1911
+DEPRESSION,treatment,\btherapy\b,1470
+DEPRESSION,diagnosis,\bdiagnos(e|ed|is)\b,875
+DEPRESSION,symptom,\bhopeless(ness)?\b,489
+DEPRESSION,trigger,\bstress\b,475
+DEPRESSION,treatment,\bpsychiatrist\b,409
+DEPRESSION,symptom,\bpanic attack(s)?\b,292
+DEPRESSION,coping,\bexercise\b,193
+DEPRESSION,symptom,\bnightmare(s)?\b,182
+DEPRESSION,coping,\broutine\b,147
+DEPRESSION,medication,\bwellbutrin\b,132
+DEPRESSION,medication,\bssri(s)?\b,129
+DEPRESSION,coping,\bschedule\b,126
+DEPRESSION,medication,\blexapro\b,115
+DEPRESSION,symptom,\bintrusive thought(s)?\b,99
+DEPRESSION,coping,\bjournal(ing)?\b,98
+DEPRESSION,symptom,\banhedonia\b,92
+DEPRESSION,symptom,\binsomnia\b,89
+DEPRESSION,treatment,\bcounsel(l)?ing\b,86
+DEPRESSION,coping,\bmeditat(e|ion)\b,81
+DEPRESSION,medication,\bsertraline\b,63
+DEPRESSION,symptom,\bprocrastinat(e|ion)\b,62
+DEPRESSION,impairment,\b(can('?t| not) (work|study))\b,54
+DEPRESSION,treatment,\bcbt\b,54
+DEPRESSION,impairment,\bcan('?t| not) focus\b,47
+DEPRESSION,trigger,\bconflict(s)?\b,38
+DEPRESSION,medication,\badderall\b,34
+DEPRESSION,medication,\bbupropion\b,31
+DEPRESSION,symptom,\bmeltdown(s)?\b,31
+DEPRESSION,symptom,\bflashback(s)?\b,30
+DEPRESSION,trigger,\bsocial situation(s)?\b,29
+DEPRESSION,medication,\bfluoxetine\b,26
+DEPRESSION,coping,\bsupport group(s)?\b,24
+DEPRESSION,diagnosis,\bevaluat(e|ion)\b,23
+DEPRESSION,medication,\bescitalopram\b,20
+DEPRESSION,treatment,\bpsychotherapy\b,20
+DEPRESSION,diagnosis,\bassessment\b,19
+DEPRESSION,trigger,\bcrowd(s)?\b,19
+DEPRESSION,symptom,\bforgetful(ness)?\b,17
+DEPRESSION,symptom,\blow mood\b,17
+DEPRESSION,coping,\bmindfulness\b,16
+DEPRESSION,medication,\bbenzodiazepine(s)?\b,14
+DEPRESSION,symptom,\bavoidance\b,11
+DEPRESSION,medication,\bclonazepam\b,10
+DEPRESSION,medication,\britalin\b,9
+DEPRESSION,symptom,\bcompulsion(s)?\b,9
+DEPRESSION,symptom,\britual(s|istic)?\b,8
+DEPRESSION,symptom,\bshutdown(s)?\b,8
+DEPRESSION,medication,\bvyvanse\b,7
+DEPRESSION,coping,\bchecklist(s)?\b,4
+DEPRESSION,impairment,\brelationship problem(s)?\b,4
+DEPRESSION,medication,\bmethylphenidate\b,4
+DEPRESSION,symptom,\bsensory overload\b,4
+DEPRESSION,treatment,\bexposure therapy\b,4
+DEPRESSION,coping,\bto-?do list(s)?\b,2
+DEPRESSION,symptom,\binattention\b,2
+DEPRESSION,treatment,\bcognitive(-| )behavioral therapy\b,2
+DEPRESSION,trigger,\bloud noise(s)?\b,2
+DEPRESSION,impairment,\bmiss(ed|ing) deadline(s)?\b,1
+DEPRESSION,symptom,\bhyperfocus\b,1
+OCD,symptom,\bintrusive thought(s)?\b,8611
+OCD,symptom,\bcompulsion(s)?\b,6373
+OCD,diagnosis,\bdiagnos(e|ed|is)\b,4553
+OCD,treatment,\btherapy\b,2903
+OCD,trigger,\brelationship(s)?\b,2383
+OCD,treatment,\berp\b,1774
+OCD,symptom,\bcontamination\b,1513
+OCD,symptom,\bchecking\b,1465
+OCD,symptom,\britual(s|istic)?\b,1233
+OCD,treatment,\bpsychiatrist\b,1123
+OCD,symptom,\bpanic attack(s)?\b,1105
+OCD,trigger,\bstress\b,958
+OCD,symptom,\border\b,773
+OCD,medication,\bssri(s)?\b,529
+OCD,treatment,\bcbt\b,475
+OCD,symptom,\bnightmare(s)?\b,428
+OCD,coping,\bmeditat(e|ion)\b,327
+OCD,medication,\blexapro\b,299
+OCD,coping,\broutine\b,287
+OCD,treatment,\bexposure therapy\b,237
+OCD,coping,\bexercise\b,210
+OCD,coping,\bmindfulness\b,204
+OCD,medication,\bsertraline\b,180
+OCD,symptom,\bavoidance\b,168
+OCD,symptom,\bpure-?o\b,141
+OCD,coping,\bschedule\b,135
+OCD,medication,\bfluoxetine\b,131
+OCD,medication,\bwellbutrin\b,118
+OCD,treatment,\bcounsel(l)?ing\b,114
+OCD,coping,\bjournal(ing)?\b,110
+OCD,symptom,\bflashback(s)?\b,99
+OCD,coping,\bsupport group(s)?\b,98
+OCD,symptom,\bsymmetry\b,85
+OCD,symptom,\binsomnia\b,84
+OCD,diagnosis,\bassessment\b,70
+OCD,medication,\badderall\b,69
+OCD,symptom,\bmeltdown(s)?\b,65
+OCD,diagnosis,\bevaluat(e|ion)\b,63
+OCD,trigger,\bconflict(s)?\b,56
+OCD,impairment,\bcan('?t| not) focus\b,55
+OCD,medication,\bescitalopram\b,48
+OCD,trigger,\bsocial situation(s)?\b,43
+OCD,symptom,\bprocrastinat(e|ion)\b,39
+OCD,treatment,\bexposure and response prevention\b,36
+OCD,treatment,\bcognitive(-| )behavioral therapy\b,30
+OCD,symptom,\banhedonia\b,29
+OCD,treatment,\bpsychotherapy\b,29
+OCD,coping,\bchecklist(s)?\b,28
+OCD,impairment,\b(can('?t| not) (work|study))\b,27
+OCD,medication,\bbupropion\b,20
+OCD,medication,\bvyvanse\b,20
+OCD,medication,\bclonazepam\b,19
+OCD,trigger,\bcrowd(s)?\b,19
+OCD,medication,\britalin\b,18
+OCD,coping,\bto-?do list(s)?\b,15
+OCD,medication,\bbenzodiazepine(s)?\b,14
+OCD,symptom,\bforgetful(ness)?\b,14
+OCD,symptom,\bsensory overload\b,12
+OCD,impairment,\bexecutive dysfunction\b,9
+OCD,coping,\bplanner\b,8
+OCD,symptom,\bhypervigilance\b,8
+OCD,coping,\bpomodoro\b,7
+OCD,symptom,\bhyperfocus\b,7
+OCD,medication,\bmethylphenidate\b,6
+OCD,symptom,\bshutdown(s)?\b,6
+OCD,trigger,\bloud noise(s)?\b,4
+OCD,coping,\bsleep hygiene\b,3
+OCD,diagnosis,\b(adhd|asd|ocd|ptsd)\b test\b,3
+OCD,impairment,\brelationship problem(s)?\b,3
+OCD,medication,\bssnri(s)?\b,2
+OCD,symptom,\binattention\b,1
+PTSD,trigger,\btrauma\b,6668
+PTSD,symptom,\bflashback(s)?\b,5860
+PTSD,symptom,\bnightmare(s)?\b,5570
+PTSD,trigger,\btrigger(ed|s)?\b,5102
+PTSD,treatment,\btherapy\b,3424
+PTSD,diagnosis,\bdiagnos(e|ed|is)\b,3283
+PTSD,trigger,\brelationship(s)?\b,2742
+PTSD,symptom,\bpanic attack(s)?\b,1813
+PTSD,trigger,\bstress\b,901
+PTSD,treatment,\bpsychiatrist\b,645
+PTSD,symptom,\bintrusive thought(s)?\b,416
+PTSD,symptom,\bhypervigilance\b,256
+PTSD,symptom,\binsomnia\b,242
+PTSD,treatment,\bcounsel(l)?ing\b,237
+PTSD,coping,\bmeditat(e|ion)\b,167
+PTSD,trigger,\bloud noise(s)?\b,156
+PTSD,treatment,\bcbt\b,144
+PTSD,coping,\bsupport group(s)?\b,133
+PTSD,coping,\bexercise\b,132
+PTSD,coping,\bjournal(ing)?\b,123
+PTSD,symptom,\brelive\b,123
+PTSD,treatment,\bexposure therapy\b,123
+PTSD,coping,\bschedule\b,107
+PTSD,trigger,\bconflict(s)?\b,107
+PTSD,coping,\broutine\b,96
+PTSD,medication,\bssri(s)?\b,90
+PTSD,symptom,\bavoidance\b,87
+PTSD,trigger,\bcrowd(s)?\b,85
+PTSD,symptom,\bmeltdown(s)?\b,80
+PTSD,medication,\blexapro\b,79
+PTSD,coping,\bmindfulness\b,71
+PTSD,diagnosis,\bassessment\b,65
+PTSD,diagnosis,\bevaluat(e|ion)\b,49
+PTSD,impairment,\bcan('?t| not) focus\b,43
+PTSD,treatment,\bpsychotherapy\b,41
+PTSD,medication,\bsertraline\b,38
+PTSD,symptom,\bstartle response\b,33
+PTSD,impairment,\b(can('?t| not) (work|study))\b,31
+PTSD,symptom,\bforgetful(ness)?\b,29
+PTSD,symptom,\bsensory overload\b,26
+PTSD,medication,\badderall\b,23
+PTSD,medication,\bwellbutrin\b,23
+PTSD,symptom,\bcompulsion(s)?\b,22
+PTSD,symptom,\bshutdown(s)?\b,22
+PTSD,medication,\bbenzodiazepine(s)?\b,18
+PTSD,trigger,\bsocial situation(s)?\b,18
+PTSD,symptom,\britual(s|istic)?\b,17
+PTSD,medication,\bclonazepam\b,15
+PTSD,trigger,\btrauma trigger(s)?\b,15
+PTSD,symptom,\bprocrastinat(e|ion)\b,12
+PTSD,treatment,\bcognitive(-| )behavioral therapy\b,12
+PTSD,medication,\bfluoxetine\b,9
+PTSD,symptom,\banhedonia\b,8
+PTSD,impairment,\brelationship problem(s)?\b,6
+PTSD,medication,\britalin\b,6
+PTSD,coping,\bto-?do list(s)?\b,5
+PTSD,diagnosis,\b(adhd|asd|ocd|ptsd)\b test\b,5
+PTSD,impairment,\bexecutive dysfunction\b,5
+PTSD,coping,\bchecklist(s)?\b,4
+PTSD,coping,\bsleep hygiene\b,4
+PTSD,medication,\bescitalopram\b,4
+PTSD,coping,\bplanner\b,3
+PTSD,medication,\bvyvanse\b,3
+PTSD,impairment,\bjob (loss|issue|problem)s?\b,2
+PTSD,medication,\bssnri(s)?\b,2
+PTSD,symptom,\bhyperfocus\b,2
+PTSD,medication,\bbupropion\b,1

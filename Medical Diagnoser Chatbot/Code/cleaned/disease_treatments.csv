@@ -1,0 +1,1712 @@
+disease_name,treatment
+Injury To Internal Organ,Immediate medical attention
+Injury To Internal Organ,diagnostic tests
+Injury To Internal Organ,surgery (in some cases)
+Scabies,Prescription medications (topical or oral scabicides)
+Scabies,washing clothes and bedding in hot water
+Scabies,vacuuming and cleaning home
+Congenital Glaucoma,"Surgery (e.g., trabeculotomy, goniotomy) to create a new drainage pathway"
+Congenital Glaucoma,medications to reduce intraocular pressure
+Avoidant/Restrictive Food Intake Disorder (Arfid),Nutritional counseling
+Avoidant/Restrictive Food Intake Disorder (Arfid),psychotherapy (such as cognitive-behavioral therapy or family-based therapy)
+Avoidant/Restrictive Food Intake Disorder (Arfid),medical monitoring
+Avoidant/Restrictive Food Intake Disorder (Arfid),exposure therapy
+Avoidant/Restrictive Food Intake Disorder (Arfid),occupational therapy
+Subdural Hemorrhage,Immediate medical attention
+Subdural Hemorrhage,close monitoring of vital signs and neurological status
+Subdural Hemorrhage,diagnostic imaging (such as CT or MRI scan)
+Subdural Hemorrhage,potential surgical intervention (such as craniotomy or burr hole evacuation)
+Subdural Hemorrhage,medication to manage symptoms
+Poisoning Due To Antidepressants,Seek immediate medical assistance or contact a poison control center
+Poisoning Due To Antidepressants,activated charcoal (if indicated)
+Poisoning Due To Antidepressants,"supportive care (maintaining vital signs, airway management)"
+Poisoning Due To Antidepressants,gastric lavage (in certain cases)
+Poisoning Due To Antidepressants,administration of antidotes (if available and appropriate)
+Poisoning Due To Antidepressants,monitoring and management of complications
+Mittelschmerz,"Pain management (over-the-counter pain relievers, heat therapy)"
+Mittelschmerz,hormonal birth control (if severe or recurrent)
+Cornea Infection,Antibiotic or antifungal eye drops
+Cornea Infection,oral medications
+Cornea Infection,supportive care
+Cornea Infection,possible corneal transplant (in severe cases)
+Myopia,Eyeglasses
+Myopia,contact lenses
+Myopia,refractive surgery (LASIK)
+Myopia,orthokeratology (for some cases)
+Abscess Of The Lung,Antibiotics
+Abscess Of The Lung,drainage or surgical removal of the abscess
+Abscess Of The Lung,supportive care
+Abscess Of The Lung,management of underlying lung conditions
+Congenital Rubella,Supportive care to manage symptoms and complications
+Congenital Rubella,early intervention services for developmental delays
+Congenital Rubella,educational support
+Congenital Rubella,vision and hearing interventions
+Congenital Rubella,specialized medical care as needed
+Intertrigo,Keeping the affected area clean and dry
+Intertrigo,applying topical antifungal or antibacterial creams
+Intertrigo,using barrier creams
+Insect Bites,Topical corticosteroids
+Insect Bites,oral antihistamines
+Insect Bites,cold compresses
+Complex Regional Pain Syndrome,"Physical therapy (including exercises, stretching, and mirror therapy)"
+Complex Regional Pain Syndrome,"pain management techniques (such as medications, nerve blocks, or spinal cord stimulation)"
+Complex Regional Pain Syndrome,sympathetic nerve blocks
+Complex Regional Pain Syndrome,psychological support (such as cognitive-behavioral therapy or counseling)
+Complex Regional Pain Syndrome,occupational therapy
+Complex Regional Pain Syndrome,graded motor imagery
+Complex Regional Pain Syndrome,transcutaneous electrical nerve stimulation (TENS)
+Complex Regional Pain Syndrome,patient education and self-management techniques
+Anxiety,"Therapy (cognitive-behavioral therapy, psychotherapy)"
+Anxiety,"medications (antidepressants, anti-anxiety drugs)"
+Gastroesophageal Reflux Disease (GERD),Lifestyle changes
+Gastroesophageal Reflux Disease (GERD),"medications (antacids, proton pump inhibitors)"
+Crushing Injury,Emergency medical attention
+Crushing Injury,immobilization
+Crushing Injury,pain management
+Crushing Injury,surgery (to repair or reconstruct affected tissues)
+Crushing Injury,"rehabilitation (physical therapy, occupational therapy)"
+Cellulitis,Antibiotics
+Cellulitis,Warm compresses
+Cellulitis,immobilization
+Cellulitis,rest
+Cellulitis,Pain management
+Anal Fissure,Stool softeners
+Anal Fissure,fiber supplements
+Anal Fissure,topical ointments
+Anal Fissure,surgical procedures (in severe cases)
+Neuropathic Pain,"Medications (such as antidepressants, anticonvulsants, topical treatments)"
+Neuropathic Pain,nerve blocks
+Neuropathic Pain,spinal cord stimulation
+Neuropathic Pain,physical therapy
+Neuropathic Pain,occupational therapy
+Neuropathic Pain,transcutaneous electrical nerve stimulation (TENS)
+Neuropathic Pain,acupuncture
+Neuropathic Pain,cognitive-behavioral therapy
+Neuropathic Pain,relaxation techniques
+Common cold,rest
+Common cold,fluids
+Common cold,over-the-counter medication
+Food Allergy,Avoidance of allergenic food
+Food Allergy,antihistamines
+Food Allergy,epinephrine (in severe cases)
+Pulmonary Fibrosis,"Medications (immunosuppressants, antifibrotic drugs)"
+Pulmonary Fibrosis,oxygen therapy
+Pulmonary Fibrosis,lung transplantation
+Hyperosmotic Hyperketotic State,Insulin therapy to regulate blood sugar levels
+Hyperosmotic Hyperketotic State,intravenous fluids to correct dehydration
+Hyperosmotic Hyperketotic State,electrolyte replacement
+Hyperosmotic Hyperketotic State,"correction of underlying causes (e.g., diabetes management)"
+Overflow Incontinence,Bladder training exercises
+Overflow Incontinence,double voiding
+Overflow Incontinence,catheterization
+Overflow Incontinence,"medications (alpha-blockers, anticholinergics)"
+Overflow Incontinence,surgery (in severe cases)
+Overflow Incontinence,lifestyle modifications
+Abdominal Injury,Immediate medical attention
+Abdominal Injury,X-ray
+Abdominal Injury,CT scan
+Abdominal Injury,ultrasound
+Abdominal Injury,stabilization of vital signs
+Abdominal Injury,pain management
+Abdominal Injury,observation for signs of internal bleeding
+Abdominal Injury,potential surgical intervention
+Abdominal Injury,wound care
+Hirsutism,"Medications (anti-androgens, oral contraceptives)"
+Hirsutism,hair removal methods
+Hirsutism,lifestyle changes
+Neuralgia,"Medications (pain relievers, anticonvulsants)"
+Neuralgia,nerve blocks
+Warthin Tumor,Surgical excision
+Presbycusis,Hearing aids
+Presbycusis,assistive listening devices
+Presbycusis,cochlear implants (in severe cases)
+Presbycusis,communication strategies
+Presbycusis,counseling
+Presbycusis,regular hearing evaluations
+Opioid Use Disorder,"Medication-assisted treatment (such as methadone, buprenorphine, naltrexone)"
+Opioid Use Disorder,"counseling or therapy (such as cognitive-behavioral therapy, contingency management)"
+Opioid Use Disorder,support groups (such as Narcotics Anonymous)
+Opioid Use Disorder,harm reduction strategies
+Opioid Use Disorder,addressing underlying psychological or social factors
+Opioid Use Disorder,lifestyle changes
+Opioid Use Disorder,ongoing monitoring and support
+Panic Disorder,Antidepressant medications
+Panic Disorder,Cognitive Behavioral Therapy
+Panic Disorder,Relaxation Techniques
+Esophageal Cancer,Surgery
+Esophageal Cancer,chemotherapy
+Esophageal Cancer,radiation therapy
+Esophageal Cancer,targeted therapy
+Esophageal Cancer,immunotherapy
+Esophageal Cancer,palliative care
+Esophageal Cancer,clinical trials
+Alcohol Intoxication,Supportive care
+Alcohol Intoxication,ensuring hydration
+Alcohol Intoxication,monitoring vital signs
+Alcohol Intoxication,prevention of complications
+Pilonidal Cyst,Warm compresses
+Pilonidal Cyst,pain management
+Pilonidal Cyst,antibiotics (for infection)
+Pilonidal Cyst,incision and drainage
+Pilonidal Cyst,surgical removal or excision
+Pilonidal Cyst,wound care
+Pilonidal Cyst,lifestyle modifications to prevent recurrence
+Gestational Diabetes,Blood sugar monitoring
+Gestational Diabetes,healthy diet modifications
+Gestational Diabetes,regular exercise
+Gestational Diabetes,insulin injections (if needed)
+Gestational Diabetes,close monitoring by healthcare provider
+Drug Withdrawal,Gradual tapering of the drug under medical supervision
+Drug Withdrawal,"medications to manage withdrawal symptoms (such as benzodiazepines, clonidine, or buprenorphine)"
+Drug Withdrawal,behavioral therapy
+Drug Withdrawal,support groups
+Drug Withdrawal,counseling
+Drug Withdrawal,rehabilitation programs
+Fetal Alcohol Syndrome,Early intervention services for developmental delays
+Fetal Alcohol Syndrome,educational support
+Fetal Alcohol Syndrome,speech and occupational therapy
+Fetal Alcohol Syndrome,behavioral interventions
+Fetal Alcohol Syndrome,medical management of associated health issues
+Polycythemia Vera,Phlebotomy (removal of blood)
+Polycythemia Vera,"medication (hydroxyurea, interferon)"
+Polycythemia Vera,low-dose aspirin
+Polycythemia Vera,"managing complications (blood thinners, medication for itching)"
+Osteoarthritis,Pain relievers
+Osteoarthritis,physical therapy
+Osteoarthritis,weight management
+Osteoarthritis,assistive devices
+Osteoarthritis,surgery (in severe cases)
+Fracture Of The Neck,"Immobilization (cervical collar, brace)"
+Fracture Of The Neck,pain management
+Fracture Of The Neck,potential surgical intervention (in severe cases)
+Myoclonus,"Identifying and treating underlying causes (e.g., medication adjustments, metabolic imbalances)"
+Myoclonus,"medications (anti-seizure drugs, tranquilizers)"
+Myoclonus,physical therapy
+Myoclonus,supportive care
+Foreign Body In The Gastrointestinal Tract,"Observation and monitoring (for small, smooth, and non-sharp objects that are likely to pass through the digestive tract without complications)"
+Foreign Body In The Gastrointestinal Tract,endoscopic removal (using a flexible tube with a camera to locate and remove the foreign body)
+Foreign Body In The Gastrointestinal Tract,"surgical intervention (in cases of severe complications, large or sharp objects, or failed endoscopic removal attempts)"
+Foreign Body In The Gastrointestinal Tract,"supportive care (such as intravenous fluids, pain management, and antibiotics if infection is present)"
+Foreign Body In The Gastrointestinal Tract,imaging studies (such as X-rays or CT scans) to evaluate the location and extent of the foreign body
+Foreign Body In The Gastrointestinal Tract,consultation with a gastroenterologist or surgeon for appropriate management
+Coronary Atherosclerosis,"Lifestyle changes (such as a heart-healthy diet, regular exercise, weight management, smoking cessation)"
+Coronary Atherosclerosis,"medication (such as aspirin, cholesterol-lowering medications, beta-blockers, calcium channel blockers, nitroglycerin)"
+Coronary Atherosclerosis,"procedures (such as angioplasty and stenting, coronary artery bypass grafting)"
+Coronary Atherosclerosis,cardiac rehabilitation
+Coronary Atherosclerosis,"management of other risk factors (such as high blood pressure, diabetes)"
+Hypertensive Heart Disease,Medications (antihypertensives)
+Hypertensive Heart Disease,"lifestyle changes (healthy diet, exercise, stress management)"
+Hypertensive Heart Disease,treatment of underlying conditions
+Mumps,Supportive care
+Mumps,pain relievers
+Mumps,isolation
+Mumps,vaccination (MMR)
+Cholesteatoma,Surgical removal
+Cholesteatoma,antibiotics (for associated infections)
+Polycystic Kidney Disease,Symptom management
+Polycystic Kidney Disease,blood pressure control
+Polycystic Kidney Disease,dialysis
+Juvenile Rheumatoid Arthritis,"Medications (NSAIDs, DMARDs)"
+Juvenile Rheumatoid Arthritis,physical therapy
+Juvenile Rheumatoid Arthritis,occupational therapy
+Juvenile Rheumatoid Arthritis,exercise
+Juvenile Rheumatoid Arthritis,assistive devices
+Hypospadias,Surgical repair (hypospadias repair surgery)
+Hypospadias,hormone therapy (in some cases)
+Hypospadias,counseling and support for the child and family
+Parotid Stones,Hydration
+Parotid Stones,Saliva stimulation
+Parotid Stones,Stone removal
+Achalasia,Balloon dilation
+Achalasia,surgery
+Achalasia,medication
+Rumination Disorder,Behavioral therapy (such as diaphragmatic breathing techniques)
+Rumination Disorder,biofeedback
+Rumination Disorder,addressing any underlying psychological or medical conditions
+Rumination Disorder,dietary modifications
+Bronchitis,Rest
+Bronchitis,fluids
+Bronchitis,over-the-counter cough suppressants
+Bronchitis,inhalers (if prescribed)
+Bronchitis,treating underlying cause
+Balanitis,Good hygiene
+Balanitis,topical antifungal or antibacterial creams
+Balanitis,corticosteroid creams (if severe)
+Balanitis,treating underlying causes
+Ectopic Pregnancy,Immediate medical attention
+Ectopic Pregnancy,potential medical procedures (such as medication or surgery to remove the ectopic pregnancy)
+Ectopic Pregnancy,close monitoring
+Ectopic Pregnancy,emotional support
+Atelectasis,"Treatment of the underlying cause (such as removal of airway obstruction, treatment of lung infection)"
+Atelectasis,deep breathing exercises
+Atelectasis,coughing techniques
+Atelectasis,incentive spirometry
+Atelectasis,chest physiotherapy
+Atelectasis,bronchodilator medications
+Atelectasis,supplemental oxygen therapy
+Anorexia Nervosa,Medical monitoring
+Anorexia Nervosa,nutritional counseling
+Anorexia Nervosa,psychotherapy (such as cognitive-behavioral therapy or family-based therapy)
+Anorexia Nervosa,medications (in some cases)
+Anorexia Nervosa,hospitalization (for severe cases)
+Anorexia Nervosa,support groups
+Hypergammaglobulinemia,Treatment of underlying cause or associated condition
+Hypergammaglobulinemia,immunosuppressive therapy (in some cases)
+Pregnancy-Induced Hypertension,Monitoring blood pressure
+Pregnancy-Induced Hypertension,"lifestyle modifications (such as salt restriction, regular exercise)"
+Pregnancy-Induced Hypertension,medication (such as antihypertensive drugs) if necessary
+Pregnancy-Induced Hypertension,close monitoring by healthcare provider
+Chorioretinitis,Antiviral medications
+Chorioretinitis,corticosteroids
+Chorioretinitis,eye drops
+Open-Angle Glaucoma,"Eye drops to lower intraocular pressure (e.g., prostaglandin analogs, beta blockers, alpha agonists, carbonic anhydrase inhibitors)"
+Open-Angle Glaucoma,"oral medications (e.g., carbonic anhydrase inhibitors)"
+Open-Angle Glaucoma,laser trabeculoplasty
+Open-Angle Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Cranial Nerve Palsy,Treatment depends on the underlying cause and specific cranial nerve affected. It may include medications (such as corticosteroids or antiviral drugs)
+Cranial Nerve Palsy,physical therapy
+Cranial Nerve Palsy,speech therapy
+Cranial Nerve Palsy,occupational therapy
+Cranial Nerve Palsy,eye exercises
+Cranial Nerve Palsy,surgery (in some cases)
+Cranial Nerve Palsy,and management of any underlying conditions.
+Corneal Abrasion,Eye patching
+Corneal Abrasion,lubricating eye drops
+Corneal Abrasion,antibiotic ointments (if infected)
+Corneal Abrasion,avoiding further eye irritation
+Hiatal Hernia,Lifestyle changes
+Hiatal Hernia,"medications (antacids, proton pump inhibitors)"
+Type 2 Diabetes,insulin
+Type 2 Diabetes,medication
+Type 2 Diabetes,lifestyle change
+Uterine Fibroids,Watchful waiting (for small or asymptomatic fibroids)
+Uterine Fibroids,"medication (such as hormonal birth control, GnRH agonists, progestin-releasing intrauterine devices)"
+Uterine Fibroids,"minimally invasive procedures (such as uterine artery embolization, myomectomy)"
+Uterine Fibroids,hysteroscopic procedures (such as hysteroscopic myomectomy or endometrial ablation)
+Uterine Fibroids,"surgical removal of fibroids (such as laparoscopic or robotic-assisted myomectomy, hysterectomy)"
+Uterine Fibroids,focused ultrasound ablation
+Uterine Fibroids,hormonal therapy
+Uterine Fibroids,alternative approaches (such as acupuncture or herbal remedies)
+Angle-Closure Glaucoma,"Medications (e.g., oral or intravenous acetazolamide, topical beta blockers, alpha agonists, prostaglandin analogs)"
+Angle-Closure Glaucoma,laser peripheral iridotomy
+Angle-Closure Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Chronic Headache,Pain-relieving medications
+Chronic Headache,relaxation techniques
+Chronic Headache,stress management
+Acute Kidney Injury,Treating underlying cause
+Acute Kidney Injury,supportive care
+Acute Kidney Injury,medications to manage complications
+Acute Kidney Injury,dialysis (in severe cases)
+Scarlet Fever,Antibiotics (such as penicillin or erythromycin)
+Scarlet Fever,rest
+Scarlet Fever,fluids
+Scarlet Fever,symptomatic relief
+Thoracic Aortic Aneurysm,Regular monitoring and imaging tests to assess aneurysm size and growth
+Thoracic Aortic Aneurysm,"lifestyle modifications (e.g., blood pressure control, avoiding smoking, managing cholesterol levels)"
+Thoracic Aortic Aneurysm,"medication (e.g., beta-blockers, ACE inhibitors) to manage blood pressure and reduce the risk of rupture"
+Thoracic Aortic Aneurysm,surgical intervention
+Scleroderma,Medications (immunosuppressants)
+Scleroderma,therapy
+Scleroderma,symptom management
+Bone Spur Of The Calcaneus,Nonsteroidal anti-inflammatory drugs (NSAIDs)
+Bone Spur Of The Calcaneus,orthotic devices
+Bone Spur Of The Calcaneus,physical therapy
+Bone Spur Of The Calcaneus,stretching exercises
+Bone Spur Of The Calcaneus,shoe modifications
+Bone Spur Of The Calcaneus,corticosteroid injections
+Bone Spur Of The Calcaneus,surgical removal (in severe cases)
+Ethylene Glycol Poisoning-2,Blood tests
+Ethylene Glycol Poisoning-2,Supportive Measures
+Ethylene Glycol Poisoning-2,Gastric Decontamination
+Ethylene Glycol Poisoning-2,Antidote Administration
+Ethylene Glycol Poisoning-2,Hemodialysis
+Pica,Behavioral therapy
+Pica,addressing underlying nutritional deficiencies
+Pica,addressing any medical complications
+Pica,family support
+Induced Abortion,Medical Abortion: Medication (such as mifepristone and misoprostol) is used to induce abortion
+Induced Abortion,which can be done in the early stages of pregnancy. Surgical Abortion: A healthcare professional performs a procedure to remove the pregnancy
+Induced Abortion,which can involve suction aspiration or dilation and curettage (D&C). It's important to consult with a healthcare professional to discuss the options and determine the most suitable method.
+Tension Headache,Over-the-counter pain relievers
+Tension Headache,relaxation techniques
+Tension Headache,stress management
+Tuberculosis,antibiotics
+Tuberculosis,long-term medication
+Urethral Valves,Surgical intervention (valve ablation or resection)
+Urethral Valves,catheterization
+Urethral Valves,medications for symptoms and complications
+Hashimoto Thyroiditis,Thyroid hormone replacement (levothyroxine)
+Hashimoto Thyroiditis,monitoring and management of symptoms
+Parkinson Disease,"Medications (levodopa, dopamine agonists)"
+Parkinson Disease,physical therapy
+Parkinson Disease,deep brain stimulation
+Cryptorchidism,Observation and monitoring (in cases of mild or transient cryptorchidism)
+Cryptorchidism,hormone therapy (to stimulate testicular descent)
+Cryptorchidism,surgical intervention (orchiopexy) to reposition the testicle(s) into the scrotum
+Cryptorchidism,if necessary
+Cryptorchidism,performed around the age of 6 to 12 months
+Cryptorchidism,open or laparoscopic surgery (in cases of high or persistent cryptorchidism)
+Cryptorchidism,testicular prostheses (in cases of absent or non-functional testicles)
+Cryptorchidism,regular follow-up visits with a urologist or pediatric surgeon
+Mucocele,Observation
+Mucocele,Surgical removal if necessary
+Empyema,Antibiotics
+Empyema,"drainage (chest tube insertion, thoracentesis)"
+Empyema,surgical intervention (decortication)
+Empyema,supportive care
+Empyema,treatment of underlying cause
+Abdominal Hernia,Watchful waiting
+Abdominal Hernia,hernia truss
+Abdominal Hernia,surgical repair
+Abdominal Hernia,lifestyle changes
+Hemarthrosis,"RICE method (Rest, Ice, Compression, Elevation)"
+Hemarthrosis,pain management
+Hemarthrosis,joint aspiration or drainage (in severe cases)
+Pregnancy-Related Back Pain,Prenatal exercises (such as stretching and strengthening exercises)
+Pregnancy-Related Back Pain,good posture
+Pregnancy-Related Back Pain,heat or cold therapy
+Pregnancy-Related Back Pain,prenatal massages
+Pregnancy-Related Back Pain,supportive devices (such as pregnancy belts)
+Pregnancy-Related Back Pain,physical therapy
+Muscle Spasm,Stretching and relaxation exercises
+Muscle Spasm,heat or cold therapy
+Muscle Spasm,over-the-counter pain relievers
+Muscle Spasm,muscle relaxants
+Muscle Spasm,physical therapy
+Muscle Spasm,lifestyle modifications
+Diverticulosis,High-fiber diet
+Diverticulosis,"medications (pain relievers, antibiotics)"
+Dry Skin,Moisturizing creams or lotions
+Dry Skin,avoiding hot showers or baths
+Dry Skin,using mild soaps
+Alcohol Use Disorder,Detoxification (if necessary)
+Alcohol Use Disorder,"counseling or therapy (such as cognitive-behavioral therapy, motivational interviewing)"
+Alcohol Use Disorder,support groups (such as Alcoholics Anonymous)
+Alcohol Use Disorder,"medication (such as disulfiram, naltrexone, acamprosate)"
+Alcohol Use Disorder,addressing underlying psychological or social factors
+Alcohol Use Disorder,lifestyle changes
+Alcohol Use Disorder,ongoing monitoring and support
+Muscular Dystrophy,Supportive care
+Muscular Dystrophy,physical therapy
+Muscular Dystrophy,assistive devices
+Muscular Dystrophy,medications for symptom management
+Muscular Dystrophy,gene therapies (in some cases)
+Vaginal Yeast Infection,Over-the-counter antifungal creams
+Vaginal Yeast Infection,ointments
+Vaginal Yeast Infection,"or suppositories (such as miconazole, clotrimazole, or terconazole)"
+Vaginal Yeast Infection,prescription-strength antifungal medications (in severe or recurrent cases)
+Vaginal Yeast Infection,oral antifungal medications (if recommended by a healthcare professional)
+Vaginal Yeast Infection,topical corticosteroids (for relief of itching and inflammation)
+Vaginal Yeast Infection,maintaining good hygiene practices
+Vaginal Yeast Infection,avoiding irritants (such as scented products)
+Vaginal Yeast Infection,wearing breathable cotton underwear
+Vaginal Yeast Infection,avoiding tight-fitting clothing
+Vaginal Yeast Infection,probiotics (to restore healthy vaginal flora)
+Osteoporosis,Calcium and vitamin D supplements
+Osteoporosis,regular exercise
+Osteoporosis,medications to slow bone loss
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),Treating underlying cause
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),fluid restriction
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),medications to suppress ADH (vasopressin) secretion
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),addressing electrolyte imbalance
+Myasthenia Gravis,"Medications (acetylcholinesterase inhibitors, immunosuppressants)"
+Myasthenia Gravis,thymectomy (in some cases)
+Torticollis,Physical therapy exercises
+Torticollis,pain relievers
+Torticollis,botulinum toxin injections (in severe cases)
+Complex Regional Pain Syndrome (Crps),Physical therapy
+Complex Regional Pain Syndrome (Crps),medications
+Complex Regional Pain Syndrome (Crps),nerve blocks
+Gastroenteritis (Stomach Flu),Rest
+Gastroenteritis (Stomach Flu),fluids (electrolyte solutions)
+Gastroenteritis (Stomach Flu),bland diet
+Gastroenteritis (Stomach Flu),avoiding irritating foods
+Gastroenteritis (Stomach Flu),over-the-counter medications for symptom relief
+Scleritis,Steroid eye drops
+Scleritis,nonsteroidal anti-inflammatory drugs (NSAIDs)
+Scleritis,immunosuppressants
+Cirrhosis,Treatment aims to manage symptoms
+Cirrhosis,slow down disease progression
+Cirrhosis,"and address underlying causes. It may include: lifestyle modifications (e.g., avoiding alcohol, maintaining a healthy diet)"
+Cirrhosis,"medication (e.g., diuretics, lactulose, antiviral drugs)"
+Cirrhosis,"procedures (e.g., paracentesis, transjugular intrahepatic portosystemic shunt)"
+Cirrhosis,liver transplantation (in severe cases)
+Lung Contusion,"Supportive care (including supplemental oxygen, pain management, and respiratory support)"
+Lung Contusion,monitoring in a hospital setting (to assess lung function and overall stability)
+Lung Contusion,treatment of associated injuries (such as rib fractures)
+Lung Contusion,management of complications (such as pneumonia or respiratory failure)
+Lung Contusion,prevention of further complications (such as deep vein thrombosis or pressure ulcers)
+Lung Contusion,respiratory therapy (including breathing exercises and airway clearance techniques)
+Lung Contusion,possible use of mechanical ventilation in severe cases
+Corneal Disorder,Treatment depends on the specific corneal disorder and may include: artificial tears or lubricating eye drops
+Corneal Disorder,antibiotic or antifungal eye drops (if infection is present)
+Corneal Disorder,corticosteroid eye drops or ointments (to reduce inflammation)
+Corneal Disorder,bandage contact lenses
+Corneal Disorder,therapeutic contact lenses
+Corneal Disorder,corneal transplantation (in severe cases)
+Corneal Disorder,refractive surgeries (such as LASIK or PRK) to correct vision
+Corneal Disorder,protective eyewear or sunglasses
+Corneal Disorder,avoiding irritants or triggers
+Corneal Disorder,regular eye examinations and monitoring
+Corneal Disorder,lifestyle modifications (such as proper eye hygiene and avoiding eye strain)
+Mucoepidermoid Carcinoma,Surgery
+Mucoepidermoid Carcinoma,Radiation therapy
+Carpal Tunnel Syndrome,Wrist splints
+Carpal Tunnel Syndrome,avoiding repetitive hand movements
+Carpal Tunnel Syndrome,applying cold or hot compresses
+Carpal Tunnel Syndrome,gentle exercises
+Carpal Tunnel Syndrome,ergonomic adjustments
+Macular Degeneration,Vision aids
+Macular Degeneration,medications (injections into the eye)
+Macular Degeneration,laser therapy
+Macular Degeneration,photodynamic therapy
+Macular Degeneration,surgical intervention
+Atrophic Vaginitis,Vaginal moisturizers
+Atrophic Vaginitis,Vaginal estrogen therapy
+Atrophic Vaginitis,Lifestyle modifications
+Osteochondrosis,Physical therapy
+Osteochondrosis,pain medications
+Osteochondrosis,rest
+Osteochondrosis,surgery
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),Immunoglobulin therapy
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),corticosteroids
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),physical therapy
+Parasitic Infections,Prescription medications (topical or oral antiparasitic agents)
+Parasitic Infections,washing clothes and bedding in hot water
+Normal Pressure Hydrocephalus,Ventriculoperitoneal shunt placement
+Normal Pressure Hydrocephalus,medication management for symptoms
+Kidney Stone,Pain management
+Kidney Stone,increased fluid intake
+Kidney Stone,medication to facilitate stone passage
+Kidney Stone,minimally invasive procedures or surgery
+Pituitary Disorder,Treatment depends on the specific pituitary disorder and may involve medications
+Pituitary Disorder,surgery
+Pituitary Disorder,hormone replacement therapy
+Pinguecula,Artificial tears
+Pinguecula,lubricating eye drops
+Pinguecula,sunglasses for UV protection
+Pinguecula,surgical removal (in severe cases)
+Influenza (Flu),Rest
+Influenza (Flu),fluids
+Influenza (Flu),over-the-counter medications for symptom relief
+Influenza (Flu),antiviral medications (in some cases)
+Cat Scratch Disease,"Antibiotics (azithromycin, doxycycline)"
+Cat Scratch Disease,pain management
+Cat Scratch Disease,supportive care
+Hyperemesis Gravidarum,Intravenous fluids to prevent dehydration
+Hyperemesis Gravidarum,anti-nausea medications
+Hyperemesis Gravidarum,nutritional support
+Hyperemesis Gravidarum,rest
+Hyperemesis Gravidarum,monitoring for weight loss and electrolyte imbalance
+Diabetic Retinopathy,Management of blood sugar levels
+Diabetic Retinopathy,blood pressure control
+Diabetic Retinopathy,cholesterol management
+Diabetic Retinopathy,regular eye examinations
+Diabetic Retinopathy,laser treatment
+Diabetic Retinopathy,intravitreal injections of anti-VEGF medications
+Diabetic Retinopathy,vitrectomy
+Aplastic Anemia,Blood transfusions
+Aplastic Anemia,bone marrow-stimulating medications
+Aplastic Anemia,immunosuppressive therapy
+Aplastic Anemia,stem cell transplant (in severe cases)
+Aplastic Anemia,supportive care
+Wilson Disease,Medications to remove copper from the body (chelators)
+Wilson Disease,dietary changes
+Wilson Disease,liver transplant (in severe cases)
+Drug Abuse (Barbiturates),Medical detoxification
+Drug Abuse (Barbiturates),supportive care
+Drug Abuse (Barbiturates),counseling
+Drug Abuse (Barbiturates),rehabilitation programs
+Primary Insomnia,Cognitive-behavioral therapy for insomnia (CBT-I)
+Primary Insomnia,"sleep hygiene practices (such as maintaining a regular sleep schedule, creating a comfortable sleep environment)"
+Primary Insomnia,relaxation techniques
+Primary Insomnia,stimulus control techniques (such as limiting bed activities to sleep only)
+Primary Insomnia,sleep restriction therapy
+Primary Insomnia,"medications for insomnia (such as sedative-hypnotics, melatonin agonists)"
+Mastoiditis,Antibiotics (oral or intravenous) to treat the underlying bacterial infection
+Mastoiditis,pain relievers (such as acetaminophen or ibuprofen) for pain and fever
+Mastoiditis,ear drops (if there is drainage from the ear)
+Mastoiditis,surgical intervention (in severe or chronic cases)
+Mastoiditis,such as mastoidectomy (removal of infected mastoid bone cells) or tympanostomy tube placement (to relieve pressure and drain fluid from the middle ear)
+Mastoiditis,"supportive care (rest, hydration, warm compresses)"
+Acinic Cell Carcinoma,Surgery
+Acinic Cell Carcinoma,Radiation therapy
+Arthritis,Medications
+Arthritis,physical therapy
+Arthritis,surgery (in severe cases)
+Wharton'S Duct Stones,Hydration
+Wharton'S Duct Stones,Saliva stimulation
+Wharton'S Duct Stones,Stone removal
+Pharyngitis,Rest
+Pharyngitis,pain relievers
+Pharyngitis,throat lozenges
+Pharyngitis,antibiotics (if bacterial infection)
+Pharyngitis,symptomatic relief
+Pericarditis,Nonsteroidal anti-inflammatory drugs (NSAIDs) to reduce inflammation and pain
+Pericarditis,colchicine (for recurrent or persistent pericarditis)
+Pericarditis,corticosteroids (in severe cases or when NSAIDs are ineffective)
+Pericarditis,antibiotics (if bacterial infection is present)
+Pericarditis,"lifestyle modifications (rest, avoiding strenuous activity)"
+Pericarditis,treating underlying causes (if identified)
+Pericarditis,potential pericardiocentesis (fluid drainage)
+Antihypertensives Poisoning,Immediate medical attention
+Antihypertensives Poisoning,activated charcoal administration
+Antihypertensives Poisoning,supportive care
+Antihypertensives Poisoning,specific antidotes
+Hypothyroidism,Hormone replacement therapy with synthetic thyroid hormone (levothyroxine)
+Hypothyroidism,regular monitoring of thyroid hormone levels and adjustment of medication dosage
+Hypothyroidism,lifestyle modifications (such as healthy diet and regular exercise)
+Hypothyroidism,management of associated symptoms (such as cholesterol-lowering medications or antidepressants)
+Hypothyroidism,education and support for long-term management
+Oral Leukoplakia,Regular monitoring and follow-up
+Oral Leukoplakia,identification and elimination of potential irritants (such as tobacco or alcohol)
+Oral Leukoplakia,improving oral hygiene practices
+Oral Leukoplakia,medication (such as topical retinoids or antifungal agents)
+Oral Leukoplakia,surgical removal (in some cases)
+Oral Leukoplakia,cryotherapy (freezing the patches)
+Oral Leukoplakia,laser therapy
+Oral Leukoplakia,lifestyle modifications (such as healthy diet)
+Oral Leukoplakia,regular dental check-ups
+Oral Leukoplakia,education and support
+Seborrheic Dermatitis,Topical antifungal creams or ointments
+Seborrheic Dermatitis,medicated shampoos
+Seborrheic Dermatitis,corticosteroid creams
+Hydrocephalus,Shunt placement (to divert excess cerebrospinal fluid)
+Hydrocephalus,endoscopic third ventriculostomy
+Hydrocephalus,medication (in some cases)
+Marijuana Abuse,Behavioral therapy
+Marijuana Abuse,counseling
+Marijuana Abuse,support groups
+Marijuana Abuse,medication
+Marijuana Abuse,detoxification
+Chronic Otitis Media,Antibiotics
+Chronic Otitis Media,ear drops
+Chronic Otitis Media,surgical intervention (in some cases)
+Pterygium,Artificial tears
+Pterygium,eye lubricants
+Pterygium,surgical removal (in severe cases)
+Hepatic Encephalopathy,Treating underlying liver disease
+Hepatic Encephalopathy,medications to manage symptoms
+Hepatic Encephalopathy,dietary modifications
+Tietze Syndrome,Nonsteroidal anti-inflammatory drugs (NSAIDs)
+Tietze Syndrome,pain relievers
+Tietze Syndrome,local heat or ice application
+Tietze Syndrome,avoiding activities that worsen symptoms
+Tietze Syndrome,supportive measures (such as wearing loose clothing or using supportive pillows)
+Tietze Syndrome,physical therapy (to improve posture and strengthen muscles)
+Tietze Syndrome,corticosteroid injections (in some cases)
+Tietze Syndrome,stress reduction techniques
+Nose Disorder,"Treatment depends on the underlying cause (such as allergies, sinusitis, or nasal polyps)"
+Nose Disorder,"and may include medications (such as decongestants, antihistamines, nasal sprays)"
+Nose Disorder,saline nasal irrigation
+Nose Disorder,steam inhalation
+Nose Disorder,allergy management
+Nose Disorder,antibiotics (if bacterial infection is present)
+Nose Disorder,surgical intervention (in some cases)
+Exfoliation Glaucoma,"Eye drops to lower intraocular pressure (e.g., prostaglandin analogs, beta blockers, alpha agonists, carbonic anhydrase inhibitors)"
+Exfoliation Glaucoma,laser trabeculoplasty
+Exfoliation Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Protein Deficiency,"Increasing protein intake through diet (lean meats, fish, dairy, legumes, nuts)"
+Protein Deficiency,protein supplements
+Protein Deficiency,nutritional counseling
+Protein Deficiency,"addressing underlying causes (e.g., malabsorption)"
+Thrombocytopenia,Treatment of underlying cause
+Thrombocytopenia,platelet transfusion (if severe)
+Thrombocytopenia,"medication (corticosteroids, immunosuppressants)"
+Thrombocytopenia,avoiding medications that can worsen platelet counts
+Alopecia,Topical medications (minoxidil)
+Alopecia,oral medications (finasteride)
+Alopecia,steroid injections
+Alopecia,hair transplant surgery
+Alopecia,wigs or hairpieces
+Polymyalgia Rheumatica,Low-dose corticosteroids
+Polymyalgia Rheumatica,nonsteroidal anti-inflammatory drugs (NSAIDs)
+Bone Cancer,Surgery
+Bone Cancer,chemotherapy
+Bone Cancer,radiation therapy
+Bone Cancer,targeted therapy
+Preeclampsia,Bed rest
+Preeclampsia,blood pressure monitoring
+Preeclampsia,frequent prenatal visits
+Preeclampsia,medication (such as antihypertensive drugs)
+Preeclampsia,magnesium sulfate (for severe cases)
+Preeclampsia,delivery of the baby (in severe cases)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),"Medications to relieve symptoms and improve heart function (such as beta-blockers, calcium channel blockers, and disopyramide)"
+Hypertrophic Obstructive Cardiomyopathy (Hocm),medications to prevent abnormal heart rhythms (such as anti-arrhythmic drugs)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),medications to reduce blood clotting (such as aspirin or anticoagulants)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),implantable cardioverter-defibrillator (ICD) placement (to monitor and correct abnormal heart rhythms)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),septal myectomy (surgical removal of a portion of the thickened heart muscle)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),alcohol septal ablation (destruction of excess heart muscle with alcohol injection)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),"lifestyle modifications (such as avoiding strenuous activities, managing stress, and maintaining a healthy weight)"
+Hypertrophic Obstructive Cardiomyopathy (Hocm),regular follow-up visits with a cardiologist
+Nonalcoholic Liver Disease (Nash),"Lifestyle changes (weight loss, healthy diet, regular exercise)"
+Nonalcoholic Liver Disease (Nash),management of underlying conditions
+Nonalcoholic Liver Disease (Nash),medication as needed
+Amyloidosis,Treatment depends on the type and extent of organ damage
+Ethylene Glycol Poisoning-3,Supportive Measures
+Ethylene Glycol Poisoning-3,Gastric Decontamination
+Ethylene Glycol Poisoning-3,Antidote Administration
+Ethylene Glycol Poisoning-3,Hemodialysis
+Fracture Of The Rib,Pain management
+Fracture Of The Rib,rest
+Fracture Of The Rib,immobilization (splinting or bracing)
+Fracture Of The Rib,physical therapy
+Breast Cancer,Surgery (lumpectomy or mastectomy)
+Breast Cancer,radiation therapy
+Breast Cancer,chemotherapy
+Breast Cancer,hormone therapy
+Breast Cancer,targeted therapy
+Neuromyelitis Optica,High-dose corticosteroids
+Neuromyelitis Optica,plasma exchange (to remove antibodies from the blood)
+Neuromyelitis Optica,immunosuppressive therapy (such as azathioprine or rituximab)
+Neuromyelitis Optica,supportive care to manage symptoms
+Neuromyelitis Optica,physical therapy or rehabilitation for functional recovery
+Eye Alignment Disorder,Glasses
+Eye Alignment Disorder,Patching therapy
+Eye Alignment Disorder,Vision therapy
+Eye Alignment Disorder,Botox injections
+Eye Alignment Disorder,Surgical intervention
+Meniere Disease,"Medications (diuretics, anti-vertigo drugs)"
+Meniere Disease,lifestyle changes
+Pituitary Adenoma,"Observation and monitoring (for small, non-secreting tumors that are not causing significant symptoms)"
+Pituitary Adenoma,medication (to manage hormonal imbalances or reduce tumor size)
+Pituitary Adenoma,surgery (transsphenoidal surgery to remove the tumor)
+Pituitary Adenoma,radiation therapy (in cases where surgery is not possible or to treat residual or recurrent tumors)
+Pituitary Adenoma,targeted therapy (in cases of aggressive or resistant tumors)
+Pituitary Adenoma,hormone replacement therapy (if necessary)
+Pituitary Adenoma,regular follow-up and monitoring to assess tumor growth and hormone levels
+Pituitary Adenoma,management of associated complications or hormone deficiencies
+Ischemia Of The Bowel,diagnostic tests
+Ischemia Of The Bowel,intravenous fluids and medications to stabilize the patient
+Ischemia Of The Bowel,bowel rest
+Ischemia Of The Bowel,resection
+Ischemia Of The Bowel,bypass procedure
+Ischemia Of The Bowel,potential angioplasty
+Hydrocele Of The Testicle,Observation
+Hydrocele Of The Testicle,surgical drainage (in some cases)
+Endometrial Cancer,Surgery (hysterectomy)
+Endometrial Cancer,radiation therapy
+Endometrial Cancer,chemotherapy
+Endometrial Cancer,hormone therapy
+Endometriosis,Pain medications
+Endometriosis,hormonal therapies
+Endometriosis,surgery
+Hydronephrosis,Treating underlying cause
+Hydronephrosis,medications
+Hydronephrosis,ureteral stent
+Hydronephrosis,surgery
+Bell Palsy,Corticosteroids
+Bell Palsy,antiviral medications
+Bell Palsy,eye protection
+Bell Palsy,physical therapy
+Abscess Of Nose,Antibiotics
+Abscess Of Nose,warm compresses
+Abscess Of Nose,surgical drainage (in severe cases)
+Bladder Disorder,Medications
+Bladder Disorder,bladder training
+Bladder Disorder,lifestyle changes
+Emphysema,Smoking cessation (the most important intervention)
+Emphysema,"medications to manage symptoms (such as bronchodilators, inhaled corticosteroids)"
+Emphysema,"pulmonary rehabilitation (exercise training, breathing techniques)"
+Emphysema,supplemental oxygen therapy (in advanced cases)
+Emphysema,vaccination against respiratory infections
+Emphysema,avoiding exposure to irritants (such as secondhand smoke or air pollutants)
+Emphysema,regular monitoring of symptoms and lung function
+Emphysema,surgical interventions (such as lung volume reduction surgery or lung transplantation)
+Extrapyramidal Effect Of Drugs,Adjusting medication dosage
+Extrapyramidal Effect Of Drugs,switching to alternative medications
+Vasculitis,Treatment depends on the type and severity of vasculitis. It may include corticosteroids
+Vasculitis,immunosuppressive medications (such as cyclophosphamide or azathioprine)
+Vasculitis,biologic therapies (such as rituximab)
+Vasculitis,disease-specific treatments (such as plasmapheresis for certain types)
+Vasculitis,supportive care to manage symptoms (such as pain relievers or blood pressure medications)
+Vasculitis,monitoring and management of associated complications (such as organ damage or infections)
+Female Infertility Of Unknown Cause,"Fertility testing and evaluation (hormone tests, imaging, genetic screening)"
+Female Infertility Of Unknown Cause,"lifestyle modifications (healthy diet, regular exercise, stress reduction)"
+Female Infertility Of Unknown Cause,"fertility treatments (assisted reproductive technologies, fertility medications)"
+Syringomyelia,Surgical decompression
+Syringomyelia,draining of syrinx (cyst)
+Syringomyelia,physical therapy
+Syringomyelia,pain management techniques
+Von Hippel-Lindau Disease,Regular monitoring and surveillance to detect and manage tumor growth and associated complications
+Von Hippel-Lindau Disease,surgical removal or treatment of tumors if necessary
+Von Hippel-Lindau Disease,embolization or radiation therapy for certain tumors
+Von Hippel-Lindau Disease,medication or surgery to manage hormonal issues (such as pheochromocytomas)
+Von Hippel-Lindau Disease,genetic counseling and testing
+Von Hippel-Lindau Disease,screening and management for other potential complications (such as kidney function monitoring)
+Hemorrhoids,Increasing fiber intake
+Hemorrhoids,staying hydrated
+Hemorrhoids,avoiding straining during bowel movements
+Hemorrhoids,warm sitz baths
+Hemorrhoids,topical creams or ointments
+Hemorrhoids,over-the-counter pain relievers (after consulting with a healthcare provider)
+Bursitis,Rest
+Bursitis,compression
+Bursitis,elevation (RICE therapy)
+Bursitis,pain relievers
+Bursitis,physical therapy
+Bursitis,steroid injections
+Cannabis Use Disorder,"Counseling or therapy (such as cognitive-behavioral therapy, motivational interviewing)"
+Cannabis Use Disorder,support groups
+Cannabis Use Disorder,addressing underlying psychological or social factors
+Cannabis Use Disorder,lifestyle changes
+Cannabis Use Disorder,addressing co-occurring mental health conditions
+Cannabis Use Disorder,harm reduction strategies
+Cannabis Use Disorder,ongoing monitoring and support
+Heart Block,"Medications (such as beta-blockers, calcium channel blockers)"
+Heart Block,pacemaker implantation (in severe cases or symptomatic heart block)
+Heart Block,underlying condition management
+Hemolytic Anemia,Treatment of underlying cause
+Hemolytic Anemia,blood transfusions
+Hemolytic Anemia,"medications (immunosuppressants, corticosteroids)"
+Hemolytic Anemia,splenectomy (in some cases)
+Hemolytic Anemia,supportive care
+Hemolytic Anemia,folic acid or iron supplementation
+Benzodiazepine Use Disorder,Gradual tapering off benzodiazepines under medical supervision
+Benzodiazepine Use Disorder,counseling or therapy (such as cognitive-behavioral therapy)
+Benzodiazepine Use Disorder,support groups
+Benzodiazepine Use Disorder,addressing underlying psychological or social factors
+Benzodiazepine Use Disorder,lifestyle changes
+Benzodiazepine Use Disorder,addressing co-occurring mental health conditions
+Benzodiazepine Use Disorder,harm reduction strategies
+Benzodiazepine Use Disorder,ongoing monitoring and support
+Mitral Valve Disease,Medications
+Mitral Valve Disease,lifestyle changes
+Mitral Valve Disease,surgical repair or replacement of the valve (in severe cases)
+Varicose Veins,Elevating legs
+Varicose Veins,wearing compression stockings
+Varicose Veins,regular exercise
+Varicose Veins,avoiding prolonged sitting or standing
+Varicose Veins,maintaining a healthy weight
+Recurrent Salivary Stones,Hydration
+Recurrent Salivary Stones,Saliva stimulation
+Recurrent Salivary Stones,Stone removal
+Ocular Hypertension,Observation with regular eye exams
+Ocular Hypertension,use of eye drops to lower intraocular pressure (if necessary)
+Colonic Polyp,Polypectomy (removal of polyp during colonoscopy)
+Colonic Polyp,surveillance colonoscopy (regular monitoring for recurrence or new polyps)
+Colonic Polyp,"lifestyle modifications (healthy diet, regular exercise, smoking cessation)"
+Colonic Polyp,follow-up based on pathology findings
+Indigestion,"Lifestyle changes (e.g., dietary modifications, stress reduction)"
+Indigestion,over-the-counter antacids
+Indigestion,medication
+Indigestion,therapy
+Acute Glaucoma,Medications (eye drops)
+Acute Glaucoma,laser therapy
+Acute Glaucoma,surgery (in some cases)
+Hypoglycemia,Consuming glucose or sugar-containing foods
+Hypoglycemia,adjusting medication or insulin dosage
+Sciatica,Rest
+Sciatica,gentle stretching exercises
+Sciatica,warm or cold compresses
+Sciatica,prenatal massages
+Sciatica,maintaining good posture
+Sciatica,avoiding activities that worsen the pain
+Type 2 Diabetes,Oral medications
+Type 2 Diabetes,Insulin therapy (in some cases)
+Type 2 Diabetes,Blood sugar monitoring
+Type 2 Diabetes,Exercise
+Cystic Fibrosis,"Medications (mucus-thinning drugs, bronchodilators)"
+Cystic Fibrosis,chest physical therapy
+Cystic Fibrosis,enzyme supplements
+Cystic Fibrosis,lung transplant (in severe cases)
+Insulin Overdose,Immediate treatment of hypoglycemia
+Insulin Overdose,medical assistance
+Insulin Overdose,adjusting insulin dosage and regimen
+Peritonsillar Abscess,Antibiotics to treat infection
+Peritonsillar Abscess,drainage of the abscess (needle aspiration or incision and drainage)
+Peritonsillar Abscess,pain relievers
+Peritonsillar Abscess,warm saltwater gargles
+Peritonsillar Abscess,rest
+Peritonsillar Abscess,fluids
+Peritonsillar Abscess,surgical removal of the tonsils (in chronic or recurrent cases)
+Leishmaniasis,Antiparasitic medications
+Leishmaniasis,treatment of complications
+Leishmaniasis,vector control measures (in endemic areas)
+Pulmonary Congestion,Diuretics
+Pulmonary Congestion,"medications to manage underlying conditions (e.g., heart failure)"
+Pulmonary Congestion,oxygen therapy
+Pulmonary Congestion,lifestyle changes
+Magnesium Deficiency,Dietary changes (consuming magnesium-rich foods)
+Magnesium Deficiency,oral magnesium supplements
+Magnesium Deficiency,intravenous magnesium therapy (in severe cases)
+Magnesium Deficiency,"addressing underlying causes (e.g., malabsorption)"
+Magnesium Deficiency,medical supervision and monitoring
+Fracture Of The Shoulder,"Immobilization (sling, brace)"
+Fracture Of The Shoulder,pain management
+Fracture Of The Shoulder,physical therapy
+Fracture Of The Shoulder,surgical intervention (in severe cases)
+Thrombophlebitis,Medications to manage pain and inflammation
+Thrombophlebitis,compression stockings or bandages to promote blood flow
+Thrombophlebitis,elevation of the affected limb
+Thrombophlebitis,warm compresses
+Thrombophlebitis,regular movement and exercise
+Thrombophlebitis,treatment of underlying causes (such as infection or intravenous catheter removal)
+Thrombophlebitis,anticoagulant therapy to prevent clot formation or progression
+Encephalitis,Hospitalization
+Encephalitis,antiviral medications (if caused by a viral infection)
+Encephalitis,supportive care
+Fat Embolism,"Supportive care (oxygen therapy, fluid resuscitation)"
+Fat Embolism,"managing symptoms (pain medication, anticoagulants)"
+Fat Embolism,treatment of underlying cause if possible
+Cyst Of The Eyelid,Warm compresses
+Cyst Of The Eyelid,good eyelid hygiene
+Cyst Of The Eyelid,antibiotic ointments (if infected)
+Cyst Of The Eyelid,surgical removal (if necessary)
+Dislocation Of The Patella,Manual reduction
+Dislocation Of The Patella,immobilization
+Dislocation Of The Patella,physical therapy
+Conjunctivitis Due To Allergy,Allergen avoidance
+Conjunctivitis Due To Allergy,antihistamine eye drops
+Conjunctivitis Due To Allergy,cold compresses
+Conjunctivitis Due To Allergy,lubricating eye drops
+Coagulation (Bleeding) Disorder,Blood transfusions
+Coagulation (Bleeding) Disorder,clotting factor replacement therapy
+Coagulation (Bleeding) Disorder,medications to stimulate clotting
+Coagulation (Bleeding) Disorder,lifestyle modifications
+Coagulation (Bleeding) Disorder,surgery (in some cases)
+Idiopathic Absence Of Menstruation,Evaluation to determine underlying cause
+Idiopathic Absence Of Menstruation,hormone therapy
+Migraine,Pain-relieving medications
+Migraine,lifestyle changes
+Migraine,preventive medications
+Temporomandibular Joint Disorder,"Self-care measures (rest, applying heat or cold, jaw exercises)"
+Temporomandibular Joint Disorder,pain medications
+Temporomandibular Joint Disorder,physical therapy
+Temporomandibular Joint Disorder,oral splints
+Vitamin A Deficiency,Vitamin A supplementation
+Vitamin A Deficiency,dietary changes to include foods rich in vitamin A
+Glucocorticoid Deficiency,Hormone replacement therapy with glucocorticoid medications
+Astigmatism,Eyeglasses
+Astigmatism,contact lenses
+Astigmatism,"refractive surgery (LASIK, PRK)"
+Astigmatism,orthokeratology
+Astigmatism,toric intraocular lenses
+Low-Tension Glaucoma,"Eye drops to lower intraocular pressure (e.g., prostaglandin analogs, beta blockers, alpha agonists, carbonic anhydrase inhibitors)"
+Low-Tension Glaucoma,"oral medications (e.g., carbonic anhydrase inhibitors)"
+Low-Tension Glaucoma,laser trabeculoplasty
+Low-Tension Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Headache After Lumbar Puncture,Epidural blood patch
+Headache After Lumbar Puncture,Conservative measures
+Flat Feet,Supportive footwear
+Flat Feet,orthotic inserts
+Flat Feet,physical therapy exercises
+Flat Feet,pain management
+Flat Feet,surgery (in severe cases)
+Carbon Monoxide Poisoning,Fresh air
+Carbon Monoxide Poisoning,oxygen therapy
+Carbon Monoxide Poisoning,immediate medical attention
+Orbital Cellulitis,Antibiotics
+Orbital Cellulitis,hospitalization (in severe cases)
+Orbital Cellulitis,surgical drainage (in some cases)
+Pulmonary Eosinophilia,"Identification and treatment of underlying causes (such as parasitic infections, drug reactions, or allergic reactions)"
+Pulmonary Eosinophilia,corticosteroids (such as prednisone) to reduce inflammation
+Pulmonary Eosinophilia,bronchodilators (such as inhalers) to relieve bronchospasm and improve airflow
+Pulmonary Eosinophilia,antiparasitic medications (if parasitic infection is identified)
+Pulmonary Eosinophilia,immunosuppressive medications (in severe cases)
+Pulmonary Eosinophilia,avoidance of triggers or allergens (if identified)
+Pulmonary Eosinophilia,symptomatic treatment for associated symptoms (such as fever or cough)
+Pulmonary Eosinophilia,regular monitoring and follow-up with a healthcare professional
+Antimicrobial Drugs Poisoning,Immediate medical attention
+Antimicrobial Drugs Poisoning,supportive care
+Antimicrobial Drugs Poisoning,antidote administration
+Eczema,Emollients (moisturizers)
+Eczema,topical corticosteroids or immunomodulators
+Eczema,avoiding triggers
+Pneumonia,Antibiotics
+Pneumonia,antiviral medications (if applicable)
+Pneumonia,rest
+Pneumonia,fluids
+Pneumonia,symptomatic relief
+Intestinal Malabsorption,Dietary modifications (specific to the underlying cause)
+Intestinal Malabsorption,supplementation of deficient nutrients
+Intestinal Malabsorption,medications (to manage symptoms or underlying condition)
+Intestinal Malabsorption,treatment of underlying cause
+Conductive Hearing Loss,Medications
+Conductive Hearing Loss,surgical intervention
+Conductive Hearing Loss,hearing aids
+Pinworm Infection,Anthelmintic medication
+Pinworm Infection,"hygiene measures (handwashing, trimming nails, laundering bedding)"
+Pinworm Infection,treatment for household members
+Esophageal Varices,"Medications (beta-blockers, vasoconstrictors)"
+Esophageal Varices,endoscopic therapies
+Esophageal Varices,band ligation
+Esophageal Varices,transjugular intrahepatic portosystemic shunt (TIPS)
+Esophageal Varices,surgical interventions
+Dermatitis Due To Sun Exposure,Moisturizers
+Dermatitis Due To Sun Exposure,cool compresses
+Dermatitis Due To Sun Exposure,topical corticosteroids
+Gonorrhea,Antibiotics (dual therapy with ceftriaxone and azithromycin)
+Gonorrhea,safe sexual practices
+Gonorrhea,partner notification
+Chronic Sinusitis,Saline nasal irrigation
+Chronic Sinusitis,nasal corticosteroids
+Chronic Sinusitis,antibiotics (in bacterial cases)
+Chronic Sinusitis,decongestants
+Chronic Sinusitis,pain relievers
+Chronic Sinusitis,surgery (in severe or chronic cases)
+Concussion,Physical and cognitive rest
+Concussion,gradual return to normal activities
+Concussion,symptom management (such as pain relievers or anti-nausea medication)
+Concussion,monitoring for complications (such as changes in neurological function)
+Concussion,cognitive rehabilitation (if persistent cognitive problems)
+Concussion,management of associated symptoms (such as sleep disturbances or mood changes)
+Concussion,education and support for recovery
+Concussion,avoiding further head injuries
+Parathyroid Adenoma,Surgical removal of the adenoma (parathyroidectomy)
+Parathyroid Adenoma,medications to manage calcium levels
+Herpangina,"Symptomatic relief (pain relievers, throat lozenges, mouth rinses)"
+Herpangina,rest
+Herpangina,fluids
+Herpangina,maintaining good oral hygiene
+Herpangina,avoiding spicy or acidic foods
+Conversion Disorder,Psychotherapy (such as cognitive-behavioral therapy or psychodynamic therapy)
+Conversion Disorder,physical therapy or rehabilitation (to improve physical function and reduce disability)
+Conversion Disorder,addressing underlying stressors or psychological factors
+Conversion Disorder,supportive care and reassurance
+Conversion Disorder,potentially medications (such as antidepressants or anti-anxiety medications)
+Lymphedema,Compression therapy
+Lymphedema,exercise
+Lymphedema,lymphatic drainage techniques
+Lymphedema,surgery (in severe cases)
+Hirschsprung Disease,Surgery to remove the affected part of the colon (pull-through procedure)
+Rheumatoid Arthritis,"Medications (nonsteroidal anti-inflammatory drugs, disease-modifying antirheumatic drugs)"
+Rheumatoid Arthritis,physical therapy
+Rheumatoid Arthritis,exercise
+Turner Syndrome,Growth hormone therapy
+Turner Syndrome,Estrogen replacement therapy
+Turner Syndrome,Cardiac and renal evaluations
+Sciatica,Pain medications
+Sciatica,physical therapy
+Sciatica,stretching exercises
+Endophthalmitis,Immediate medical attention is required. Treatment may include: intravenous antibiotics or antifungal medications
+Endophthalmitis,intravitreal injections (injections of antibiotics or antifungal agents directly into the eye)
+Endophthalmitis,vitrectomy (surgical removal of the gel-like fluid within the eye)
+Endophthalmitis,"topical or oral medications (to manage pain, inflammation, or infection)"
+Endophthalmitis,frequent follow-up visits with an ophthalmologist
+Endophthalmitis,supportive care (such as warm compresses or lubricating eye drops)
+Myelodysplastic Syndrome,Supportive care
+Myelodysplastic Syndrome,blood transfusions
+Myelodysplastic Syndrome,medications
+Myelodysplastic Syndrome,bone marrow transplantation (in some cases)
+Premature Ventricular Contractions (Pvcs),Monitoring (in most cases)
+Premature Ventricular Contractions (Pvcs),lifestyle changes
+Premature Ventricular Contractions (Pvcs),"medications (beta-blockers, antiarrhythmics)"
+Ludwig'S Angina,Intravenous antibiotics
+Ludwig'S Angina,airway management
+Ludwig'S Angina,surgical drainage
+Cryptococcosis,"Antifungal medication (e.g., Amphotericin B, Fluconazole)"
+Cryptococcosis,supportive care
+Diabetic Kidney Disease,Blood pressure control
+Diabetic Kidney Disease,blood sugar control
+Diabetic Kidney Disease,medications to protect the kidneys (such as ACE inhibitors or ARBs)
+Diabetic Kidney Disease,"lifestyle modifications (healthy diet, regular exercise, quitting smoking)"
+Diabetic Kidney Disease,management of underlying diabetes
+Diabetic Kidney Disease,treatment of complications (such as dialysis or kidney transplantation in advanced stages)
+Premenstrual Tension Syndrome,Lifestyle changes
+Premenstrual Tension Syndrome,"medications (pain relievers, hormonal contraceptives)"
+Premenstrual Tension Syndrome,therapy
+Drug Abuse (Methamphetamine),Detoxification
+Drug Abuse (Methamphetamine),counseling
+Drug Abuse (Methamphetamine),behavioral therapies
+Drug Abuse (Methamphetamine),support groups
+Drug Abuse (Methamphetamine),medication-assisted treatment (if applicable)
+Urge Incontinence,"Behavioral therapies (bladder training, pelvic floor exercises)"
+Urge Incontinence,"medications (anticholinergics, beta-3 agonists)"
+Urge Incontinence,medical devices
+Dengue Fever,"Supportive care (hydration, pain relievers, rest)"
+Dengue Fever,monitoring
+Dengue Fever,"medical attention for severe cases (fluid replacement, blood transfusion, hospitalization)"
+Lead Poisoning,Removal of lead source
+Lead Poisoning,chelation therapy (in severe cases)
+Lead Poisoning,supportive care
+Lead Poisoning,medication to manage symptoms
+Lead Poisoning,addressing complications (such as anemia)
+Actinic Keratosis,"Topical medications (e.g., fluorouracil, imiquimod, diclofenac)"
+Actinic Keratosis,cryotherapy
+Actinic Keratosis,curettag
+Choledocholithiasis,Non-surgical treatment options: Medications to manage pain and discomfort
+Choledocholithiasis,antibiotics
+Head And Neck Cancer,Treatment depends on the specific type and stage of cancer
+Head And Neck Cancer,and may include surgery
+Head And Neck Cancer,radiation therapy
+Head And Neck Cancer,chemotherapy
+Head And Neck Cancer,targeted therapy
+Head And Neck Cancer,immunotherapy
+Sjögren'S Syndrome,Symptomatic relief with artificial tears
+Sjögren'S Syndrome,saliva substitutes
+Sjögren'S Syndrome,frequent sips of water
+Sjögren'S Syndrome,medications to stimulate saliva production
+Sjögren'S Syndrome,immune-modulating drugs
+Peritonitis,Intravenous antibiotics to treat the infection
+Peritonitis,intravenous fluids to restore hydration
+Peritonitis,drainage or removal of any underlying fluid or abscess
+Peritonitis,surgery to repair or remove the source of infection
+Anemia Of Chronic Disease,Treating the underlying chronic disease
+Anemia Of Chronic Disease,addressing nutritional deficiencies
+Anemia Of Chronic Disease,blood transfusions (in severe cases)
+Ovarian Torsion,Emergency medical attention (as ovarian torsion is a medical emergency)
+Ovarian Torsion,imaging tests (such as ultrasound or CT scan) to diagnose torsion
+Ovarian Torsion,surgical intervention (laparoscopic or open surgery) to untwist the ovary and restore blood flow
+Ovarian Torsion,removal of the ovary (if it is damaged or non-viable)
+Ovarian Torsion,pain management (medications for pain relief)
+Sciatica,Pain relievers
+Sciatica,exercise
+Lupus,"Medications (anti-inflammatory, immunosuppressants)"
+Lupus,lifestyle modifications
+Neonatal Jaundice,Phototherapy
+Neonatal Jaundice,exchange transfusion (in severe cases)
+Neonatal Jaundice,monitoring of bilirubin levels
+Neonatal Jaundice,"addressing underlying causes (e.g., breastfeeding)"
+Gastrointestinal Hemorrhage,Blood transfusions
+Gastrointestinal Hemorrhage,endoscopy
+Gastrointestinal Hemorrhage,surgery (in severe cases)
+Gastrointestinal Hemorrhage,medications to stop bleeding
+Dislocation Of The Ankle,Reduction (realigning the bones)
+Dislocation Of The Ankle,immobilization
+Dislocation Of The Ankle,rehab
+Vaginal Cyst,Observation (if asymptomatic)
+Vaginal Cyst,warm compresses
+Vaginal Cyst,sitz baths
+Vaginal Cyst,surgical removal (if necessary)
+Orthorexia Nervosa,Psychotherapy (such as cognitive-behavioral therapy or acceptance and commitment therapy)
+Orthorexia Nervosa,nutrition education
+Orthorexia Nervosa,challenging distorted beliefs
+Orthorexia Nervosa,addressing underlying issues
+Urinary Tract Infection (Uti),Antibiotics
+Urinary Tract Infection (Uti),increased fluid intake
+Urinary Tract Infection (Uti),pain relievers
+Placenta Previa,Bed rest
+Placenta Previa,avoiding strenuous activity
+Placenta Previa,frequent prenatal check-ups
+Placenta Previa,potential hospitalization
+Placenta Previa,potential cesarean delivery
+Acute Pancreatitis,Hospitalization
+Acute Pancreatitis,intravenous fluids to restore hydration
+Acute Pancreatitis,pain management
+Acute Pancreatitis,bowel rest
+Acute Pancreatitis,nutritional support
+Acute Pancreatitis,medications to control pain and inflammation
+Gum Disease,"Oral hygiene practices (brushing, flossing)"
+Gum Disease,professional dental cleanings
+Gum Disease,medications
+Gum Disease,surgical interventions
+Panic Attack,Breathing exercises
+Panic Attack,relaxation techniques
+Panic Attack,therapy
+Lice,Over-the-counter or prescription medications specifically designed to kill lice (such as pediculicides)
+Lice,manual removal of lice and nits using a fine-toothed comb
+Lice,washing and drying of infested clothing and bedding at high temperatures
+Lice,vacuuming of upholstery and household surfaces
+Lice,disinfection of personal items that cannot be washed or dried
+Lice,avoiding direct head-to-head contact with infested individuals
+Lice,education and prevention strategies
+Pyloric Stenosis,Ultrasound
+Pyloric Stenosis,Blood tests
+Pyloric Stenosis,Pyloromyotomy
+Pigmentary Glaucoma,"Eye drops to lower intraocular pressure (e.g., prostaglandin analogs, beta blockers, alpha agonists, carbonic anhydrase inhibitors)"
+Pigmentary Glaucoma,laser trabeculoplasty
+Pigmentary Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Abscess,Antibiotics
+Abscess,surgical drainage
+Myositis,"Medications (corticosteroids, immunosuppressants)"
+Myositis,physical therapy
+Von Willebrand Disease,Desmopressin (DDAVP) medication
+Von Willebrand Disease,replacement therapy with von Willebrand factor (VWF) concentrate or cryoprecipitate
+Von Willebrand Disease,oral contraceptives (for women with heavy menstrual bleeding)
+Von Willebrand Disease,avoiding certain medications
+Von Willebrand Disease,dental care precautions
+Von Willebrand Disease,regular medical follow-up
+Gastroparesis,"Dietary modifications (small, frequent meals; low-fiber, low-fat diet)"
+Gastroparesis,medication to promote gastric emptying
+Gastroparesis,managing underlying cause if possible
+Chancroid,Antibiotics (such as azithromycin or ceftriaxone)
+Chancroid,pain management
+Chancroid,warm compresses
+Chancroid,good hygiene
+Fungal Infection Of The Skin,Antifungal creams
+Fungal Infection Of The Skin,powders
+Fungal Infection Of The Skin,or oral medications
+Fungal Infection Of The Skin,proper hygiene and skin care
+Stimulant Use Disorder,"Counseling or therapy (such as cognitive-behavioral therapy, motivational interviewing)"
+Stimulant Use Disorder,support groups
+Stimulant Use Disorder,medication (if applicable)
+Stimulant Use Disorder,addressing underlying psychological or social factors
+Stimulant Use Disorder,lifestyle changes
+Stimulant Use Disorder,addressing co-occurring mental health conditions
+Stimulant Use Disorder,harm reduction strategies
+Stimulant Use Disorder,ongoing monitoring and support
+Chronic Fatigue Syndrome,"Symptom management (such as medications to address pain, sleep disturbances, and other symptoms)"
+Chronic Fatigue Syndrome,graded exercise therapy
+Chronic Fatigue Syndrome,cognitive-behavioral therapy
+Chronic Fatigue Syndrome,sleep management techniques
+Chronic Fatigue Syndrome,pacing and energy conservation
+Chronic Fatigue Syndrome,stress reduction techniques
+Chronic Fatigue Syndrome,nutritional support
+Chronic Fatigue Syndrome,medications for specific symptoms
+Threatened Pregnancy,Bed rest
+Threatened Pregnancy,medications (progesterone)
+Threatened Pregnancy,monitoring
+Threatened Pregnancy,avoiding activities that may stress the pregnancy
+Chronic Glaucoma,Eye drops (to reduce intraocular pressure)
+Chronic Glaucoma,oral medications
+Chronic Glaucoma,laser therapy
+Chronic Glaucoma,"surgery (trabeculectomy, implantable devices)"
+Chronic Glaucoma,regular eye exams
+Urticaria (Hives),Antihistamines
+Urticaria (Hives),avoiding triggers
+Urticaria (Hives),corticosteroids (in severe cases)
+Vitreous Hemorrhage,Observation
+Vitreous Hemorrhage,laser treatment
+Vitreous Hemorrhage,vitrectomy (in severe cases)
+Binge Eating Disorder,Psychotherapy (such as cognitive-behavioral therapy or interpersonal therapy)
+Binge Eating Disorder,nutritional counseling
+Binge Eating Disorder,medications (in some cases)
+Binge Eating Disorder,support groups
+Hypercholesterolemia,"Lifestyle modifications (healthy diet, regular exercise, weight management, smoking cessation)"
+Hypercholesterolemia,medications to lower cholesterol levels (such as statins)
+Hypercholesterolemia,regular monitoring of cholesterol levels
+Hypercholesterolemia,management of underlying conditions (such as diabetes or high blood pressure)
+Hypercholesterolemia,potential additional treatments (such as bile acid sequestrants or PCSK9 inhibitors)
+Stress Incontinence,Pelvic floor exercises
+Stress Incontinence,behavioral techniques
+Stress Incontinence,surgery (in severe cases)
+Labyrinthitis,"Medications (antibiotics, antivirals)"
+Labyrinthitis,vestibular rehabilitation therapy
+Dysthymic Disorder,"Psychotherapy (cognitive-behavioral therapy, interpersonal therapy)"
+Dysthymic Disorder,antidepressant medications
+Ethylene Glycol Poisoning-1,Supportive Measures
+Ethylene Glycol Poisoning-1,Gastric Decontamination
+Ethylene Glycol Poisoning-1,Antidote Administration
+Ethylene Glycol Poisoning-1,Hemodialysis
+Impulse Control Disorder,Psychotherapy
+Impulse Control Disorder,medication (in some cases)
+Impulse Control Disorder,support groups
+Impulse Control Disorder,behavioral interventions
+Intracranial Hemorrhage,Emergency medical attention
+Intracranial Hemorrhage,surgery (if needed)
+Intracranial Hemorrhage,medications to control bleeding and manage symptoms
+Postpartum Depression,Psychotherapy (such as cognitive-behavioral therapy or interpersonal therapy)
+Postpartum Depression,support groups or peer counseling
+Postpartum Depression,antidepressant medication (if recommended by a healthcare professional)
+Postpartum Depression,hormone therapy (in some cases)
+Postpartum Depression,"lifestyle changes (such as exercise, healthy diet, sleep hygiene)"
+Postpartum Depression,involving a partner or family in the care of the baby
+Postpartum Depression,social support and understanding from family and friends
+Postpartum Depression,regular follow-up and monitoring by healthcare professionals
+Injury To The Leg,"R.I.C.E. (Rest, Ice, Compression, Elevation)"
+Injury To The Leg,pain medications
+Injury To The Leg,physical therapy
+Stroke,Emergency medical attention
+Stroke,"medication (clot-busting drugs, anticoagulants)"
+Stroke,supportive care
+Stroke,"rehabilitation (physical therapy, speech therapy)"
+Stroke,"lifestyle modifications (diet, exercise, smoking cessation)"
+Stroke,addressing underlying risk factors
+Huntington Disease,Supportive care
+Huntington Disease,medications (to manage symptoms)
+Huntington Disease,therapy
+Mononucleosis,Rest
+Mononucleosis,pain relievers
+Mononucleosis,fluids
+Mononucleosis,symptom management
+Hallucinogen Use Disorder,"Counseling or therapy (such as cognitive-behavioral therapy, motivational interviewing)"
+Hallucinogen Use Disorder,support groups
+Hallucinogen Use Disorder,addressing underlying psychological or social factors
+Hallucinogen Use Disorder,harm reduction strategies
+Hallucinogen Use Disorder,ongoing monitoring and support
+Ependymoma,Surgery
+Ependymoma,radiation therapy
+Ependymoma,chemotherapy
+Ependymoma,targeted therapy
+Ependymoma,rehabilitation
+Lymphoma,Chemotherapy
+Lymphoma,radiation therapy
+Lymphoma,immunotherapy
+Lymphoma,targeted therapy
+Urinary Tract Infection (Uti),Antibiotics safe for pregnancy
+Urinary Tract Infection (Uti),maintaining good hygiene
+Urinary Tract Infection (Uti),urine culture and sensitivity testing to guide antibiotic selection
+Transient Ischemic Attack,Antiplatelet medications
+Transient Ischemic Attack,Carotid endarterectomy
+Transient Ischemic Attack,Anticoagulant medications
+Transient Ischemic Attack,Lifestyle modifications
+Normal-Tension Glaucoma,"Eye drops to lower intraocular pressure (e.g., prostaglandin analogs, beta blockers, alpha agonists, carbonic anhydrase inhibitors)"
+Normal-Tension Glaucoma,"oral medications (e.g., carbonic anhydrase inhibitors)"
+Normal-Tension Glaucoma,laser trabeculoplasty
+Normal-Tension Glaucoma,"surgical procedures (e.g., trabeculectomy, glaucoma drainage implants)"
+Thyroid Disease,"Medications (thyroid hormone replacement, antithyroid drugs)"
+Thyroid Disease,radioactive iodine therapy
+Thyroid Disease,surgery (in some cases)
+Bladder Cancer,Surgery
+Bladder Cancer,chemotherapy
+Bladder Cancer,radiation therapy
+Fracture Of The Arm,Immobilization (cast or splint)
+Fracture Of The Arm,pain management
+Fracture Of The Arm,physical therapy
+Fracture Of The Arm,surgery (in complex fractures)
+Mucocele,surgical removal if necessary
+Kidney Failure,Treatment depends on the underlying cause and may include medications to manage blood pressure and symptoms
+Kidney Failure,"dietary modifications (restricting salt, protein, and potassium)"
+Kidney Failure,dialysis (hemodialysis or peritoneal dialysis) or kidney transplantation (in end-stage kidney failure)
+Kidney Failure,treatment of complications
+Kidney Failure,management of fluid and electrolyte balance
+Kidney Failure,"lifestyle modifications (exercise, quitting smoking, healthy diet)"
+Chagas Disease,Antiparasitic medications
+Chagas Disease,medications to manage symptoms
+Chagas Disease,supportive care
+Leukemia,Chemotherapy
+Leukemia,radiation therapy
+Leukemia,stem cell transplant
+Leukemia,targeted therapy
+Leukemia,supportive care
+Vesicoureteral Reflux,Antibiotics
+Vesicoureteral Reflux,bladder training exercises
+Vesicoureteral Reflux,surgical correction (in some cases)
+Endometriosis,"Pain management (such as nonsteroidal anti-inflammatory drugs [NSAIDs], hormonal contraceptives, or progestins)"
+Endometriosis,hormone therapy (such as gonadotropin-releasing hormone [GnRH] agonists or oral contraceptives)
+Endometriosis,surgical interventions (such as laparoscopic excision or hysterectomy)
+Endometriosis,fertility treatments (if pregnancy is desired)
+Endometriosis,"lifestyle modifications (such as regular exercise, stress management)"
+Endometriosis,complementary therapies (such as acupuncture or dietary changes)
+Psoriasis,"Topical treatments (corticosteroids, salicylic acid)"
+Psoriasis,"systemic medications (retinoids, immunosuppressants)"
+Psoriasis,phototherapy
+Infection Of Open Wound,Cleaning and irrigation of the wound
+Infection Of Open Wound,antibiotic therapy (oral or intravenous)
+Infection Of Open Wound,wound dressings
+Infection Of Open Wound,wound debridement (if necessary)
+Infection Of Open Wound,tetanus prophylaxis
+Anemia,Iron supplementation
+Anemia,dietary changes (iron-rich foods)
+Anemia,managing underlying causes (such as treating iron deficiency or vitamin B12 deficiency)
+Anemia,prenatal vitamins
+Spondylosis,"Medications (pain relievers, muscle relaxants)"
+Spondylosis,physical therapy
+Spondylosis,exercise
+Spondylosis,posture improvement
+Spondylosis,heat or cold therapy
+Spondylosis,spinal injections
+Spondylosis,surgery (in severe cases or if conservative treatments fail)
+Acute Otitis Media,Antibiotics
+Acute Otitis Media,"pain relievers (e.g., acetaminophen, ibuprofen)"
+Acute Otitis Media,warm compresses
+Acute Otitis Media,ear drops
+Acute Otitis Media,tympanostomy tubes (in some cases)
+Fracture,Immobilization
+Fracture,Surgery
+Fracture,Rehabilitation
+Round Ligament Pain,Resting
+Round Ligament Pain,changing positions slowly
+Round Ligament Pain,warm compresses
+Round Ligament Pain,gentle stretching
+Round Ligament Pain,avoiding sudden movements
+Autism,Behavioral therapy
+Autism,educational interventions
+Autism,speech and language therapy
+Autism,medications for associated symptoms
+Pleomorphic Adenoma,Surgical excision
+Otosclerosis,Hearing aids
+Otosclerosis,surgical interventions (such as stapedectomy or stapedotomy to replace the affected bone in the middle ear)
+Otosclerosis,sodium fluoride therapy (to slow down the progression of the condition)
+Otosclerosis,communication strategies and support (such as lip-reading or sign language)
+Otosclerosis,regular hearing assessments
+Bulimia Nervosa,Psychotherapy (such as cognitive-behavioral therapy or dialectical behavior therapy)
+Bulimia Nervosa,nutritional counseling
+Bulimia Nervosa,medications (in some cases)
+Bulimia Nervosa,support groups
+Poisoning Due To Analgesics,Immediate medical attention
+Poisoning Due To Analgesics,activated charcoal administration
+Poisoning Due To Analgesics,supportive care
+Poisoning Due To Analgesics,antidote (if available)
+Poisoning Due To Analgesics,treatment for complications
+Pseudohypoparathyroidism,Calcium and vitamin D supplementation
+Pseudohypoparathyroidism,management of complications
+Pseudohypoparathyroidism,hormone replacement therapy (if necessary)
+Dermatitis Due To Sun Exposure,Topical corticosteroids
+Dermatitis Due To Sun Exposure,moisturizers
+Dermatitis Due To Sun Exposure,avoiding sun exposure
+Anemia Due To Malignancy,Treating underlying malignancy
+Anemia Due To Malignancy,blood transfusions
+Anemia Due To Malignancy,"medications (erythropoiesis-stimulating agents, iron supplements)"
+Hyperhidrosis,Antiperspirants
+Hyperhidrosis,"medications (anticholinergics, beta blockers)"
+Hyperhidrosis,iontophoresis
+Hyperhidrosis,Botox injections
+Hyperhidrosis,"surgical interventions (sympathectomy, sweat gland removal)"
+Otitis Media,Antibiotics (if bacterial infection)
+Otitis Media,pain relievers
+Otitis Media,observation (in some cases)
+Benign Kidney Cyst,Observation
+Benign Kidney Cyst,medication (if needed)
+Benign Kidney Cyst,surgery (in rare cases)
+Pain After An Operation,Pain medications
+Pain After An Operation,ice packs
+Pain After An Operation,rest
+Pain After An Operation,wound care
+Chronic Knee Pain,Pain management
+Chronic Knee Pain,physical therapy
+Chronic Knee Pain,lifestyle modifications
+Chronic Knee Pain,knee braces or supports
+Volvulus,Emergency surgery to untwist the affected organ and restore blood flow
+Scurvy,Vitamin C supplementation
+Scurvy,dietary changes
+Scurvy,oral hygiene maintenance
+Urinary Stones (Kidney Stones),Pain management
+Urinary Stones (Kidney Stones),increased fluid intake
+Urinary Stones (Kidney Stones),medications to help pass the stones
+Urinary Stones (Kidney Stones),procedures or surgery
+Injury To The Finger,"RICE method (Rest, Ice, Compression, Elevation)"
+Injury To The Finger,splinting
+Injury To The Finger,pain medication
+Injury To The Finger,physical therapy
+Injury To The Finger,surgery (in severe cases)
+Retinal Detachment,"Surgical intervention (pneumatic retinopexy, scleral buckle, vitrectomy)"
+Retinal Detachment,laser therapy
+Retinal Detachment,cryotherapy
+Retinal Detachment,gas or silicone oil injection
+Retinal Detachment,positioning
+Retinal Detachment,regular eye exams
+Chronic Rheumatic Fever,Antibiotics (to treat streptococcal infections)
+Chronic Rheumatic Fever,anti-inflammatory medications
+Chronic Rheumatic Fever,medications for heart complications
+Acute Bronchospasm,Bronchodilators (inhaled medications)
+Acute Bronchospasm,corticosteroids
+Acute Bronchospasm,supplemental oxygen (if needed)
+Vulvodynia,Topical medications (such as lidocaine or estrogen creams)
+Vulvodynia,nerve blocks
+Vulvodynia,physical therapy (including pelvic floor muscle relaxation exercises)
+Vulvodynia,cognitive-behavioral therapy (CBT)
+Vulvodynia,biofeedback
+Vulvodynia,medications (such as tricyclic antidepressants or anticonvulsants)
+Vulvodynia,vulvar care and hygiene practices
+Vulvodynia,stress management techniques
+Vulvodynia,alternative therapies (such as acupuncture or herbal remedies)
+Other Specified Feeding Or Eating Disorder (Osfed),Treatment is based on the specific symptoms and can include a combination of psychotherapy
+Other Specified Feeding Or Eating Disorder (Osfed),nutritional counseling
+Other Specified Feeding Or Eating Disorder (Osfed),medical monitoring
+Other Specified Feeding Or Eating Disorder (Osfed),and medications as necessary
+Anemia Due To Chronic Kidney Disease,Erythropoiesis-stimulating agents (ESA)
+Anemia Due To Chronic Kidney Disease,iron supplementation
+Anemia Due To Chronic Kidney Disease,blood transfusions (in severe cases)
+Pemphigus,Corticosteroids
+Pemphigus,immunosuppressants
+Pemphigus,wound care
+Syphilis,Antibiotics (usually penicillin)
+Syphilis,treatment of complications
+Syphilis,regular follow-up and testing
+Omphalitis,Antibiotics
+Omphalitis,wound care
+Omphalitis,surgical intervention (in severe cases)
+Idiopathic Nonmenstrual Bleeding,"Evaluation to rule out underlying causes (such as hormonal imbalances, polyps, infections, or uterine abnormalities)"
+Idiopathic Nonmenstrual Bleeding,"hormonal therapy (such as birth control pills, hormone replacement therapy)"
+Idiopathic Nonmenstrual Bleeding,non-hormonal medications (such as tranexamic acid)
+Idiopathic Nonmenstrual Bleeding,dilation and curettage (if necessary to remove excessive tissue or investigate the cause)
+Idiopathic Nonmenstrual Bleeding,endometrial ablation (in some cases)
+Idiopathic Nonmenstrual Bleeding,hysteroscopy (to examine the uterus)
+Idiopathic Nonmenstrual Bleeding,surgery (in rare cases)
+Idiopathic Nonmenstrual Bleeding,counseling or support for emotional well-being
+Myofascial Pain Syndrome,Physical therapy
+Myofascial Pain Syndrome,trigger point injections
+Myofascial Pain Syndrome,dry needling
+Myofascial Pain Syndrome,"medications (such as pain relievers, muscle relaxants)"
+Myofascial Pain Syndrome,relaxation techniques
+Myofascial Pain Syndrome,stress management
+Myofascial Pain Syndrome,massage therapy
+Myofascial Pain Syndrome,myofascial release
+Myofascial Pain Syndrome,heat or cold therapy
+Vocal Cord Polyp,Voice Rest
+Vocal Cord Polyp,Speech Therapy
+Vocal Cord Polyp,Surgical Removal
+Rotator Cuff Injury,Non-surgical treatment options: Rest
+Rotator Cuff Injury,ice or heat therapy
+Rotator Cuff Injury,pain medications
+Rotator Cuff Injury,physical therapy exercises
+Rotator Cuff Injury,Arthroscopic surgery
+Fibromyalgia,"Multidisciplinary approach: Medications for pain management (such as analgesics, antidepressants, and anticonvulsants)"
+Fibromyalgia,physical therapy
+Fibromyalgia,occupational therapy
+Fibromyalgia,cognitive-behavioral therapy
+Fibromyalgia,relaxation techniques
+Fibromyalgia,stress management
+Fibromyalgia,exercise programs
+Hypercalcemia,Treating underlying cause
+Hypercalcemia,hydration
+Hypercalcemia,medications
+Secondary Glaucoma,"Treatment of the underlying condition (e.g., medication adjustments, surgery, trauma management, tumor removal, inflammation control)"
+Drug Reaction,Discontinuation of the offending drug
+Drug Reaction,supportive care
+Drug Reaction,antihistamines
+Drug Reaction,corticosteroids (in severe cases)
+Acute Sinusitis,"Home remedies (such as nasal saline irrigation, steam inhalation)"
+Acute Sinusitis,over-the-counter pain relievers (such as acetaminophen or ibuprofen)
+Acute Sinusitis,nasal decongestants (for short-term use)
+Acute Sinusitis,nasal corticosteroids (to reduce inflammation)
+Acute Sinusitis,plenty of fluids and rest
+Acute Sinusitis,warm compresses
+Acute Sinusitis,avoidance of irritants (such as smoke or allergens)
+Acute Sinusitis,prescription antibiotics (if bacterial infection is suspected or confirmed)
+Acute Sinusitis,management of underlying causes (such as allergies or nasal polyps)
+Acute Sinusitis,symptom relief medications (such as cough suppressants or antihistamines)
+Polycystic Ovarian Syndrome,"Lifestyle changes (diet, exercise, weight management)"
+Polycystic Ovarian Syndrome,hormonal contraceptives
+Polycystic Ovarian Syndrome,fertility treatments (if needed)
+Complex Regional Pain Syndrome (Crps),"Medications (such as pain relievers, corticosteroids, anticonvulsants)"
+Complex Regional Pain Syndrome (Crps),physical therapy
+Complex Regional Pain Syndrome (Crps),sympathetic nerve blocks
+Complex Regional Pain Syndrome (Crps),spinal cord stimulation
+Complex Regional Pain Syndrome (Crps),occupational therapy
+Complex Regional Pain Syndrome (Crps),mirror therapy
+Complex Regional Pain Syndrome (Crps),psychotherapy
+Complex Regional Pain Syndrome (Crps),graded motor imagery
+Complex Regional Pain Syndrome (Crps),stress management techniques
+Optic Neuritis,High-dose intravenous corticosteroids
+Optic Neuritis,treatment of underlying cause
+Optic Neuritis,symptom management
+Optic Neuritis,visual rehabilitation
+Adrenal Cancer,Surgery (adrenalectomy)
+Adrenal Cancer,chemotherapy
+Adrenal Cancer,radiation therapy
+Adrenal Cancer,targeted therapy
+Adrenal Cancer,hormone replacement therapy
+Intracranial Abscess,Antibiotics
+Intracranial Abscess,surgical drainage or removal of the abscess
+Intracranial Abscess,supportive care
+Adenoid Cystic Carcinoma,Surgery
+Adenoid Cystic Carcinoma,Radiation therapy
+Fracture Of The Patella,"Immobilization (splint, cast, or brace)"
+Fracture Of The Patella,pain management
+Fracture Of The Patella,physical therapy
+Fracture Of The Patella,exercises to restore mobility and strength
+Fracture Of The Patella,potential surgical intervention (in severe cases or if displacement is present)
+Restless Leg Syndrome,"Lifestyle changes (such as regular exercise, avoiding triggers like caffeine)"
+Restless Leg Syndrome,good sleep hygiene (maintaining a regular sleep schedule)
+Restless Leg Syndrome,leg massages or stretching exercises
+Restless Leg Syndrome,hot or cold packs
+Restless Leg Syndrome,"medication therapy (such as dopamine agonists, anticonvulsants, opioids)"
+Restless Leg Syndrome,iron supplementation (if iron deficiency is present)
+Cold Sore,Antiviral medications (topical or oral)
+Cold Sore,pain relievers
+Cold Sore,antiviral creams
+Cold Sore,self-care measures
+Chronic Kidney Disease,Management of underlying conditions (such as diabetes or high blood pressure)
+Chronic Kidney Disease,"lifestyle modifications (such as healthy diet, regular exercise, smoking cessation)"
+Chronic Kidney Disease,medications (such as ACE inhibitors or diuretics)
+Chronic Kidney Disease,dialysis (in advanced stages)
+Chronic Kidney Disease,kidney transplant (in end-stage kidney disease)
+Chronic Kidney Disease,management of associated complications (such as anemia or bone disease)
+Chronic Kidney Disease,regular monitoring and follow-up with a nephrologist
+Chronic Kidney Disease,education and support for self-care
+Goiter,"Treatment depends on the underlying cause (medication, radioactive iodine therapy, surgery)"
+Type 1 Diabetes,Insulin therapy
+Type 1 Diabetes,Blood sugar monitoring
+Type 1 Diabetes,Healthy eating
+Type 1 Diabetes,Regular exercise
+Dislocation Of The Elbow,Closed reduction (realigning the bones without surgery)
+Dislocation Of The Elbow,immobilization (splint or cast)
+Dislocation Of The Elbow,physical therapy
+Dislocation Of The Elbow,pain management
+Dislocation Of The Elbow,surgical intervention (in complex or recurrent cases)
+Rabies,Immediate medical attention (post-exposure prophylaxis)
+Rabies,wound care
+Rabies,administration of rabies vaccine and immunoglobulin
+Rabies,supportive care
+Rabies,monitoring and management of symptoms
+Contact Dermatitis,Avoiding the trigger
+Contact Dermatitis,corticosteroid creams or ointments
+Contact Dermatitis,antihistamines
+Hemophilia,Replacement therapy with clotting factor concentrates
+Hemophilia,medications to control bleeding
+Hemophilia,physical therapy
+Hemophilia,joint protection measures
+Hemophilia,genetic counseling and testing for family members
+Open Wound From Surgical Incision,"Wound care (cleaning, dressing changes)"
+Open Wound From Surgical Incision,antibiotics (if infection is present)
+Open Wound From Surgical Incision,surgical interventions
+Chronic Migraine,"Medications (such as preventive medications, pain relievers, triptans)"
+Chronic Migraine,"lifestyle modifications (such as identifying triggers, stress management, regular sleep patterns)"
+Chronic Migraine,relaxation techniques
+Chronic Migraine,biofeedback
+Chronic Migraine,cognitive-behavioral therapy
+Chronic Migraine,nerve blocks
+Chronic Migraine,Botox injections
+Chronic Migraine,neuromodulation devices
+Chronic Migraine,acupuncture
+Hyperkalemia,Treatment of underlying cause
+Hyperkalemia,medications to reduce potassium levels
+Hyperkalemia,dietary modifications
+Hyperkalemia,dialysis (in severe cases)
+Fibromyalgia,"Medications (such as pain relievers, antidepressants, anticonvulsants)"
+Fibromyalgia,stress management techniques
+Fibromyalgia,exercise
+Fibromyalgia,good sleep hygiene
+Bipolar Disorder,"Medications (mood stabilizers, antipsychotics)"
+Bipolar Disorder,therapy
+Sedatives Poisoning,Immediate medical attention
+Sedatives Poisoning,supportive care
+Sedatives Poisoning,antidote administration
+Migraine,pain relief medication
+Migraine,rest
+Migraine,cold compress
+Plantar Fasciitis,Rest
+Plantar Fasciitis,stretching exercises
+Plantar Fasciitis,orthotic devices
+Plantar Fasciitis,physiotherapy
+Priapism,"Medical intervention (aspiration, medication, surgery)"
+Gestational Hypertension,Monitoring blood pressure
+Gestational Hypertension,"lifestyle modifications (such as salt restriction, regular exercise)"
+Gestational Hypertension,medication (such as antihypertensive drugs) if necessary
+Gestational Hypertension,close monitoring by healthcare provider
+Pyelonephritis,"Antibiotics (such as fluoroquinolones, cephalosporins, or trimethoprim-sulfamethoxazole) to target the specific bacteria causing the infection"
+Pyelonephritis,adequate hydration
+Pyelonephritis,pain management (such as over-the-counter pain relievers or prescription medications)
+Pyelonephritis,hospitalization (for severe cases or complications)
+Pyelonephritis,urine culture to guide antibiotic therapy
+Drug Abuse (Cocaine),Medical detoxification
+Drug Abuse (Cocaine),counseling
+Drug Abuse (Cocaine),behavioral therapies
+Drug Abuse (Cocaine),support groups
+Gout,"Medications (nonsteroidal anti-inflammatory drugs, colchicine)"
+Gout,lifestyle changes
+Narcolepsy,Stimulant medications
+Narcolepsy,antidepressants
+Narcolepsy,lifestyle modifications
+Narcolepsy,scheduled naps
+Submandibular Stones,Hydration
+Submandibular Stones,Saliva stimulation
+Submandibular Stones,Stone removal
+Dental Caries,Dental fillings
+Dental Caries,crowns
+Dental Caries,root canal treatment
+Dental Caries,tooth extraction (in severe cases)
+Dental Caries,oral hygiene practices (brushing and flossing)
+Dental Caries,regular dental check-ups
+Dental Caries,fluoride treatments
+Dental Caries,dietary modifications (reducing sugary and acidic foods and drinks)
+Dental Caries,dental sealants (for prevention)
+Dental Caries,education on proper oral care
+Vitamin B12 Deficiency,Vitamin B12 supplementation (such as oral supplements or injections)
+Vitamin B12 Deficiency,"dietary changes to include B12-rich foods (such as meat, fish, eggs, and dairy products)"
+Vitamin B12 Deficiency,identification and management of underlying causes (such as pernicious anemia or malabsorption disorders)
+Vitamin B12 Deficiency,management of associated symptoms or complications (such as nerve pain or balance problems)
+Vitamin B12 Deficiency,regular monitoring of B12 levels and treatment adjustment
+Testicular Cancer,Surgery (orchiectomy)
+Testicular Cancer,chemotherapy
+Testicular Cancer,radiation therapy
+Testicular Cancer,surveillance (for some cases)
+Peyronie Disease,Medications
+Peyronie Disease,traction therapy
+Peyronie Disease,surgery
+Hepatitis Due To A Toxin,Supportive care
+Hepatitis Due To A Toxin,removal or avoidance of the toxic substance
+Hepatitis Due To A Toxin,management of symptoms
+Foreign Body In The Throat,Immediate medical attention
+Foreign Body In The Throat,removal of the foreign body
+Foreign Body In The Throat,evaluation for any complications
+Stenosis Of The Tear Duct,Tear duct probing
+Stenosis Of The Tear Duct,dilation
+Stenosis Of The Tear Duct,surgical correction
+Lateral Epicondylitis (Tennis Elbow),Rest
+Lateral Epicondylitis (Tennis Elbow),ice or cold therapy
+Lateral Epicondylitis (Tennis Elbow),compression
+Lateral Epicondylitis (Tennis Elbow),elbow brace or strap
+Lateral Epicondylitis (Tennis Elbow),pain relievers
+Lateral Epicondylitis (Tennis Elbow),physical therapy exercises
+Lateral Epicondylitis (Tennis Elbow),corticosteroid injections (in severe cases)
+Lateral Epicondylitis (Tennis Elbow),ergonomic modifications
+Attention Deficit Hyperactivity Disorder (Adhd),Behavioral therapy
+Attention Deficit Hyperactivity Disorder (Adhd),parent training programs
+Attention Deficit Hyperactivity Disorder (Adhd),medication (such as stimulants or non-stimulants)
+Attention Deficit Hyperactivity Disorder (Adhd),individualized education plans (IEPs) for academic support
+Attention Deficit Hyperactivity Disorder (Adhd),accommodations and modifications in school
+Attention Deficit Hyperactivity Disorder (Adhd),psychoeducation
+Attention Deficit Hyperactivity Disorder (Adhd),counseling
+Tuberous Sclerosis,"Medications (anti-seizure, behavioral, etc.)"
+Tuberous Sclerosis,surgery (for tumor removal)
+Tuberous Sclerosis,"therapy (physical, occupational, speech)"
+Tuberous Sclerosis,educational interventions
+Tuberous Sclerosis,support services
+Tuberous Sclerosis,genetic counseling
+Tuberous Sclerosis,monitoring of organ involvement
+Pulmonic Valve Disease,"Medications (such as diuretics, beta-blockers, or calcium channel blockers)"
+Pulmonic Valve Disease,surgical interventions (such as balloon valvuloplasty or valve replacement)
+Pulmonic Valve Disease,"lifestyle modifications (such as regular exercise, heart-healthy diet, smoking cessation)"
+Pulmonic Valve Disease,regular follow-up with a cardiologist
+Pelvic Organ Prolapse,Pelvic floor exercises
+Pelvic Organ Prolapse,pessary use
+Pelvic Organ Prolapse,hormone therapy
+Pelvic Organ Prolapse,surgical repair (in severe cases)
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",Gradual tapering off sedatives
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",hypnotics
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",or anxiolytics under medical supervision
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",counseling or therapy (such as cognitive-behavioral therapy)
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",support groups
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",addressing underlying psychological or social factors
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",lifestyle changes
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",addressing co-occurring mental health conditions
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",harm reduction strategies
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",ongoing monitoring and support
+Atrial Fibrillation,"Medications (antiarrhythmics, anticoagulants)"
+Atrial Fibrillation,electrical cardioversion
+Atrial Fibrillation,catheter ablation
+Atrial Fibrillation,lifestyle changes
+Asthma,"Long-term control medications (such as inhaled corticosteroids, long-acting beta-agonists)"
+Asthma,quick-relief medications (such as short-acting beta-agonists)
+Asthma,"avoidance of triggers (such as allergens, smoke)"
+Asthma,regular monitoring of symptoms and lung function
+Asthma,development of an asthma action plan
+Asthma,proper inhaler technique
+Asthma,regular follow-up with a healthcare provider
+Asthma,emergency medications (such as oral corticosteroids) as needed
+Edward Syndrome,Supportive care
+Edward Syndrome,addressing associated medical issues
+Edward Syndrome,early intervention programs
+Edward Syndrome,palliative care
+West Nile Virus,Supportive care
+West Nile Virus,symptom management
+West Nile Virus,prevention of mosquito bites
+Obesity,Antifungal medication eg Amphotericin B
+Obesity,Fluconazole
+Obesity,supportive care
+Hypertension,medication
+Hypertension,diet change
+Hypertension,exercise
+Sialolithiasis,Warm compresses
+Sialolithiasis,Saliva stimulation
+Sialolithiasis,Sialagogues
+Sialolithiasis,Stone removal
+Hyperopia,Eyeglasses
+Hyperopia,contact lenses
+Hyperopia,refractive surgery
+Liver Cancer,Surgery
+Liver Cancer,Radiation therapy
+Liver Cancer,Chemotherapy
+Liver Cancer,Targeted therapy
+Liver Cancer,Immunotherapy
+Liver Cancer,Radiofrequency ablation
+Liver Cancer,Transarterial chemoembolization (TACE)
+Liver Cancer,Selective internal radiation therapy (SIRT)
+Liver Cancer,Palliative care
+Liver Cancer,Clinical trials
+Chalazion,Warm compresses (to help soften and promote drainage of the blocked oil gland)
+Chalazion,gentle massage of the affected area
+Chalazion,eyelid hygiene (keeping the area clean)
+Chalazion,over-the-counter lubricating eye drops
+Chalazion,topical antibiotic ointments (if there is a risk of infection)
+Chalazion,corticosteroid injections (for larger or persistent chalazia)
+Chalazion,surgical drainage or excision (in rare cases or if conservative treatments are ineffective)
+Hypocalcemia,Calcium and vitamin D supplements
+Hypocalcemia,treating underlying causes
+Hypocalcemia,intravenous calcium (in severe cases)
+Viral Warts,"Topical treatments (salicylic acid, cryotherapy)"
+Viral Warts,laser therapy
+Viral Warts,surgical removal
+Viral Warts,immune therapy (for persistent or recurrent cases)
+Spondylitis,"Medication (such as nonsteroidal anti-inflammatory drugs, corticosteroids, disease-modifying antirheumatic drugs)"
+Spondylitis,physical therapy (including stretching and strengthening exercises)
+Spondylitis,heat or cold therapy
+Spondylitis,posture correction techniques
+Spondylitis,"lifestyle modifications (such as regular exercise, weight management)"
+Spondylitis,assistive devices (such as braces or supports)
+Spondylitis,surgical intervention (in rare cases)
+Spondylitis,pain management techniques (such as acupuncture or transcutaneous electrical nerve stimulation)

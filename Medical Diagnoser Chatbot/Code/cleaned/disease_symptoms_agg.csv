@@ -1,0 +1,423 @@
+disease_name,symptoms
+(Vertigo) Paroymsal Positional Vertigo,headache; loss_of_balance; nausea; spinning_movements; unsteadiness; vomiting
+AIDS,extra_marital_contacts; high_fever; muscle_wasting; patches_in_throat
+Abdominal Hernia,discomfort_or_pain; visible_bulge_or_swelling
+Abdominal Injury,abdominal_pain; blood_in_urine_or_stool; bruising; changes_in_bowel_movements; difficulty_breathing; nausea; swelling; tenderness; vomiting
+Abscess,fever; pain; pus_formation; redness; swelling
+Abscess Of Nose,discharge_from_the_nose; pain; redness; swelling
+Abscess Of The Lung,chest_pain; cough_with_phlegm_or_pus; fatigue; fever; shortness_of_breath
+Achalasia,difficulty_swallowing
+Acinic Cell Carcinoma,facial_changes; lump; swelling
+Acne,blackheads; pus_filled_pimples; scurring; skin_rash
+Actinic Keratosis,rough; scaly_patches_on_the_skin; usually_in_sun-exposed_areas
+Acute Bronchospasm,chest_tightness; shortness_of_breath; wheezing
+Acute Glaucoma,blurred_vision; halos_around_lights; severe_eye_pain
+Acute Kidney Injury,decreased_urine_output; fatigue; fluid_retention
+Acute Otitis Media,ear_pain; fever; fluid_drainage_from_the_ear; hearing_loss_or_muffled_hearing_in_the_affected_ear
+Acute Pancreatitis,fever; jaundice; nausea; rapid_pulse; severe_upper_abdominal_pain; swollen_and_tender_abdomen; vomiting
+Acute Sinusitis,cough; facial_pain_or_pressure; fatigue; fever_(in_some_cases); headache; nasal_congestion; post-nasal_drip; thick_nasal_discharge
+Adenoid Cystic Carcinoma,facial_numbness; lump; swelling; tingling
+Adrenal Cancer,abdominal_or_back_pain; hormonal_imbalances; unexplained_weight_loss
+Alcohol Intoxication,confusion; impaired_coordination; slurred_speech
+Alcohol Use Disorder,"continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_issues); cravings_for_alcohol; inability_to_control_or_limit_alcohol_consumption; neglecting_responsibilities; tolerance_to_alcohol; withdrawal_symptoms_(such_as_tremors,_anxiety,_sweating)_when_attempting_to_stop_or_reduce_alcohol_use"
+Alcoholic Hepatitis,abdominal_pain; distention_of_abdomen; fluid_overload; history_of_alcohol_consumption; swelling_of_stomach; vomiting; yellowish_skin
+Allergy,chills; continuous_sneezing; shivering; watering_from_eyes
+Alopecia,hair_loss_or_balding; patchy_or_generalized_hair_loss
+Amyloidosis,fatigue; organ_dysfunction; weight_loss
+Anal Fissure,pain_during_bowel_movements; rectal_bleeding
+Anemia,fatigue; pale_skin; shortness_of_breath; weakness
+Anemia Due To Chronic Kidney Disease,fatigue; pale_skin; weakness
+Anemia Due To Malignancy,fatigue; pale_skin; shortness_of_breath; weakness
+Anemia Of Chronic Disease,decreased_exercise_tolerance; fatigue; pale_skin; shortness_of_breath; weakness
+Angle-Closure Glaucoma,blurred_vision; halos_around_lights; headache; nausea_and_vomiting; severe_eye_pain
+Anorexia Nervosa,distorted_body_image; extreme_weight_loss; fear_of_gaining_weight
+Antihypertensives Poisoning,dizziness; low_blood_pressure; nausea; slow_heart_rate; vomiting
+Antimicrobial Drugs Poisoning,diarrhea; nausea; neurological_symptoms; vomiting
+Anxiety,excessive_worrying; increased_heart_rate; panic_attacks; restlessness
+Aplastic Anemia,fatigue; frequent_infections; pale_skin; prolonged_bleeding_or_bruising; rapid_or_irregular_heartbeats; shortness_of_breath
+Arthritis,joint_pain; movement_stiffness; muscle_weakness; painful_walking; stiff_neck; stiffness; swelling; swelling_joints
+Asthma,breathlessness; chest_tightness; cough; coughing; especially_at_night_or_in_response_to_triggers_such_as_allergens_or_exercise; family_history; fatigue; high_fever; mucoid_sputum; recurrent_episodes_of_wheezing; shortness_of_breath
+Astigmatism,blurred_or_distorted_vision; eye_strain; headaches; uneven_curvature_of_cornea
+Atelectasis,chest_pain; difficulty_breathing; rapid_breathing
+Atrial Fibrillation,chest_pain_or_discomfort; dizziness_or_lightheadedness; fatigue; irregular_or_rapid_heartbeat; palpitations; shortness_of_breath
+Atrophic Vaginitis,frequent_urination; painful_intercourse; urinary_tract_infections; vaginal_burning; vaginal_dryness
+Attention Deficit Hyperactivity Disorder (Adhd),hyperactivity; impulsivity; inattention
+Autism,challenges_with_social_interaction; communication_difficulties; restricted_interests_or_repetitive_behaviors
+Avoidant/Restrictive Food Intake Disorder (Arfid),avoidance_or_restriction_of_certain_foods_or_entire_food_groups; significant_weight_loss_or_failure_to_gain_weight
+Balanitis,inflammation_of_the_glans_penis_(tip_of_the_penis); pain; redness; swelling
+Bell Palsy,drooping_of_the_mouth_or_eyelid; facial_weakness_or_paralysis
+Benign Kidney Cyst,abdominal_or_flank_pain; blood_in_urine; frequent_urination
+Benzodiazepine Use Disorder,"continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_risks); drowsiness; memory_impairment; poor_coordination; reduced_anxiety; relaxation; sedation; withdrawal_symptoms_(such_as_rebound_anxiety,_insomnia,_tremors)_when_attempting_to_stop_or_reduce_benzodiazepine_use"
+Binge Eating Disorder,recurrent_episodes_of_binge_eating_without_compensatory_behaviors
+Bipolar Disorder,depressive_episodes; manic_episodes; mood_swings
+Bladder Cancer,blood_in_urine; frequent_urination; pelvic_pain
+Bladder Disorder,frequent_urination; pelvic_pain; urgency
+Bone Cancer,bone_pain; fatigue; fractures; unexplained_weight_loss
+Bone Spur Of The Calcaneus,especially_when_walking_or_standing; heel_pain; inflammation_of_the_surrounding_tissue; swelling; tenderness
+Breast Cancer,breast_lump; breast_pain; changes_in_breast_size_or_shape; nipple_changes
+Bronchitis,chest_congestion; fatigue; persistent_cough_with_yellow_or_green_mucus
+Bulimia Nervosa,recurrent_episodes_of_binge_eating_followed_by_purging_behaviors
+Bursitis,joint_pain; limited_range_of_motion; swelling; tenderness
+Cannabis Use Disorder,"altered_perception_of_time; anxiety_or_paranoia_(in_some_individuals); bloodshot_eyes; continued_use_despite_negative_consequences_(such_as_relationship_problems,_job_difficulties); impaired_memory_and_concentration; increased_appetite; relaxation; withdrawal_symptoms_(such_as_irritability,_insomnia)_when_attempting_to_stop_or_reduce_cannabis_use"
+Carbon Monoxide Poisoning,confusion; dizziness; headache; nausea
+Carpal Tunnel Syndrome,and_pain_in_the_hand_and_fingers; numbness; tingling
+Cat Scratch Disease,fatigue; fever; headache; rash; swollen_lymph_nodes
+Cellulitis,lymph_node_enlargement; pain; redness; skin_changes; swelling; tenderness
+Cervical Spondylosis,back_pain; dizziness; loss_of_balance; neck_pain; weakness_in_limbs
+Chagas Disease,body_aches; fatigue; fever; heart_and_digestive_problems
+Chalazion,blurred_vision_(if_the_chalazion_affects_the_line_of_sight); localized_inflammation_and_swelling; mild_discomfort; painful; red_lump_or_swelling_on_the_eyelid; sensitivity_to_light; tenderness; usually_on_the_upper_eyelid
+Chancroid,painful_ulcers_or_sores_on_the_genital_area; swollen_lymph_nodes_in_the_groin
+Chickenpox,fatigue; headache; high_fever; itching; lethargy; loss_of_appetite; malaise; mild_fever; red_spots_over_body; skin_rash; swelled_lymph_nodes
+Choledocholithiasis,abdominal_pain_(often_in_the_upper_right_quadrant); cholecystectomy; dark_urine; endoscopic_retrograde_cholangiopancreatography_(ercp)_with_stone_removal; jaundice; nausea; pale_stools; sphincterotomy; vomiting
+Cholesteatoma,dizziness_or_vertigo; ear_drainage; ear_pain; hearing_loss; tinnitus
+Chorioretinitis,blurred_vision; eye_pain; sensitivity_to_light
+Chronic Cholestasis,abdominal_pain; itching; loss_of_appetite; nausea; vomiting; yellowing_of_eyes; yellowish_skin
+Chronic Fatigue Syndrome,cognitive_difficulties; extreme_fatigue; unrefreshing_sleep
+Chronic Glaucoma,eye_pain_or_discomfort; gradual_vision_loss; halos_around_lights; peripheral_vision_impairment
+Chronic Headache,persistent_head_pain; tension_in_neck_and_shoulders
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),numbness; tingling_in_limbs; weakness
+Chronic Kidney Disease,blood_in_urine; decreased_appetite; difficulty_concentrating; fatigue; high_blood_pressure; increased_urination_or_urine_changes; swelling_of_the_legs_or_ankles
+Chronic Knee Pain,limited_range_of_motion; persistent_knee_pain; stiffness; swelling
+Chronic Migraine,disabling_migraines; recurrent
+Chronic Otitis Media,ear_pain; hearing_loss; recurrent_ear_infections
+Chronic Rheumatic Fever,fever; heart_inflammation; joint_pain; rash
+Chronic Sinusitis,cough; facial_pain_or_pressure; fatigue; nasal_congestion; postnasal_drip; thick_nasal_discharge
+Cirrhosis,abdominal_swelling_(ascites); confusion; easy_bruising_and_bleeding; fatigue; jaundice; loss_of_appetite; weight_loss
+Coagulation (Bleeding) Disorder,easy_bruising; excessive_bleeding_from_minor_cuts_or_abrasions; frequent_nosebleeds; heavy_menstrual_bleeding; prolonged_bleeding_after_injury_or_surgery
+Cold Sore,painful_blisters_on_the_lips_or_around_the_mouth; small
+Colonic Polyp,most_colonic_polyps_do_not_cause_symptoms._some_larger_polyps_or_certain_types_may_cause_rectal_bleeding_or_changes_in_bowel_habits; such_as_diarrhea_or_constipation.
+Common Cold,chest_pain; chills; congestion; continuous_sneezing; cough; fatigue; headache; high_fever; loss_of_smell; malaise; muscle_pain; phlegm; redness_of_eyes; runny_nose; sinus_pressure; sneezing; sore_throat; swelled_lymph_nodes; throat_irritation
+Complex Regional Pain Syndrome,abnormal_sweating; changes_in_skin_color_or_temperature; limited_range_of_motion; often_in_the_limbs; severe_and_chronic_pain; with_associated_swelling
+Complex Regional Pain Syndrome (Crps),changes_in_skin_color_or_temperature; changes_in_skin_temperature; intense_burning_pain; severe_and_persistent_pain; stiffness; swelling
+Concussion,confusion; dizziness; headache; memory_problems; mood_changes; nausea_or_vomiting; sensitivity_to_light_or_noise
+Conductive Hearing Loss,muffled_or_blocked_sound; reduced_hearing_sensitivity
+Congenital Glaucoma,cloudy_or_hazy_eyes; excessive_tearing; sensitivity_to_light
+Congenital Rubella,developmental_delays; hearing_loss; heart_defects; intellectual_disability; liver_or_spleen_enlargement; rash_at_birth; vision_problems
+Conjunctivitis Due To Allergy,itching; redness; swollen_eyelids; watery_discharge
+Contact Dermatitis,itchy; red_rash_caused_by_contact_with_irritants_or_allergens
+Conversion Disorder,blindness; neurological_symptoms_that_cannot_be_explained_by_a_medical_condition_or_injury; or_difficulty_speaking; seizures; such_as_paralysis
+Cornea Infection,blurred_or_decreased_vision; eye_redness; increased_sensitivity_to_light; pain_or_discomfort
+Corneal Abrasion,eye_pain; foreign_body_sensation; redness; sensitivity_to_light
+Corneal Disorder,blurred_or_hazy_vision; corneal_abrasions_or_ulcers; distorted_or_irregular_corneal_shape; dryness_or_excessive_tearing; excessive_tearing; eye_pain_or_discomfort; foreign_body_sensation; redness_or_irritation_of_the_eye; sensitivity_to_light_(photophobia); vision_loss
+Coronary Atherosclerosis,chest_pain_or_discomfort_(angina); dizziness; fatigue; heart_attack_(when_a_coronary_artery_becomes_completely_blocked); irregular_heartbeat; jaw_or_arm_pain_(in_some_cases); nausea; shortness_of_breath; sweating
+Cranial Nerve Palsy,depends_on_the_specific_cranial_nerve_involved; difficulty_swallowing_or_speaking; eye_movement_abnormalities; facial_weakness_or_paralysis; loss_of_sensation_in_the_face_or_other_areas; symptoms_can_include_vision_changes
+Crushing Injury,bruising; deformity; difficulty_moving_or_using_the_affected_area; severe_pain; swelling
+Cryptococcosis,cough; fatigue; fever; headache; meningitis; pneumonia
+Cryptorchidism,abnormal_positioning_of_the_testicle(s)_(higher_in_the_groin_area); absence_or_undescended_testicle(s); empty_scrotum; inguinal_hernia; smaller_or_underdeveloped_testicle(s)
+Cyst Of The Eyelid,painful_lump_or_swelling_on_the_eyelid; redness; tenderness
+Cystic Fibrosis,persistent_cough_with_thick_mucus; poor_growth_or_weight_gain; recurrent_lung_infections; salty-tasting_skin
+Dengue,back_pain; chills; fatigue; headache; high_fever; joint_pain; loss_of_appetite; malaise; muscle_pain; nausea; pain_behind_the_eyes; red_spots_over_body; skin_rash; vomiting
+Dengue Fever,bleeding_tendencies; high_fever; joint_and_muscle_pain; nausea_or_vomiting; rash; severe_headache
+Dental Caries,bad_breath; dark_spots_on_the_teeth; tooth_sensitivity; toothache; visible_pits_or_holes_in_the_teeth
+Dermatitis Due To Sun Exposure,blistering; itching; rash; redness; sunburn-like_rash
+Diabetes,blurred_and_distorted_vision; excessive_hunger; fatigue; increased_appetite; irregular_sugar_level; lethargy; obesity; polyuria; restlessness; weight_loss
+Diabetic Kidney Disease,fatigue; high_blood_pressure; increased_need_to_urinate; loss_of_appetite; nausea; swelling_in_the_legs_and_ankles
+Diabetic Retinopathy,blurred_or_distorted_vision; dark_or_empty_areas_in_the_visual_field; floaters; impaired_color_vision; vision_loss
+Dislocation Of The Ankle,inability_to_bear_weight; severe_pain; swelling
+Dislocation Of The Elbow,inability_to_move_the_elbow; numbness_or_tingling_in_the_hand/arm; severe_pain; swelling; visible_deformity
+Dislocation Of The Patella,inability_to_straighten_the_leg; knee_pain; swelling
+Diverticulosis,abdominal_pain; bloating; changes_in_bowel_movements
+Drug Abuse (Barbiturates),confusion; drowsiness; respiratory_depression; sedation; slurred_speech
+Drug Abuse (Cocaine),dilated_pupils; euphoria; high_blood_pressure; increased_energy; rapid_heart_rate; risk_of_heart_attack_or_stroke
+Drug Abuse (Methamphetamine),decreased_appetite; increased_energy_and_alertness; rapid_heartbeat
+Drug Reaction,burning_micturition; fever; itching; rash; respiratory_symptoms; skin_rash; spotting_urination; stomach_pain; swelling
+Drug Withdrawal,anxiety; drug_cravings; insomnia; irritability; nausea; restlessness; sweating; tremors; vomiting
+Dry Skin,dry; flaky_skin_with_itching
+Dysthymic Disorder,"lasting_for_at_least_two_years; persistent_depressive_symptoms_(low_mood,_lack_of_interest,_changes_in_sleep_and_appetite)"
+Ectopic Pregnancy,abdominal_pain_or_cramping; shoulder_pain_(if_the_fallopian_tube_ruptures); vaginal_bleeding
+Eczema,inflamed_skin; itchy; rash; red
+Edward Syndrome,"developmental_delays; distinct_facial_features_(small_jaw,_low-set_ears); heart_defects; intellectual_disability"
+Emphysema,chest_tightness; chronic_cough; fatigue; shortness_of_breath; weight_loss; wheezing
+Empyema,chest_pain; fever; productive_cough_with_foul-smelling_or_bloody_sputum
+Encephalitis,confusion; fever; headache; neurological_symptoms; seizures
+Endometrial Cancer,abnormal_vaginal_bleeding; changes_in_bowel_or_bladder_habits; pelvic_pain_or_discomfort
+Endometriosis,"heavy_menstrual_bleeding; infertility; painful_periods; pelvic_pain; pelvic_pain_(during_menstruation,_intercourse,_or_bowel_movements)"
+Endophthalmitis,blurred_vision; decreased_vision; discharge_from_the_eye; excessive_tearing; eye_pain; fever; floaters_(dark_spots_or_cobwebs_in_the_vision); increased_sensitivity_to_light_(photophobia); redness; swelling
+Ependymoma,changes_in_coordination_or_balance; headaches; nausea; seizures
+Esophageal Cancer,chest_pain; difficulty_swallowing; hoarseness; unintentional_weight_loss
+Esophageal Varices,black; swollen_blood_vessels_in_the_esophagus; tarry_stools; vomiting_blood
+Ethylene Glycol Poisoning-1,abdominal_pain; frequent_urination; general_malaise; increased_thirst; nausea; vomiting; weakness
+Ethylene Glycol Poisoning-2,apid_breathing; confusion; dizziness; headache; metabolic_acidosis; rapid_heart_rate; seizures
+Ethylene Glycol Poisoning-3,and_signs_of_fluid_overload; decreased_urine_output; severe_kidney_damage; swelling_in_the_legs_and_ankles
+Exfoliation Glaucoma,elevated_intraocular_pressure; visual_field_loss
+Extrapyramidal Effect Of Drugs,involuntary_movements; muscle_stiffness; tremors
+Eye Alignment Disorder,double_vision; eye_fatigue; head_tilting; poor_depth_perception
+Fat Embolism,chest_pain; confusion; neurological_symptoms; petechial_rash_(small_red_or_purple_spots); respiratory_distress
+Female Infertility Of Unknown Cause,age-related_factors; hormonal_imbalances; inability_to_conceive_after_one_year_of_unprotected_intercourse; irregular_or_absent_menstrual_cycles; other
+Fetal Alcohol Syndrome,developmental_delays; facial_abnormalities; growth_deficiencies; intellectual_disability
+Fibromyalgia,cognitive_difficulties_(fibro_fog); fatigue; mood_changes; sleep_disturbances; widespread_musculoskeletal_pain
+Flat Feet,difficulty_with_foot_and_ankle_movement; foot_fatigue; foot_pain_or_achiness; swelling
+Food Allergy,difficulty_breathing; gastrointestinal_symptoms; itching; rash; swelling
+Foreign Body In The Gastrointestinal Tract,abdominal_pain_or_discomfort; bowel_obstruction; chest_pain_or_pressure; choking_or_gagging; coughing_or_wheezing; difficulty_swallowing; drooling; gastrointestinal_bleeding; loss_of_appetite; nausea_or_vomiting; perforation_of_the_digestive_tract; respiratory_distress
+Foreign Body In The Throat,difficulty_swallowing_or_speaking; sensation_of_a_foreign_object_stuck_in_the_throat
+Fracture,bruising; deformity; difficulty_moving; loss_of_function; pain; swelling
+Fracture Of The Arm,bruising; deformity; limited_mobility_or_difficulty_moving_the_arm; pain; swelling
+Fracture Of The Neck,difficulty_moving_or_turning_the_head; numbness_or_weakness_in_the_arms_or_legs; severe_neck_pain; swelling; tenderness
+Fracture Of The Patella,bruising; deformity; difficulty_straightening_or_bending_the_knee; severe_pain; swelling
+Fracture Of The Rib,chest_pain; difficulty_breathing; tenderness_or_swelling_over_the_ribcage
+Fracture Of The Shoulder,limited_range_of_motion; shoulder_pain; swelling
+Fungal Infection,dischromic_patches; itching; nodal_skin_eruptions; skin_rash
+Fungal Infection Of The Skin,itching; peeling_skin; rash; redness
+GERD,acidity; chest_pain; cough; stomach_pain; ulcers_on_tongue; vomiting
+Gastroenteritis,dehydration; diarrhoea; sunken_eyes; vomiting
+Gastroenteritis (Stomach Flu),abdominal_pain_or_cramps; diarrhea; fever; nausea; vomiting
+Gastroesophageal Reflux Disease (GERD),acid_reflux; chest_pain; heartburn
+Gastrointestinal Hemorrhage,abdominal_pain; bloody_or_black_stools; vomiting_blood
+Gastroparesis,abdominal_pain; bloating; early_satiety; nausea; poor_appetite; vomiting
+Gestational Cholestasis,itchy_skin; particularly_on_the_hands_and_feet
+Gestational Diabetes,high_blood_sugar_levels_during_pregnancy
+Gestational Hypertension,high_blood_pressure_without_proteinuria_(preeclampsia)
+Glucocorticoid Deficiency,abdominal_pain; fatigue; low_blood_pressure; weakness; weight_loss
+Goiter,difficulty_swallowing_or_breathing; enlarged_thyroid_gland_in_the_neck; swelling_or_visible_protrusion
+Gonorrhea,abnormal_discharge_from_the_genitals; painful_urination; pelvic_pain
+Gout,intense_joint_pain; redness; swelling
+Gum Disease,bleeding_gums; red; swollen; tender_gums
+Hallucinogen Use Disorder,altered_perception_of_reality; anxiety_or_paranoia_(in_some_individuals); changes_in_sensory_experiences; feelings_of_connection_or_disconnection; flashbacks_(in_some_individuals); introspective_thoughts; visual_or_auditory_hallucinations
+Hashimoto Thyroiditis,constipation; depression; dry_skin; fatigue; muscle_aches_and_stiffness; sensitivity_to_cold; weight_gain
+Head And Neck Cancer,difficulty_swallowing; ear_pain; neck_mass; persistent_sore_throat; voice_changes; weight_loss
+Headache After Lumbar Puncture,throbbing_headache
+Heart Block,chest_pain_or_discomfort; dizziness; fainting; fatigue; irregular_heart_rhythms; shortness_of_breath
+Hemarthrosis,joint_swelling; limited_range_of_motion; pain; warmth
+Hemolytic Anemia,fatigue; jaundice; pale_skin; shortness_of_breath; weakness
+Hemophilia,excessive_bleeding_and_bruising; prolonged_bleeding_from_wounds_or_after_dental_work_or_surgery; spontaneous_bleeding_in_joints_or_muscles
+Hemorrhoids,bloody_stool; constipation; irritation_in_anus; itchy; or_painful_veins_in_the_rectal_area; pain_during_bowel_movements; pain_in_anal_region; swollen
+Hepatic Encephalopathy,confusion; forgetfulness; personality_changes; tremors
+Hepatitis A,abdominal_pain; dark_urine; diarrhoea; joint_pain; loss_of_appetite; mild_fever; muscle_pain; nausea; vomiting; yellowing_of_eyes; yellowish_skin
+Hepatitis B,abdominal_pain; dark_urine; fatigue; itching; lethargy; loss_of_appetite; malaise; receiving_blood_transfusion; receiving_unsterile_injections; yellow_urine; yellowing_of_eyes; yellowish_skin
+Hepatitis C,family_history; fatigue; loss_of_appetite; nausea; yellowing_of_eyes; yellowish_skin
+Hepatitis D,abdominal_pain; dark_urine; fatigue; joint_pain; loss_of_appetite; nausea; vomiting; yellowing_of_eyes; yellowish_skin
+Hepatitis Due To A Toxin,abdominal_pain; fatigue; jaundice; nausea; vomiting
+Hepatitis E,abdominal_pain; acute_liver_failure; coma; dark_urine; fatigue; high_fever; joint_pain; loss_of_appetite; nausea; stomach_bleeding; vomiting; yellowing_of_eyes; yellowish_skin
+Herpangina,difficulty_swallowing; fever; loss_of_appetite; painful_sores_or_blisters_in_the_mouth_and_throat; sore_throat
+Hiatal Hernia,chest_pain; difficulty_swallowing; heartburn
+Hirschsprung Disease,abdominal_distension; chronic_constipation; failure_to_pass_meconium_(in_newborns)
+Hirsutism,excessive_hair_growth_in_women
+Huntington Disease,and_psychiatric_symptoms; cognitive; motor
+Hydrocele Of The Testicle,swelling_of_the_scrotum
+Hydrocephalus,cognitive_or_developmental_problems; enlarged_head_in_infants; headache; nausea; vomiting
+Hydronephrosis,flank_pain; swelling_in_the_abdomen; urinary_frequency
+Hypercalcemia,excessive_thirst; fatigue; kidney_stones; nausea
+Hypercholesterolemia,chest_pain_or_angina; fatty_deposits_(xanthomas)_on_the_skin_or_tendons; heart_attacks; high_levels_of_cholesterol_in_the_blood; strokes
+Hyperemesis Gravidarum,severe_nausea_and_vomiting_during_pregnancy
+Hypergammaglobulinemia,elevated_levels_of_gamma_globulins_in_the_blood; may_be_asymptomatic_or_associated_with_other_underlying_conditions
+Hyperhidrosis,"excessive_sweating_(beyond_what_is_necessary_for_temperature_regulation); may_interfere_with_daily_activities; typically_in_specific_areas_(such_as_palms,_soles,_underarms)"
+Hyperkalemia,irregular_heartbeat_or_palpitations; muscle_weakness_or_fatigue; nausea_or_vomiting; numbness_or_tingling
+Hyperopia,blurred_vision_when_focusing_on_near_objects; difficulty_seeing_objects_up_close
+Hyperosmotic Hyperketotic State,confusion; excessive_thirst; fatigue; frequent_urination; fruity_breath_odor; increased_blood_sugar_levels; increased_ketone_production
+Hypertension,blurred_vision; chest_pain; dizziness; headache; lack_of_concentration; loss_of_balance
+Hypertensive Heart Disease,chest_pain_or_discomfort; fatigue; high_blood_pressure; shortness_of_breath
+Hyperthyroidism,abnormal_menstruation; diarrhoea; excessive_hunger; fast_heart_rate; fatigue; irritability; mood_swings; muscle_weakness; restlessness; sweating; weight_loss
+Hypertrophic Obstructive Cardiomyopathy (Hocm),chest_pain_or_discomfort; dizziness_or_lightheadedness; especially_during_physical_activity_or_exertion; fainting_or_near-fainting_episodes; fatigue; feet; heart_palpitations_(rapid_or_irregular_heartbeat); or_legs; shortness_of_breath; swelling_in_the_ankles
+Hypocalcemia,muscle_cramps; numbness_or_tingling_in_fingers_or_around_the_mouth
+Hypoglycemia,anxiety; blurred_and_distorted_vision; confusion; dizziness; drying_and_tingling_lips; excessive_hunger; fatigue; headache; irritability; nausea; palpitations; shaking; slurred_speech; sweating; vomiting
+Hypospadias,abnormal_positioning_of_the_urethral_opening_on_the_underside_of_the_penis; difficulty_in_urination; penile_curvature; spraying_of_urine
+Hypothyroidism,abnormal_menstruation; brittle_nails; cold_hands_and_feets; constipation; depression; dizziness; dry_skin; elevated_cholesterol_levels; enlarged_thyroid; fatigue; irritability; lethargy; mood_swings; muscle_weakness; puffy_face_and_eyes; sensitivity_to_cold; swollen_extremeties; weight_gain
+Idiopathic Absence Of Menstruation,lack_of_menstrual_periods
+Idiopathic Nonmenstrual Bleeding,abnormal_vaginal_bleeding_outside_of_the_menstrual_period; bleeding_after_menopause; bleeding_after_sexual_intercourse; prolonged_or_heavy_bleeding; spotting_or_light_bleeding_between_periods; unpredictable_bleeding_episodes
+Impetigo,blister; high_fever; red_sore_around_nose; skin_rash; yellow_crust_ooze
+Impulse Control Disorder,"difficulty_resisting_urges; impulsive_behaviors_(e.g.,_gambling,_stealing)"
+Indigestion,abdominal_pain; acidic_taste; bloating; heartburn; nausea
+Induced Abortion,abdominal_pain; cramping; emotional_distress; fatigue; nausea; vaginal_bleeding
+Infection Of Open Wound,fever; malaise; pain_or_tenderness_at_the_wound_site; pus_or_drainage_from_the_wound; redness; swelling; warmth
+Influenza (Flu),body_aches; congestion; cough; fatigue; high_fever; sore_throat
+Injury To Internal Organ,abdominal_pain; bleeding; organ_dysfunction
+Injury To The Finger,bruising; deformity; difficulty_gripping_or_using_the_finger; pain; restricted_range_of_motion; swelling
+Injury To The Leg,bruising; difficulty_walking; pain; swelling
+Insect Bites,itchy_bumps; red; swollen
+Insulin Overdose,"low_blood_sugar_(hypoglycemia)_symptoms_(e.g.,_confusion,_sweating)"
+Intertrigo,itching_or_burning_sensation; or_inflamed_skin_in_skin_folds_(such_as_armpits_or_groin); raw; red
+Intestinal Malabsorption,"abdominal_pain_or_bloating; chronic_diarrhea; failure_to_thrive; fatigue; nutrient_deficiencies_(vitamins,_minerals); weight_loss"
+Intracerebral Hemorrhage,altered_sensorium; headache; vomiting; weakness_of_one_body_side
+Intracranial Abscess,fever; headache; neurological_deficits
+Intracranial Hemorrhage,changes_in_vision; loss_of_consciousness; nausea_or_vomiting; seizures; severe_headache
+Ischemia Of The Bowel,bloody_stools; diarrhea; fever; low_blood_pressure; nausea; rapid_heart_rate; severe_abdominal_pain; vomiting
+Jaundice,abdominal_pain; dark_urine; fatigue; high_fever; itching; vomiting; weight_loss; yellowish_skin
+Juvenile Rheumatoid Arthritis,fever; joint_pain; limited_range_of_motion; rash; stiffness; swelling
+Kidney Failure,chest_pain; confusion; decreased_urine_output; fatigue; fluid_retention; nausea; seizures; shortness_of_breath
+Kidney Stone,blood_in_the_urine; frequent_urination; severe_pain_in_the_side_or_back
+Labyrinthitis,dizziness; ear_pain; hearing_loss; nausea; vertigo
+Lateral Epicondylitis (Tennis Elbow),difficulty_with_forearm_movements; pain_or_tenderness_on_the_outer_side_of_the_elbow; weak_grip_strength
+Lead Poisoning,abdominal_pain; anemia; developmental_delays_(in_children); fatigue; joint_pain; memory_loss_or_cognitive_difficulties
+Leishmaniasis,enlarged_spleen_or_liver; fever; skin_sores; weight_loss
+Leukemia,easy_bleeding_or_bruising; fatigue; frequent_infections; pale_skin
+Lice,itching_and_visible_presence_of_lice_or_nits_(eggs)_in_the_hair
+Liver Cancer,abdominal_pain; fatigue; jaundice_(yellowing_of_the_skin_and_eyes); loss_of_appetite; nausea; unexplained_weight_loss; vomiting
+Low-Tension Glaucoma,gradual_loss_of_vision; visual_field_defects
+Ludwig'S Angina,difficulty_swallowing; drooling; fever; severe_swelling_of_the_floor_of_the_mouth
+Lung Contusion,chest_pain_(sharp_or_dull); chest_wall_bruising; coughing_up_blood_or_pink-tinged_sputum; cyanosis_(bluish_discoloration_of_the_skin); decreased_oxygen_levels; difficulty_breathing_or_shortness_of_breath; rapid_or_shallow_breathing; rib_fractures_(associated_injuries); wheezing
+Lupus,fatigue; joint_pain; skin_rashes
+Lymphedema,feeling_of_heaviness_or_tightness; swelling_in_arms_or_legs
+Lymphoma,fatigue; swollen_lymph_nodes; unexplained_weight_loss
+Macular Degeneration,blind_spots; blurred_or_distorted_central_vision
+Magnesium Deficiency,fatigue; irregular_heartbeat; irritability; loss_of_appetite; mental_confusion; muscle_twitches_or_cramps; nausea; personality_changes; seizures; tingling_or_numbness; vomiting; weakness
+Malaria,chills; diarrhoea; headache; high_fever; muscle_pain; nausea; sweating; vomiting
+Marijuana Abuse,altered_judgment; anxiety; impaired_memory_and_cognition
+Mastoiditis,drainage_of_fluid_or_pus_from_the_ear; ear_pain_(particularly_behind_the_ear); earache; fever; headache; hearing_loss_or_impaired_hearing; irritability_(in_infants_and_young_children); mastoid_bone_protrusion_or_swelling; swelling_and_redness_of_the_ear_or_the_area_behind_the_ear; tenderness_or_pain_when_touching_the_area
+Meniere Disease,ear_fullness; hearing_loss; tinnitus; vertigo
+Migraine,acidity; blurred_and_distorted_vision; depression; excessive_hunger; headache; indigestion; irritability; nausea; sensitivity_to_light; sensitivity_to_light_and_sound; severe_headaches; stiff_neck; visual_disturbances
+Mitral Valve Disease,fatigue; heart_palpitations; shortness_of_breath
+Mittelschmerz,lower_abdominal_pain_and_discomfort_occurring_around_the_time_of_ovulation
+Mononucleosis,fatigue; sore_throat; swollen_lymph_nodes
+Mucocele,painless_fluid-filled_swelling_in_the_oral_cavity; painless_swelling; usually_on_the_lower_lip_or_floor_of_the_mouth
+Mucoepidermoid Carcinoma,difficulty; facial_paralysis; facial_weakness; lump; pain_when_swallowing_and_speaking; swelling
+Mumps,fatigue; fever; headache; swollen_salivary_glands_(usually_parotid)
+Muscle Spasm,involuntary_muscle_contractions; limited_range_of_motion; muscle_pain; stiffness; sudden
+Muscular Dystrophy,difficulty_walking_or_moving; muscle_wasting; progressive_muscle_weakness_and_degeneration
+Myasthenia Gravis,difficulty_speaking; fatigue; muscle_weakness
+Myelodysplastic Syndrome,easy_bruising_or_bleeding; fatigue; frequent_infections
+Myocardial Infarction,breathlessness; chest_pain; sweating; vomiting
+Myoclonus,brief_muscle_contractions_or_jerks; legs; often_affecting_the_arms; or_face; sudden
+Myofascial Pain Syndrome,localized_muscle_pain; trigger_points
+Myopia,blurred_distance_vision; eyestrain; squinting
+Myositis,inflammation; muscle_weakness; pain
+Narcolepsy,excessive_daytime_sleepiness; sudden_loss_of_muscle_tone_(cataplexy)
+Neonatal Jaundice,dark_urine; pale_stools; yellowing_of_the_skin_and_eyes
+Neuralgia,sharp; shooting_pain_along_the_affected_nerve
+Neuromyelitis Optica,"optic_neuritis_(vision_loss,_pain_with_eye_movement); transverse_myelitis_(weakness,_numbness,_or_paralysis_of_the_limbs,_loss_of_bladder_or_bowel_control)"
+Neuropathic Pain,shooting_or_burning_pain; tingling_or_numbness
+Nonalcoholic Liver Disease (Nash),abdominal_swelling_or_pain; elevated_liver_enzymes; enlarged_liver; fatigue; insulin_resistance
+Normal Pressure Hydrocephalus,cognitive_decline_or_dementia-like_symptoms; gait_disturbances; urinary_incontinence
+Normal-Tension Glaucoma,gradual_loss_of_vision; visual_field_defects
+Nose Disorder,facial_pain_or_pressure; loss_of_smell; nasal_congestion; runny_nose; sneezing
+Obesity,excessive_body_weight; increased_risk_of_chronic_conditions
+Ocular Hypertension,elevated_intraocular_pressure_without_optic_nerve_damage
+Omphalitis,discharge; foul_odor_around_the_umbilical_area; redness; swelling
+Open Wound From Surgical Incision,discharge_from_the_wound; redness; swelling
+Open-Angle Glaucoma,gradual_loss_of_peripheral_vision; tunnel_vision
+Opioid Use Disorder,"compulsive_use_of_opioids; continued_use_despite_negative_consequences_(such_as_legal_issues,_health_problems); inability_to_control_or_reduce_opioid_use; strong_desire_or_cravings_for_opioids; tolerance_to_opioids; withdrawal_symptoms_(such_as_nausea,_muscle_aches,_anxiety)_when_attempting_to_stop_or_reduce_use"
+Optic Neuritis,color_vision_impairment; eye_pain_with_eye_movement; flashing_lights_or_floaters; vision_loss_or_blurry_vision
+Oral Leukoplakia,often_on_the_tongue_or_inside_of_the_cheeks; that_cannot_be_scraped_off; white_patches_or_plaques_in_the_mouth
+Orbital Cellulitis,eye_pain; redness; swelling; vision_changes
+Orthorexia Nervosa,"healthy_food_choices; obsessive_focus_on_""clean""_eating"
+Osteoarthritis,hip_joint_pain; joint_pain; knee_pain; neck_pain; painful_walking; stiffness; swelling; swelling_joints
+Osteochondrosis,joint_pain; reduced_range_of_motion; stiffness; swelling
+Osteoporosis,back_pain; fractures; fragile_bones; loss_of_height_over_time
+Other Specified Feeding Or Eating Disorder (Osfed),symptoms_that_do_not_meet_the_full_criteria_for_a_specific_eating_disorder
+Otitis Media,ear_pain; fever; fluid_drainage_from_the_ear
+Otosclerosis,dizziness_or_balance_problems; hearing_loss_(gradual_and_progressive); tinnitus_(ringing_in_the_ears)
+Ovarian Torsion,abdominal_tenderness; abnormal_bleeding_or_spotting; bloating; fever; nausea; pain_during_intercourse; rapid_heartbeat; sharp_or_stabbing_pain; sudden_and_severe_abdominal_or_pelvic_pain_on_one_side; swelling; vomiting
+Overflow Incontinence,frequent_or_constant_dribbling_of_urine; inability_to_completely_empty_the_bladder; weak_urine_stream
+Pain After An Operation,discomfort; surgical_site_pain; swelling
+Panic Attack,chest_pain; palpitations; shortness_of_breath
+Panic Disorder,dizziness; fear_of_losing_control; palpitations; shortness_of_breath; sweating; trembling
+Parasitic Infections,intense_itching; visible_lice_or_nits_in_the_affected_area
+Parathyroid Adenoma,bone_pain; fatigue; frequent_urination; kidney_stones; weakness
+Parkinson Disease,slowness_of_movement; stiffness; tremors
+Parotid Stones,bad_taste; dry_mouth; pain; swelling
+Pelvic Organ Prolapse,bowel_movement_difficulties; discomfort_or_pain_during_intercourse; pelvic_pressure_or_heaviness; urinary_incontinence
+Pemphigus,painful_blisters_on_the_skin_and_mucous_membranes
+Peptic Ulcer Disease,abdominal_pain; indigestion; internal_itching; loss_of_appetite; passage_of_gases; vomiting
+Pericarditis,chest_pain_(sharp_and_stabbing); fever; worsens_with_deep_breaths_or_lying_down
+Peritonitis,bloating; fever; increased_heart_rate; loss_of_appetite; nausea; severe_abdominal_pain; tenderness; vomiting
+Peritonsillar Abscess,difficulty_swallowing; fever; neck_pain_or_stiffness; severe_sore_throat; swollen_tonsils; voice_changes
+Peyronie Disease,curvature_of_the_penis; pain_during_erections
+Pharyngitis,difficulty_swallowing; sore_throat; swollen_lymph_nodes
+Pica,persistent_consumption_of_non-food_substances
+Pigmentary Glaucoma,blurred_vision; eye_pain; halos_around_lights
+Pilonidal Cyst,abscess_formation; drainage_of_pus_or_blood; pain_or_discomfort_in_the_tailbone_area; redness; swelling
+Pinguecula,usually_near_the_cornea; yellowish_or_white_growth_on_the_conjunctiva_(eye's_surface)
+Pinworm Infection,abdominal_pain_or_discomfort; anal_or_vaginal_discharge; irritability; itching_around_the_anus_or_vagina; loss_of_appetite; restless_sleep
+Pituitary Adenoma,cognitive_impairments; erectile_dysfunction; fatigue; growth_abnormalities_in_children; headaches; hormonal_imbalances_(such_as_excessive_production_or_deficiency_of_specific_hormones); infertility; menstrual_irregularities; mood_changes; vision_problems_(such_as_blurred_vision_or_loss_of_peripheral_vision); weight_gain_or_loss
+Pituitary Disorder,including_hormonal_imbalances; various_symptoms_depending_on_the_specific_disorder
+Placenta Previa,painless_bleeding_in_the_third_trimester; vaginal_bleeding
+Plantar Fasciitis,difficulty_walking; heel_pain; tenderness
+Pleomorphic Adenoma,facial_changes; painless_lump_or_swelling
+Pneumonia,breathlessness; chest_pain; chills; cough; difficulty_breathing; fast_heart_rate; fatigue; fever; high_fever; malaise; phlegm; rusty_sputum; sweating
+Poisoning Due To Analgesics,abdominal_pain; confusion; dizziness; liver_or_kidney_damage; nausea; respiratory_distress; vomiting
+Poisoning Due To Antidepressants,changes_in_heart_rate; confusion; dizziness; drowsiness; low_blood_pressure; nausea; respiratory_distress; seizures; vomiting
+Polycystic Kidney Disease,abdominal_pain; high_blood_pressure; kidney_cysts
+Polycystic Ovarian Syndrome,acne; excessive_hair_growth; irregular_periods; ovarian_cysts; weight_gain
+Polycythemia Vera,dizziness; enlarged_spleen; fatigue; headache; increased_red_blood_cell_count; itching
+Polymyalgia Rheumatica,fatigue; joint_pain; muscle_pain_and_stiffness
+Postpartum Depression,changes_in_appetite_or_sleep_patterns; difficulty_bonding_with_the_baby; emptiness; feelings_of_guilt_or_worthlessness; frequent_crying; irritability; loss_of_interest_or_pleasure_in_activities; or_hopelessness; overwhelming_fatigue; persistent_feelings_of_sadness; thoughts_of_self-harm_or_harming_the_baby; trouble_concentrating_or_making_decisions
+Preeclampsia,headaches; high_blood_pressure; proteinuria; swelling; visual_disturbances
+Pregnancy-Induced Hypertension,high_blood_pressure_during_pregnancy
+Pregnancy-Related Back Pain,discomfort_in_the_pelvic_area; lower_back_pain
+Premature Ventricular Contractions (Pvcs),lightheadedness; palpitations; skipped_or_extra_heartbeats
+Premenstrual Tension Syndrome,bloating; breast_tenderness; irritability; mood_swings
+Presbycusis,difficulty_hearing_high-pitched_sounds; gradual_hearing_loss; speech_sounds_muffled_or_unclear
+Priapism,painful_erection; persistent
+Primary Insomnia,daytime_sleepiness; difficulty_concentrating; difficulty_falling_asleep_or_staying_asleep; irritability
+Protein Deficiency,delayed_wound_healing; fatigue; hair_loss; impaired_immunity; muscle_wasting; swelling_of_the_limbs; weakness
+Pseudohypoparathyroidism,hypocalcemia_(low_calcium_levels); rounded_face; short_stature; tetany_(muscle_spasms)
+Psoriasis,inflammatory_nails; itching; joint_pain; red; scaly_patches_on_the_skin; silver_like_dusting; skin_peeling; skin_rash; small_dents_in_nails
+Pterygium,growth_on_the_conjunctiva_(white_part_of_the_eye)
+Pulmonary Congestion,chest_discomfort_or_tightness; cough; fatigue; shortness_of_breath; wheezing
+Pulmonary Eosinophilia,chest_pain; cough; elevated_eosinophil_count_in_the_blood_or_sputum; fatigue; fever; night_sweats; shortness_of_breath; weight_loss; wheezing
+Pulmonary Fibrosis,dry_cough; fatigue; shortness_of_breath
+Pulmonic Valve Disease,chest_pain_or_discomfort; fainting_or_lightheadedness; fatigue; heart_palpitations; shortness_of_breath; swollen_legs_or_ankles
+Pyelonephritis,back_or_flank_pain; chills; fever; frequent_urination
+Pyloric Stenosis,dehydration; fussiness; palpable_mass; persistent_hunger; visible_peristalsis; weight_loss
+Rabies,"anxiety; confusion; difficulty_swallowing; flu-like_symptoms_(fever,_headache,_fatigue); hallucinations"
+Recurrent Salivary Stones,frequent_episodes_of_stone_formation
+Restless Leg Syndrome,uncomfortable_sensation_in_the_legs; urge_to_move_legs_for_relief; usually_in_the_evening_or_at_night
+Retinal Detachment,curtain-like_shadow_over_vision; flashes_of_light; floaters_(spots_or_cobweb-like_shapes_in_vision); sudden_vision_loss
+Rheumatoid Arthritis,fatigue; joint_pain; loss_of_appetite; stiffness; swelling
+Rotator Cuff Injury,limited_range_of_motion; shoulder_pain; shoulder_stiffness; weakness_or_loss_of_strength
+Round Ligament Pain,sharp_or_aching_pain_in_the_lower_abdomen_or_groin
+Rumination Disorder,repeated_regurgitation_and_re-chewing_of_food
+Scabies,especially_at_night; intense_itching; small_blisters_or_bumps
+Scarlet Fever,"fever; rash_(red,_sandpaper-like); sore_throat; swollen_glands"
+Sciatica,leg_pain; lower_back_pain; numbness_or_tingling; or_numbness_that_radiates_from_the_lower_back_through_the_hips_and_down_the_leg; pain_radiating_from_the_lower_back_to_the_leg; sharp_pain; tingling
+Scleritis,blurred_vision; eye_redness; severe_eye_pain
+Scleroderma,raynaud's_phenomenon; thickening_of_the_skin
+Scurvy,fatigue; joint_pain; swollen_and_bleeding_gums
+Seborrheic Dermatitis,and_oily_patches_of_skin; dandruff; flaky_scalp; itchy; red
+Secondary Glaucoma,varies_depending_on_the_underlying_cause
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder","continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_risks); drowsiness; memory_impairment; poor_coordination; reduced_anxiety; relaxation; sedation; withdrawal_symptoms_(such_as_rebound_anxiety,_insomnia,_tremors)_when_attempting_to_stop_or_reduce_use"
+Sedatives Poisoning,confusion; drowsiness; slowed_breathing
+Sialolithiasis,difficulty_eating; pain; swelling; tenderness
+Sjögren'S Syndrome,dry_mouth_and_eyes; dry_skin; fatigue; joint_pain
+Spondylitis,"chronic_back_pain_and_stiffness; difficulty_maintaining_proper_posture; discomfort_or_pain_in_the_neck; especially_in_the_morning_or_after_periods_of_inactivity; fatigue; inflammation_and_pain_in_other_joints_(such_as_hips,_shoulders,_knees); limited_range_of_motion_in_the_spine; tenderness_or_swelling_in_affected_areas; tingling_or_numbness_in_extremities_in_severe_cases"
+Spondylosis,limited_range_of_motion; neck_or_back_pain; numbness_or_weakness_in_the_extremities; stiffness
+Stenosis Of The Tear Duct,excessive_tearing; eye_discharge; recurrent_eye_infections
+Stimulant Use Disorder,decreased_appetite; euphoria; increased_energy_and_alertness; increased_heart_rate_and_blood_pressure; insomnia; irritability; paranoia; psychosis_(in_severe_cases); restlessness
+Stress Incontinence,unintentional_urine_leakage_during_physical_activity
+Stroke,arm; confusion; or_leg_(typically_on_one_side_of_the_body); severe_headache; sudden_numbness_or_weakness_of_the_face; trouble_speaking_or_understanding
+Subdural Hemorrhage,confusion; dizziness; headache; nausea_or_vomiting; seizures; weakness_or_numbness
+Submandibular Stones,bad_taste; dry_mouth; pain; swelling
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),excessively_concentrated_urine; low_blood_sodium_levels
+Syphilis,and_other_organs; brain; fever; latent_stage:_no_symptoms; primary_stage:_painless_sores_(chancre)_at_the_site_of_infection; secondary_stage:_skin_rash; sore_throat; swollen_lymph_nodes; tertiary_stage:_severe_complications_affecting_the_heart
+Syringomyelia,chronic_pain; loss_of_sensation; muscle_weakness
+Temporomandibular Joint Disorder,clicking_or_popping_sounds_in_the_jaw_joint; difficulty_chewing_or_opening_the_mouth; jaw_pain_or_tenderness
+Tension Headache,mild_to_moderate_head_pain; tightness_or_pressure_sensation_on_both_sides_of_head
+Testicular Cancer,changes_in_testicular_size_or_shape; lump_or_swelling_in_the_testicles; pain_or_discomfort
+Thoracic Aortic Aneurysm,chest_or_back_pain; difficulty_swallowing; hoarseness; shortness_of_breath
+Threatened Pregnancy,abdominal_cramps; pelvic_pain; vaginal_bleeding
+Thrombocytopenia,easy_bruising; excessive_menstrual_bleeding; nosebleeds; petechiae_(red_or_purple_spots_on_the_skin); prolonged_bleeding_from_cuts
+Thrombophlebitis,and_tenderness_along_a_vein; fever; pain_or_discomfort; redness; skin_discoloration; swelling; visible_veins; warmth
+Thyroid Disease,dry_skin; fatigue; mood_swings; weight_changes
+Tietze Syndrome,chest_pain; swelling_and_tenderness_of_the_cartilage_connecting_the_ribs_to_the_breastbone
+Torticollis,and_abnormal_head_positioning; neck_pain; stiffness
+Transient Ischemic Attack,sudden_onset_of_neurological_symptoms_that_resolve_within_24_hours
+Tuberculosis,blood_in_sputum; breathlessness; chest_pain; chills; cough; fatigue; fever; high_fever; loss_of_appetite; malaise; mild_fever; night_sweats; phlegm; sweating; swelled_lymph_nodes; vomiting; weight_loss; yellowing_of_eyes
+Tuberous Sclerosis,benign_tumors_in_various_organs; developmental_delays; seizures; skin_abnormalities
+Turner Syndrome,gonadal_dysgenesis; lymphedema; short_stature; webbed_neck
+Type 1 Diabetes,frequent_urination; increased_thirst; weight_loss
+Type 2 Diabetes,fatigue; frequent_urination; increased_hunger; increased_thirst; slow_healing_of_wounds
+Typhoid Fever,abdominal_pain; belly_pain; chills; constipation; diarrhoea; fatigue; headache; high_fever; nausea; toxic_look_typhoid; vomiting
+Urethral Valves,abdominal_distension; difficulty_or_poor_urinary_stream; poor_weight_gain; urinary_frequency_or_urgency; urinary_tract_infections
+Urge Incontinence,intense_urge_to_urinate_followed_by_involuntary_urine_leakage; sudden
+Urinary Stones (Kidney Stones),blood_in_urine; frequent_urination; pain_during_urination; severe_abdominal_or_back_pain
+Urinary Tract Infection,bladder_discomfort; burning_micturition; continuous_feel_of_urine; foul_smell_of_urine
+Urinary Tract Infection (Uti),burning_sensation_during_urination; cloudy_or_bloody_urine; cloudy_urine; frequent_urination; painful_urination; pelvic_pain
+Urticaria (Hives),itchy_welts_on_the_skin; raised
+Uterine Fibroids,backache; constipation; difficulty_emptying_the_bladder; enlarged_abdomen_or_uterus; frequent_urination; heavy_or_prolonged_menstrual_periods; infertility_or_recurrent_miscarriages_(in_some_cases); leg_pain; pelvic_pain_or_pressure
+Vaginal Cyst,discomfort_or_pain_during_intercourse; small_lump_or_swelling_in_the_vaginal_wall
+Vaginal Yeast Infection,burning_sensation_during_urination; clumpy_vaginal_discharge_(resembling_cottage_cheese); itching_and_irritation_in_the_vagina_and_vulva; pain_during_sexual_intercourse; rash_or_soreness_in_the_affected_area; redness_and_swelling_of_the_vulva; thick; white
+Varicose Veins,bruising; cramps; enlarged; fatigue; obesity; often_in_the_legs; prominent_veins_on_calf; swollen_blood_vessels; swollen_legs; swollen_veins
+Vasculitis,fatigue; fever; including_rash; inflammation_of_blood_vessels_leading_to_various_symptoms_depending_on_the_affected_organs; muscle_and_joint_pain; shortness_of_breath; weight_loss
+Vesicoureteral Reflux,bedwetting_(in_children); frequent_urinary_tract_infections; high_blood_pressure_(in_severe_cases); urinary_urgency_or_frequency
+Viral Warts,may_appear_in_clusters_or_as_single_lesions; rough_growths_on_the_skin_or_mucous_membranes; small; typically_painless
+Vitamin A Deficiency,dry_eyes; dry_or_rough_skin; night_blindness; poor_wound_healing; weakened_immune_system
+Vitamin B12 Deficiency,balance_problems; fatigue; pale_skin; shortness_of_breath; sore_tongue; tingling_or_numbness_in_the_hands_and_feet; weakness
+Vitreous Hemorrhage,blurry_vision; eye_pain; floaters_in_vision
+Vocal Cord Polyp,hoarseness; vocal_changes; vocal_fatigue
+Volvulus,abdominal_pain; bloating; bloody_stool; constipation; nausea; vomiting
+Von Hippel-Lindau Disease,"hemangioblastomas_(tumors_in_the_brain,_spinal_cord,_or_other_organs); other_tumors_or_cysts; pancreatic_cysts/tumors; pheochromocytomas_(adrenal_gland_tumors); renal_cell_carcinomas_(kidney_tumors); retinal_angiomas_(abnormal_blood_vessel_growth_in_the_retina)"
+Von Willebrand Disease,bleeding_gums; blood_in_urine_or_stool; easy_or_excessive_bruising; frequent_nosebleeds; heavy_or_prolonged_menstrual_periods; prolonged_or_excessive_bleeding_from_cuts_or_injuries
+Vulvodynia,burning; itching; persistent_pain_or_discomfort_in_the_vulva; rawness; stinging
+Warthin Tumor,facial_changes; painless_lump_or_swelling
+West Nile Virus,body_aches; fever; headache; rash
+Wharton'S Duct Stones,bad_taste; dry_mouth; pain; swelling
+Wilson Disease,"abdominal_pain_or_swelling; fatigue; jaundice; neurological_symptoms_(tremors,_difficulty_speaking_or_walking)"

@@ -1,0 +1,1958 @@
+disease_name,symptom
+Fungal Infection,itching
+Fungal Infection,skin_rash
+Allergy,continuous_sneezing
+Allergy,shivering
+GERD,stomach_pain
+GERD,acidity
+Chronic Cholestasis,itching
+Chronic Cholestasis,vomiting
+Drug Reaction,itching
+Drug Reaction,skin_rash
+Peptic Ulcer Disease,vomiting
+Peptic Ulcer Disease,indigestion
+AIDS,muscle_wasting
+AIDS,patches_in_throat
+Diabetes,fatigue
+Diabetes,weight_loss
+Gastroenteritis,vomiting
+Gastroenteritis,sunken_eyes
+Asthma,fatigue
+Asthma,cough
+Hypertension,headache
+Hypertension,chest_pain
+Migraine,acidity
+Migraine,indigestion
+Cervical Spondylosis,back_pain
+Cervical Spondylosis,weakness_in_limbs
+Intracerebral Hemorrhage,vomiting
+Intracerebral Hemorrhage,headache
+Jaundice,itching
+Jaundice,vomiting
+Malaria,chills
+Malaria,vomiting
+Chickenpox,itching
+Chickenpox,skin_rash
+Dengue,skin_rash
+Dengue,chills
+Typhoid Fever,chills
+Hepatitis A,joint_pain
+Hepatitis A,vomiting
+Hepatitis B,itching
+Hepatitis B,fatigue
+Hepatitis C,fatigue
+Hepatitis C,yellowish_skin
+Hepatitis D,joint_pain
+Hepatitis D,vomiting
+Hepatitis E,joint_pain
+Hepatitis E,vomiting
+Alcoholic Hepatitis,vomiting
+Alcoholic Hepatitis,yellowish_skin
+Tuberculosis,chills
+Tuberculosis,vomiting
+Common Cold,continuous_sneezing
+Common Cold,chills
+Pneumonia,chills
+Pneumonia,fatigue
+Hemorrhoids,constipation
+Hemorrhoids,pain_during_bowel_movements
+Myocardial Infarction,vomiting
+Myocardial Infarction,breathlessness
+Varicose Veins,fatigue
+Varicose Veins,cramps
+Hypothyroidism,fatigue
+Hypothyroidism,weight_gain
+Hyperthyroidism,fatigue
+Hyperthyroidism,mood_swings
+Hypoglycemia,vomiting
+Hypoglycemia,fatigue
+Osteoarthritis,joint_pain
+Osteoarthritis,neck_pain
+Arthritis,muscle_weakness
+Arthritis,stiff_neck
+(Vertigo) Paroymsal Positional Vertigo,vomiting
+(Vertigo) Paroymsal Positional Vertigo,headache
+Acne,skin_rash
+Acne,pus_filled_pimples
+Urinary Tract Infection,burning_micturition
+Urinary Tract Infection,bladder_discomfort
+Psoriasis,skin_rash
+Psoriasis,joint_pain
+Impetigo,skin_rash
+Impetigo,high_fever
+Fungal Infection,nodal_skin_eruptions
+Allergy,chills
+GERD,ulcers_on_tongue
+Chronic Cholestasis,yellowish_skin
+Drug Reaction,stomach_pain
+Peptic Ulcer Disease,loss_of_appetite
+AIDS,high_fever
+Diabetes,restlessness
+Gastroenteritis,dehydration
+Asthma,high_fever
+Hypertension,dizziness
+Migraine,headache
+Cervical Spondylosis,neck_pain
+Intracerebral Hemorrhage,weakness_of_one_body_side
+Jaundice,fatigue
+Malaria,high_fever
+Chickenpox,fatigue
+Dengue,joint_pain
+Typhoid Fever,vomiting
+Typhoid Fever,fatigue
+Hepatitis A,yellowish_skin
+Hepatitis B,lethargy
+Hepatitis C,nausea
+Hepatitis D,fatigue
+Hepatitis E,fatigue
+Alcoholic Hepatitis,abdominal_pain
+Tuberculosis,fatigue
+Common Cold,fatigue
+Pneumonia,cough
+Hemorrhoids,pain_in_anal_region
+Myocardial Infarction,sweating
+Varicose Veins,bruising
+Hypothyroidism,cold_hands_and_feets
+Hyperthyroidism,weight_loss
+Hypoglycemia,anxiety
+Osteoarthritis,knee_pain
+Arthritis,swelling_joints
+(Vertigo) Paroymsal Positional Vertigo,nausea
+Acne,blackheads
+Urinary Tract Infection,foul_smell_of_urine
+Psoriasis,skin_peeling
+Impetigo,blister
+Fungal Infection,dischromic_patches
+Allergy,watering_from_eyes
+GERD,vomiting
+Chronic Cholestasis,nausea
+Drug Reaction,burning_micturition
+Peptic Ulcer Disease,abdominal_pain
+AIDS,extra_marital_contacts
+Diabetes,lethargy
+Gastroenteritis,diarrhoea
+Asthma,breathlessness
+Hypertension,loss_of_balance
+Migraine,blurred_and_distorted_vision
+Cervical Spondylosis,dizziness
+Intracerebral Hemorrhage,altered_sensorium
+Jaundice,weight_loss
+Malaria,sweating
+Chickenpox,lethargy
+Dengue,vomiting
+Typhoid Fever,high_fever
+Hepatitis A,dark_urine
+Hepatitis B,yellowish_skin
+Hepatitis C,loss_of_appetite
+Hepatitis D,yellowish_skin
+Hepatitis E,high_fever
+Alcoholic Hepatitis,swelling_of_stomach
+Tuberculosis,weight_loss
+Common Cold,cough
+Pneumonia,high_fever
+Hemorrhoids,bloody_stool
+Myocardial Infarction,chest_pain
+Varicose Veins,obesity
+Hypothyroidism,mood_swings
+Hyperthyroidism,restlessness
+Hypoglycemia,sweating
+Osteoarthritis,hip_joint_pain
+Arthritis,movement_stiffness
+(Vertigo) Paroymsal Positional Vertigo,spinning_movements
+Acne,scurring
+Urinary Tract Infection,continuous_feel_of_urine
+Psoriasis,silver_like_dusting
+Impetigo,red_sore_around_nose
+GERD,cough
+Chronic Cholestasis,loss_of_appetite
+Drug Reaction,spotting_urination
+Peptic Ulcer Disease,passage_of_gases
+Diabetes,irregular_sugar_level
+Asthma,family_history
+Hypertension,lack_of_concentration
+Migraine,excessive_hunger
+Cervical Spondylosis,loss_of_balance
+Jaundice,high_fever
+Malaria,headache
+Chickenpox,high_fever
+Dengue,fatigue
+Typhoid Fever,headache
+Hepatitis A,nausea
+Hepatitis B,dark_urine
+Hepatitis C,yellowing_of_eyes
+Hepatitis D,dark_urine
+Hepatitis E,yellowish_skin
+Alcoholic Hepatitis,distention_of_abdomen
+Tuberculosis,cough
+Common Cold,high_fever
+Pneumonia,breathlessness
+Hemorrhoids,irritation_in_anus
+Varicose Veins,swollen_legs
+Hypothyroidism,lethargy
+Hyperthyroidism,sweating
+Hypoglycemia,headache
+Osteoarthritis,swelling_joints
+Arthritis,painful_walking
+(Vertigo) Paroymsal Positional Vertigo,loss_of_balance
+Psoriasis,small_dents_in_nails
+Impetigo,yellow_crust_ooze
+GERD,chest_pain
+Chronic Cholestasis,abdominal_pain
+Peptic Ulcer Disease,internal_itching
+Diabetes,blurred_and_distorted_vision
+Asthma,mucoid_sputum
+Migraine,stiff_neck
+Jaundice,yellowish_skin
+Malaria,nausea
+Chickenpox,headache
+Dengue,high_fever
+Typhoid Fever,nausea
+Hepatitis A,loss_of_appetite
+Hepatitis B,loss_of_appetite
+Hepatitis C,family_history
+Hepatitis D,nausea
+Hepatitis E,dark_urine
+Alcoholic Hepatitis,history_of_alcohol_consumption
+Tuberculosis,high_fever
+Common Cold,headache
+Pneumonia,sweating
+Varicose Veins,swollen_blood_vessels
+Hypothyroidism,dizziness
+Hyperthyroidism,diarrhoea
+Hypoglycemia,nausea
+Osteoarthritis,painful_walking
+(Vertigo) Paroymsal Positional Vertigo,unsteadiness
+Psoriasis,inflammatory_nails
+Chronic Cholestasis,yellowing_of_eyes
+Diabetes,obesity
+Migraine,depression
+Jaundice,dark_urine
+Malaria,diarrhoea
+Chickenpox,loss_of_appetite
+Dengue,headache
+Typhoid Fever,constipation
+Hepatitis A,abdominal_pain
+Hepatitis B,abdominal_pain
+Hepatitis D,loss_of_appetite
+Hepatitis E,nausea
+Alcoholic Hepatitis,fluid_overload
+Tuberculosis,breathlessness
+Common Cold,swelled_lymph_nodes
+Pneumonia,malaise
+Varicose Veins,prominent_veins_on_calf
+Hypothyroidism,puffy_face_and_eyes
+Hyperthyroidism,fast_heart_rate
+Hypoglycemia,blurred_and_distorted_vision
+Diabetes,excessive_hunger
+Migraine,irritability
+Jaundice,abdominal_pain
+Malaria,muscle_pain
+Chickenpox,mild_fever
+Dengue,nausea
+Typhoid Fever,abdominal_pain
+Hepatitis A,diarrhoea
+Hepatitis B,yellow_urine
+Hepatitis D,abdominal_pain
+Hepatitis E,loss_of_appetite
+Tuberculosis,sweating
+Common Cold,malaise
+Pneumonia,phlegm
+Hypothyroidism,enlarged_thyroid
+Hyperthyroidism,excessive_hunger
+Hypoglycemia,excessive_hunger
+Diabetes,increased_appetite
+Migraine,visual_disturbances
+Chickenpox,swelled_lymph_nodes
+Dengue,loss_of_appetite
+Typhoid Fever,diarrhoea
+Hepatitis A,mild_fever
+Hepatitis B,yellowing_of_eyes
+Hepatitis D,yellowing_of_eyes
+Hepatitis E,abdominal_pain
+Tuberculosis,loss_of_appetite
+Common Cold,phlegm
+Pneumonia,chest_pain
+Hypothyroidism,brittle_nails
+Hyperthyroidism,muscle_weakness
+Hypoglycemia,drying_and_tingling_lips
+Diabetes,polyuria
+Chickenpox,malaise
+Dengue,pain_behind_the_eyes
+Typhoid Fever,toxic_look_typhoid
+Hepatitis A,yellowing_of_eyes
+Hepatitis B,malaise
+Hepatitis E,yellowing_of_eyes
+Tuberculosis,mild_fever
+Common Cold,throat_irritation
+Pneumonia,fast_heart_rate
+Hypothyroidism,swollen_extremeties
+Hyperthyroidism,irritability
+Hypoglycemia,slurred_speech
+Chickenpox,red_spots_over_body
+Dengue,back_pain
+Typhoid Fever,belly_pain
+Hepatitis A,muscle_pain
+Hepatitis B,receiving_blood_transfusion
+Hepatitis E,acute_liver_failure
+Tuberculosis,yellowing_of_eyes
+Common Cold,redness_of_eyes
+Pneumonia,rusty_sputum
+Hypothyroidism,depression
+Hyperthyroidism,abnormal_menstruation
+Hypoglycemia,irritability
+Dengue,malaise
+Hepatitis B,receiving_unsterile_injections
+Hepatitis E,coma
+Tuberculosis,swelled_lymph_nodes
+Common Cold,sinus_pressure
+Hypothyroidism,irritability
+Hypoglycemia,palpitations
+Dengue,muscle_pain
+Hepatitis E,stomach_bleeding
+Tuberculosis,malaise
+Common Cold,runny_nose
+Hypothyroidism,abnormal_menstruation
+Dengue,red_spots_over_body
+Tuberculosis,phlegm
+Common Cold,congestion
+Tuberculosis,chest_pain
+Common Cold,chest_pain
+Tuberculosis,blood_in_sputum
+Common Cold,loss_of_smell
+Common Cold,muscle_pain
+Gestational Cholestasis,itchy_skin
+Gestational Cholestasis,particularly_on_the_hands_and_feet
+Injury To Internal Organ,abdominal_pain
+Injury To Internal Organ,bleeding
+Injury To Internal Organ,organ_dysfunction
+Scabies,intense_itching
+Scabies,especially_at_night
+Scabies,small_blisters_or_bumps
+Congenital Glaucoma,cloudy_or_hazy_eyes
+Congenital Glaucoma,excessive_tearing
+Congenital Glaucoma,sensitivity_to_light
+Avoidant/Restrictive Food Intake Disorder (Arfid),avoidance_or_restriction_of_certain_foods_or_entire_food_groups
+Avoidant/Restrictive Food Intake Disorder (Arfid),significant_weight_loss_or_failure_to_gain_weight
+Subdural Hemorrhage,headache
+Subdural Hemorrhage,confusion
+Subdural Hemorrhage,dizziness
+Subdural Hemorrhage,nausea_or_vomiting
+Subdural Hemorrhage,seizures
+Subdural Hemorrhage,weakness_or_numbness
+Poisoning Due To Antidepressants,nausea
+Poisoning Due To Antidepressants,vomiting
+Poisoning Due To Antidepressants,drowsiness
+Poisoning Due To Antidepressants,dizziness
+Poisoning Due To Antidepressants,confusion
+Poisoning Due To Antidepressants,seizures
+Poisoning Due To Antidepressants,changes_in_heart_rate
+Poisoning Due To Antidepressants,low_blood_pressure
+Poisoning Due To Antidepressants,respiratory_distress
+Mittelschmerz,lower_abdominal_pain_and_discomfort_occurring_around_the_time_of_ovulation
+Cornea Infection,eye_redness
+Cornea Infection,pain_or_discomfort
+Cornea Infection,blurred_or_decreased_vision
+Cornea Infection,increased_sensitivity_to_light
+Myopia,blurred_distance_vision
+Myopia,eyestrain
+Myopia,squinting
+Abscess Of The Lung,cough_with_phlegm_or_pus
+Abscess Of The Lung,chest_pain
+Abscess Of The Lung,fever
+Abscess Of The Lung,shortness_of_breath
+Abscess Of The Lung,fatigue
+Congenital Rubella,developmental_delays
+Congenital Rubella,intellectual_disability
+Congenital Rubella,hearing_loss
+Congenital Rubella,vision_problems
+Congenital Rubella,heart_defects
+Congenital Rubella,liver_or_spleen_enlargement
+Congenital Rubella,rash_at_birth
+Intertrigo,red
+Intertrigo,raw
+Intertrigo,or_inflamed_skin_in_skin_folds_(such_as_armpits_or_groin)
+Intertrigo,itching_or_burning_sensation
+Insect Bites,red
+Insect Bites,swollen
+Insect Bites,itchy_bumps
+Complex Regional Pain Syndrome,severe_and_chronic_pain
+Complex Regional Pain Syndrome,often_in_the_limbs
+Complex Regional Pain Syndrome,with_associated_swelling
+Complex Regional Pain Syndrome,changes_in_skin_color_or_temperature
+Complex Regional Pain Syndrome,abnormal_sweating
+Complex Regional Pain Syndrome,limited_range_of_motion
+Anxiety,excessive_worrying
+Anxiety,restlessness
+Anxiety,increased_heart_rate
+Anxiety,panic_attacks
+Gastroesophageal Reflux Disease (GERD),heartburn
+Gastroesophageal Reflux Disease (GERD),acid_reflux
+Gastroesophageal Reflux Disease (GERD),chest_pain
+Crushing Injury,severe_pain
+Crushing Injury,swelling
+Crushing Injury,deformity
+Crushing Injury,bruising
+Crushing Injury,difficulty_moving_or_using_the_affected_area
+Cellulitis,redness
+Cellulitis,pain
+Cellulitis,tenderness
+Cellulitis,swelling
+Cellulitis,skin_changes
+Cellulitis,lymph_node_enlargement
+Anal Fissure,pain_during_bowel_movements
+Anal Fissure,rectal_bleeding
+Neuropathic Pain,shooting_or_burning_pain
+Neuropathic Pain,tingling_or_numbness
+Common Cold,sore_throat
+Common Cold,sneezing
+Food Allergy,rash
+Food Allergy,itching
+Food Allergy,swelling
+Food Allergy,difficulty_breathing
+Food Allergy,gastrointestinal_symptoms
+Pulmonary Fibrosis,shortness_of_breath
+Pulmonary Fibrosis,dry_cough
+Pulmonary Fibrosis,fatigue
+Hyperosmotic Hyperketotic State,increased_blood_sugar_levels
+Hyperosmotic Hyperketotic State,increased_ketone_production
+Hyperosmotic Hyperketotic State,excessive_thirst
+Hyperosmotic Hyperketotic State,frequent_urination
+Hyperosmotic Hyperketotic State,fatigue
+Hyperosmotic Hyperketotic State,confusion
+Hyperosmotic Hyperketotic State,fruity_breath_odor
+Overflow Incontinence,frequent_or_constant_dribbling_of_urine
+Overflow Incontinence,inability_to_completely_empty_the_bladder
+Overflow Incontinence,weak_urine_stream
+Abdominal Injury,abdominal_pain
+Abdominal Injury,tenderness
+Abdominal Injury,bruising
+Abdominal Injury,swelling
+Abdominal Injury,difficulty_breathing
+Abdominal Injury,nausea
+Abdominal Injury,vomiting
+Abdominal Injury,changes_in_bowel_movements
+Abdominal Injury,blood_in_urine_or_stool
+Hirsutism,excessive_hair_growth_in_women
+Neuralgia,sharp
+Neuralgia,shooting_pain_along_the_affected_nerve
+Warthin Tumor,painless_lump_or_swelling
+Warthin Tumor,facial_changes
+Presbycusis,gradual_hearing_loss
+Presbycusis,difficulty_hearing_high-pitched_sounds
+Presbycusis,speech_sounds_muffled_or_unclear
+Opioid Use Disorder,compulsive_use_of_opioids
+Opioid Use Disorder,strong_desire_or_cravings_for_opioids
+Opioid Use Disorder,inability_to_control_or_reduce_opioid_use
+Opioid Use Disorder,"withdrawal_symptoms_(such_as_nausea,_muscle_aches,_anxiety)_when_attempting_to_stop_or_reduce_use"
+Opioid Use Disorder,tolerance_to_opioids
+Opioid Use Disorder,"continued_use_despite_negative_consequences_(such_as_legal_issues,_health_problems)"
+Panic Disorder,palpitations
+Panic Disorder,sweating
+Panic Disorder,trembling
+Panic Disorder,shortness_of_breath
+Panic Disorder,fear_of_losing_control
+Panic Disorder,dizziness
+Esophageal Cancer,difficulty_swallowing
+Esophageal Cancer,unintentional_weight_loss
+Esophageal Cancer,chest_pain
+Esophageal Cancer,hoarseness
+Alcohol Intoxication,slurred_speech
+Alcohol Intoxication,impaired_coordination
+Alcohol Intoxication,confusion
+Pilonidal Cyst,pain_or_discomfort_in_the_tailbone_area
+Pilonidal Cyst,swelling
+Pilonidal Cyst,redness
+Pilonidal Cyst,drainage_of_pus_or_blood
+Pilonidal Cyst,abscess_formation
+Gestational Diabetes,high_blood_sugar_levels_during_pregnancy
+Drug Withdrawal,anxiety
+Drug Withdrawal,restlessness
+Drug Withdrawal,irritability
+Drug Withdrawal,tremors
+Drug Withdrawal,sweating
+Drug Withdrawal,nausea
+Drug Withdrawal,vomiting
+Drug Withdrawal,insomnia
+Drug Withdrawal,drug_cravings
+Fetal Alcohol Syndrome,growth_deficiencies
+Fetal Alcohol Syndrome,facial_abnormalities
+Fetal Alcohol Syndrome,developmental_delays
+Fetal Alcohol Syndrome,intellectual_disability
+Polycythemia Vera,increased_red_blood_cell_count
+Polycythemia Vera,fatigue
+Polycythemia Vera,headache
+Polycythemia Vera,dizziness
+Polycythemia Vera,itching
+Polycythemia Vera,enlarged_spleen
+Osteoarthritis,stiffness
+Osteoarthritis,swelling
+Fracture Of The Neck,severe_neck_pain
+Fracture Of The Neck,swelling
+Fracture Of The Neck,tenderness
+Fracture Of The Neck,difficulty_moving_or_turning_the_head
+Fracture Of The Neck,numbness_or_weakness_in_the_arms_or_legs
+Myoclonus,sudden
+Myoclonus,brief_muscle_contractions_or_jerks
+Myoclonus,often_affecting_the_arms
+Myoclonus,legs
+Myoclonus,or_face
+Foreign Body In The Gastrointestinal Tract,abdominal_pain_or_discomfort
+Foreign Body In The Gastrointestinal Tract,difficulty_swallowing
+Foreign Body In The Gastrointestinal Tract,choking_or_gagging
+Foreign Body In The Gastrointestinal Tract,drooling
+Foreign Body In The Gastrointestinal Tract,nausea_or_vomiting
+Foreign Body In The Gastrointestinal Tract,loss_of_appetite
+Foreign Body In The Gastrointestinal Tract,chest_pain_or_pressure
+Foreign Body In The Gastrointestinal Tract,respiratory_distress
+Foreign Body In The Gastrointestinal Tract,coughing_or_wheezing
+Foreign Body In The Gastrointestinal Tract,gastrointestinal_bleeding
+Foreign Body In The Gastrointestinal Tract,bowel_obstruction
+Foreign Body In The Gastrointestinal Tract,perforation_of_the_digestive_tract
+Coronary Atherosclerosis,chest_pain_or_discomfort_(angina)
+Coronary Atherosclerosis,shortness_of_breath
+Coronary Atherosclerosis,fatigue
+Coronary Atherosclerosis,irregular_heartbeat
+Coronary Atherosclerosis,dizziness
+Coronary Atherosclerosis,nausea
+Coronary Atherosclerosis,sweating
+Coronary Atherosclerosis,jaw_or_arm_pain_(in_some_cases)
+Coronary Atherosclerosis,heart_attack_(when_a_coronary_artery_becomes_completely_blocked)
+Hypertensive Heart Disease,high_blood_pressure
+Hypertensive Heart Disease,chest_pain_or_discomfort
+Hypertensive Heart Disease,shortness_of_breath
+Hypertensive Heart Disease,fatigue
+Mumps,swollen_salivary_glands_(usually_parotid)
+Mumps,fever
+Mumps,headache
+Mumps,fatigue
+Cholesteatoma,ear_pain
+Cholesteatoma,hearing_loss
+Cholesteatoma,ear_drainage
+Cholesteatoma,dizziness_or_vertigo
+Cholesteatoma,tinnitus
+Polycystic Kidney Disease,abdominal_pain
+Polycystic Kidney Disease,high_blood_pressure
+Polycystic Kidney Disease,kidney_cysts
+Juvenile Rheumatoid Arthritis,joint_pain
+Juvenile Rheumatoid Arthritis,swelling
+Juvenile Rheumatoid Arthritis,stiffness
+Juvenile Rheumatoid Arthritis,limited_range_of_motion
+Juvenile Rheumatoid Arthritis,fever
+Juvenile Rheumatoid Arthritis,rash
+Hypospadias,abnormal_positioning_of_the_urethral_opening_on_the_underside_of_the_penis
+Hypospadias,penile_curvature
+Hypospadias,spraying_of_urine
+Hypospadias,difficulty_in_urination
+Parotid Stones,swelling
+Parotid Stones,pain
+Parotid Stones,dry_mouth
+Parotid Stones,bad_taste
+Achalasia,difficulty_swallowing
+Rumination Disorder,repeated_regurgitation_and_re-chewing_of_food
+Bronchitis,persistent_cough_with_yellow_or_green_mucus
+Bronchitis,chest_congestion
+Bronchitis,fatigue
+Balanitis,inflammation_of_the_glans_penis_(tip_of_the_penis)
+Balanitis,redness
+Balanitis,swelling
+Balanitis,pain
+Ectopic Pregnancy,vaginal_bleeding
+Ectopic Pregnancy,abdominal_pain_or_cramping
+Ectopic Pregnancy,shoulder_pain_(if_the_fallopian_tube_ruptures)
+Atelectasis,difficulty_breathing
+Atelectasis,rapid_breathing
+Atelectasis,chest_pain
+Anorexia Nervosa,extreme_weight_loss
+Anorexia Nervosa,fear_of_gaining_weight
+Anorexia Nervosa,distorted_body_image
+Hypergammaglobulinemia,elevated_levels_of_gamma_globulins_in_the_blood
+Hypergammaglobulinemia,may_be_asymptomatic_or_associated_with_other_underlying_conditions
+Pregnancy-Induced Hypertension,high_blood_pressure_during_pregnancy
+Chorioretinitis,eye_pain
+Chorioretinitis,blurred_vision
+Chorioretinitis,sensitivity_to_light
+Open-Angle Glaucoma,gradual_loss_of_peripheral_vision
+Open-Angle Glaucoma,tunnel_vision
+Cranial Nerve Palsy,depends_on_the_specific_cranial_nerve_involved
+Cranial Nerve Palsy,symptoms_can_include_vision_changes
+Cranial Nerve Palsy,eye_movement_abnormalities
+Cranial Nerve Palsy,facial_weakness_or_paralysis
+Cranial Nerve Palsy,difficulty_swallowing_or_speaking
+Cranial Nerve Palsy,loss_of_sensation_in_the_face_or_other_areas
+Corneal Abrasion,eye_pain
+Corneal Abrasion,redness
+Corneal Abrasion,foreign_body_sensation
+Corneal Abrasion,sensitivity_to_light
+Hiatal Hernia,heartburn
+Hiatal Hernia,chest_pain
+Hiatal Hernia,difficulty_swallowing
+Type 2 Diabetes,increased_thirst
+Type 2 Diabetes,frequent_urination
+Type 2 Diabetes,fatigue
+Uterine Fibroids,heavy_or_prolonged_menstrual_periods
+Uterine Fibroids,pelvic_pain_or_pressure
+Uterine Fibroids,frequent_urination
+Uterine Fibroids,difficulty_emptying_the_bladder
+Uterine Fibroids,constipation
+Uterine Fibroids,backache
+Uterine Fibroids,leg_pain
+Uterine Fibroids,enlarged_abdomen_or_uterus
+Uterine Fibroids,infertility_or_recurrent_miscarriages_(in_some_cases)
+Angle-Closure Glaucoma,severe_eye_pain
+Angle-Closure Glaucoma,headache
+Angle-Closure Glaucoma,blurred_vision
+Angle-Closure Glaucoma,halos_around_lights
+Angle-Closure Glaucoma,nausea_and_vomiting
+Chronic Headache,persistent_head_pain
+Chronic Headache,tension_in_neck_and_shoulders
+Acute Kidney Injury,decreased_urine_output
+Acute Kidney Injury,fluid_retention
+Acute Kidney Injury,fatigue
+Scarlet Fever,sore_throat
+Scarlet Fever,fever
+Scarlet Fever,"rash_(red,_sandpaper-like)"
+Scarlet Fever,swollen_glands
+Thoracic Aortic Aneurysm,chest_or_back_pain
+Thoracic Aortic Aneurysm,shortness_of_breath
+Thoracic Aortic Aneurysm,hoarseness
+Thoracic Aortic Aneurysm,difficulty_swallowing
+Scleroderma,thickening_of_the_skin
+Scleroderma,raynaud's_phenomenon
+Bone Spur Of The Calcaneus,heel_pain
+Bone Spur Of The Calcaneus,especially_when_walking_or_standing
+Bone Spur Of The Calcaneus,tenderness
+Bone Spur Of The Calcaneus,swelling
+Bone Spur Of The Calcaneus,inflammation_of_the_surrounding_tissue
+Ethylene Glycol Poisoning-2,metabolic_acidosis
+Ethylene Glycol Poisoning-2,apid_breathing
+Ethylene Glycol Poisoning-2,rapid_heart_rate
+Ethylene Glycol Poisoning-2,confusion
+Ethylene Glycol Poisoning-2,headache
+Ethylene Glycol Poisoning-2,dizziness
+Ethylene Glycol Poisoning-2,seizures
+Pica,persistent_consumption_of_non-food_substances
+Induced Abortion,vaginal_bleeding
+Induced Abortion,cramping
+Induced Abortion,abdominal_pain
+Induced Abortion,nausea
+Induced Abortion,fatigue
+Induced Abortion,emotional_distress
+Tension Headache,mild_to_moderate_head_pain
+Tension Headache,tightness_or_pressure_sensation_on_both_sides_of_head
+Tuberculosis,fever
+Tuberculosis,night_sweats
+Urethral Valves,difficulty_or_poor_urinary_stream
+Urethral Valves,urinary_tract_infections
+Urethral Valves,urinary_frequency_or_urgency
+Urethral Valves,abdominal_distension
+Urethral Valves,poor_weight_gain
+Hashimoto Thyroiditis,fatigue
+Hashimoto Thyroiditis,weight_gain
+Hashimoto Thyroiditis,constipation
+Hashimoto Thyroiditis,dry_skin
+Hashimoto Thyroiditis,depression
+Hashimoto Thyroiditis,muscle_aches_and_stiffness
+Hashimoto Thyroiditis,sensitivity_to_cold
+Parkinson Disease,tremors
+Parkinson Disease,stiffness
+Parkinson Disease,slowness_of_movement
+Cryptorchidism,absence_or_undescended_testicle(s)
+Cryptorchidism,empty_scrotum
+Cryptorchidism,smaller_or_underdeveloped_testicle(s)
+Cryptorchidism,inguinal_hernia
+Cryptorchidism,abnormal_positioning_of_the_testicle(s)_(higher_in_the_groin_area)
+Mucocele,painless_fluid-filled_swelling_in_the_oral_cavity
+Empyema,fever
+Empyema,chest_pain
+Empyema,productive_cough_with_foul-smelling_or_bloody_sputum
+Abdominal Hernia,visible_bulge_or_swelling
+Abdominal Hernia,discomfort_or_pain
+Hemarthrosis,joint_swelling
+Hemarthrosis,pain
+Hemarthrosis,warmth
+Hemarthrosis,limited_range_of_motion
+Pregnancy-Related Back Pain,lower_back_pain
+Pregnancy-Related Back Pain,discomfort_in_the_pelvic_area
+Muscle Spasm,sudden
+Muscle Spasm,involuntary_muscle_contractions
+Muscle Spasm,muscle_pain
+Muscle Spasm,stiffness
+Muscle Spasm,limited_range_of_motion
+Diverticulosis,abdominal_pain
+Diverticulosis,bloating
+Diverticulosis,changes_in_bowel_movements
+Dry Skin,dry
+Dry Skin,flaky_skin_with_itching
+Alcohol Use Disorder,cravings_for_alcohol
+Alcohol Use Disorder,inability_to_control_or_limit_alcohol_consumption
+Alcohol Use Disorder,"withdrawal_symptoms_(such_as_tremors,_anxiety,_sweating)_when_attempting_to_stop_or_reduce_alcohol_use"
+Alcohol Use Disorder,"continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_issues)"
+Alcohol Use Disorder,neglecting_responsibilities
+Alcohol Use Disorder,tolerance_to_alcohol
+Muscular Dystrophy,progressive_muscle_weakness_and_degeneration
+Muscular Dystrophy,difficulty_walking_or_moving
+Muscular Dystrophy,muscle_wasting
+Vaginal Yeast Infection,itching_and_irritation_in_the_vagina_and_vulva
+Vaginal Yeast Infection,redness_and_swelling_of_the_vulva
+Vaginal Yeast Infection,white
+Vaginal Yeast Infection,thick
+Vaginal Yeast Infection,clumpy_vaginal_discharge_(resembling_cottage_cheese)
+Vaginal Yeast Infection,burning_sensation_during_urination
+Vaginal Yeast Infection,pain_during_sexual_intercourse
+Vaginal Yeast Infection,rash_or_soreness_in_the_affected_area
+Osteoporosis,fragile_bones
+Osteoporosis,loss_of_height_over_time
+Osteoporosis,back_pain
+Osteoporosis,fractures
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),excessively_concentrated_urine
+Syndrome Of Inappropriate Secretion Of Adh (Siadh),low_blood_sodium_levels
+Myasthenia Gravis,muscle_weakness
+Myasthenia Gravis,fatigue
+Myasthenia Gravis,difficulty_speaking
+Torticollis,neck_pain
+Torticollis,stiffness
+Torticollis,and_abnormal_head_positioning
+Complex Regional Pain Syndrome (Crps),intense_burning_pain
+Complex Regional Pain Syndrome (Crps),swelling
+Complex Regional Pain Syndrome (Crps),changes_in_skin_temperature
+Gastroenteritis (Stomach Flu),nausea
+Gastroenteritis (Stomach Flu),vomiting
+Gastroenteritis (Stomach Flu),diarrhea
+Gastroenteritis (Stomach Flu),abdominal_pain_or_cramps
+Gastroenteritis (Stomach Flu),fever
+Scleritis,eye_redness
+Scleritis,severe_eye_pain
+Scleritis,blurred_vision
+Cirrhosis,fatigue
+Cirrhosis,jaundice
+Cirrhosis,abdominal_swelling_(ascites)
+Cirrhosis,easy_bruising_and_bleeding
+Cirrhosis,confusion
+Cirrhosis,loss_of_appetite
+Cirrhosis,weight_loss
+Lung Contusion,chest_pain_(sharp_or_dull)
+Lung Contusion,difficulty_breathing_or_shortness_of_breath
+Lung Contusion,rapid_or_shallow_breathing
+Lung Contusion,coughing_up_blood_or_pink-tinged_sputum
+Lung Contusion,decreased_oxygen_levels
+Lung Contusion,wheezing
+Lung Contusion,cyanosis_(bluish_discoloration_of_the_skin)
+Lung Contusion,chest_wall_bruising
+Lung Contusion,rib_fractures_(associated_injuries)
+Corneal Disorder,blurred_or_hazy_vision
+Corneal Disorder,eye_pain_or_discomfort
+Corneal Disorder,redness_or_irritation_of_the_eye
+Corneal Disorder,excessive_tearing
+Corneal Disorder,sensitivity_to_light_(photophobia)
+Corneal Disorder,foreign_body_sensation
+Corneal Disorder,dryness_or_excessive_tearing
+Corneal Disorder,corneal_abrasions_or_ulcers
+Corneal Disorder,distorted_or_irregular_corneal_shape
+Corneal Disorder,vision_loss
+Mucoepidermoid Carcinoma,lump
+Mucoepidermoid Carcinoma,swelling
+Mucoepidermoid Carcinoma,difficulty
+Mucoepidermoid Carcinoma,pain_when_swallowing_and_speaking
+Mucoepidermoid Carcinoma,facial_weakness
+Mucoepidermoid Carcinoma,facial_paralysis
+Carpal Tunnel Syndrome,tingling
+Carpal Tunnel Syndrome,numbness
+Carpal Tunnel Syndrome,and_pain_in_the_hand_and_fingers
+Macular Degeneration,blurred_or_distorted_central_vision
+Macular Degeneration,blind_spots
+Atrophic Vaginitis,vaginal_dryness
+Atrophic Vaginitis,vaginal_burning
+Atrophic Vaginitis,frequent_urination
+Atrophic Vaginitis,urinary_tract_infections
+Atrophic Vaginitis,painful_intercourse
+Osteochondrosis,joint_pain
+Osteochondrosis,stiffness
+Osteochondrosis,swelling
+Osteochondrosis,reduced_range_of_motion
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),weakness
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),numbness
+Chronic Inflammatory Demyelinating Polyneuropathy (Cidp),tingling_in_limbs
+Parasitic Infections,intense_itching
+Parasitic Infections,visible_lice_or_nits_in_the_affected_area
+Normal Pressure Hydrocephalus,gait_disturbances
+Normal Pressure Hydrocephalus,urinary_incontinence
+Normal Pressure Hydrocephalus,cognitive_decline_or_dementia-like_symptoms
+Kidney Stone,severe_pain_in_the_side_or_back
+Kidney Stone,blood_in_the_urine
+Kidney Stone,frequent_urination
+Pituitary Disorder,various_symptoms_depending_on_the_specific_disorder
+Pituitary Disorder,including_hormonal_imbalances
+Pinguecula,yellowish_or_white_growth_on_the_conjunctiva_(eye's_surface)
+Pinguecula,usually_near_the_cornea
+Influenza (Flu),high_fever
+Influenza (Flu),body_aches
+Influenza (Flu),fatigue
+Influenza (Flu),cough
+Influenza (Flu),sore_throat
+Influenza (Flu),congestion
+Cat Scratch Disease,swollen_lymph_nodes
+Cat Scratch Disease,fever
+Cat Scratch Disease,fatigue
+Cat Scratch Disease,headache
+Cat Scratch Disease,rash
+Hyperemesis Gravidarum,severe_nausea_and_vomiting_during_pregnancy
+Diabetic Retinopathy,blurred_or_distorted_vision
+Diabetic Retinopathy,floaters
+Diabetic Retinopathy,impaired_color_vision
+Diabetic Retinopathy,dark_or_empty_areas_in_the_visual_field
+Diabetic Retinopathy,vision_loss
+Aplastic Anemia,fatigue
+Aplastic Anemia,pale_skin
+Aplastic Anemia,frequent_infections
+Aplastic Anemia,shortness_of_breath
+Aplastic Anemia,rapid_or_irregular_heartbeats
+Aplastic Anemia,prolonged_bleeding_or_bruising
+Wilson Disease,fatigue
+Wilson Disease,abdominal_pain_or_swelling
+Wilson Disease,jaundice
+Wilson Disease,"neurological_symptoms_(tremors,_difficulty_speaking_or_walking)"
+Drug Abuse (Barbiturates),sedation
+Drug Abuse (Barbiturates),drowsiness
+Drug Abuse (Barbiturates),slurred_speech
+Drug Abuse (Barbiturates),confusion
+Drug Abuse (Barbiturates),respiratory_depression
+Primary Insomnia,difficulty_falling_asleep_or_staying_asleep
+Primary Insomnia,daytime_sleepiness
+Primary Insomnia,irritability
+Primary Insomnia,difficulty_concentrating
+Mastoiditis,ear_pain_(particularly_behind_the_ear)
+Mastoiditis,swelling_and_redness_of_the_ear_or_the_area_behind_the_ear
+Mastoiditis,fever
+Mastoiditis,headache
+Mastoiditis,hearing_loss_or_impaired_hearing
+Mastoiditis,drainage_of_fluid_or_pus_from_the_ear
+Mastoiditis,earache
+Mastoiditis,irritability_(in_infants_and_young_children)
+Mastoiditis,tenderness_or_pain_when_touching_the_area
+Mastoiditis,mastoid_bone_protrusion_or_swelling
+Acinic Cell Carcinoma,lump
+Acinic Cell Carcinoma,swelling
+Acinic Cell Carcinoma,facial_changes
+Arthritis,joint_pain
+Arthritis,stiffness
+Arthritis,swelling
+Wharton'S Duct Stones,swelling
+Wharton'S Duct Stones,pain
+Wharton'S Duct Stones,dry_mouth
+Wharton'S Duct Stones,bad_taste
+Pharyngitis,sore_throat
+Pharyngitis,difficulty_swallowing
+Pharyngitis,swollen_lymph_nodes
+Pericarditis,chest_pain_(sharp_and_stabbing)
+Pericarditis,worsens_with_deep_breaths_or_lying_down
+Pericarditis,fever
+Antihypertensives Poisoning,dizziness
+Antihypertensives Poisoning,low_blood_pressure
+Antihypertensives Poisoning,slow_heart_rate
+Antihypertensives Poisoning,nausea
+Antihypertensives Poisoning,vomiting
+Hypothyroidism,sensitivity_to_cold
+Hypothyroidism,dry_skin
+Hypothyroidism,constipation
+Hypothyroidism,muscle_weakness
+Hypothyroidism,elevated_cholesterol_levels
+Oral Leukoplakia,white_patches_or_plaques_in_the_mouth
+Oral Leukoplakia,often_on_the_tongue_or_inside_of_the_cheeks
+Oral Leukoplakia,that_cannot_be_scraped_off
+Seborrheic Dermatitis,red
+Seborrheic Dermatitis,itchy
+Seborrheic Dermatitis,and_oily_patches_of_skin
+Seborrheic Dermatitis,dandruff
+Seborrheic Dermatitis,flaky_scalp
+Hydrocephalus,headache
+Hydrocephalus,nausea
+Hydrocephalus,vomiting
+Hydrocephalus,cognitive_or_developmental_problems
+Hydrocephalus,enlarged_head_in_infants
+Marijuana Abuse,impaired_memory_and_cognition
+Marijuana Abuse,altered_judgment
+Marijuana Abuse,anxiety
+Chronic Otitis Media,ear_pain
+Chronic Otitis Media,hearing_loss
+Chronic Otitis Media,recurrent_ear_infections
+Pterygium,growth_on_the_conjunctiva_(white_part_of_the_eye)
+Hepatic Encephalopathy,confusion
+Hepatic Encephalopathy,forgetfulness
+Hepatic Encephalopathy,personality_changes
+Hepatic Encephalopathy,tremors
+Tietze Syndrome,chest_pain
+Tietze Syndrome,swelling_and_tenderness_of_the_cartilage_connecting_the_ribs_to_the_breastbone
+Nose Disorder,nasal_congestion
+Nose Disorder,runny_nose
+Nose Disorder,sneezing
+Nose Disorder,facial_pain_or_pressure
+Nose Disorder,loss_of_smell
+Exfoliation Glaucoma,elevated_intraocular_pressure
+Exfoliation Glaucoma,visual_field_loss
+Protein Deficiency,muscle_wasting
+Protein Deficiency,fatigue
+Protein Deficiency,weakness
+Protein Deficiency,delayed_wound_healing
+Protein Deficiency,swelling_of_the_limbs
+Protein Deficiency,hair_loss
+Protein Deficiency,impaired_immunity
+Thrombocytopenia,easy_bruising
+Thrombocytopenia,prolonged_bleeding_from_cuts
+Thrombocytopenia,petechiae_(red_or_purple_spots_on_the_skin)
+Thrombocytopenia,nosebleeds
+Thrombocytopenia,excessive_menstrual_bleeding
+Alopecia,hair_loss_or_balding
+Alopecia,patchy_or_generalized_hair_loss
+Polymyalgia Rheumatica,muscle_pain_and_stiffness
+Polymyalgia Rheumatica,joint_pain
+Polymyalgia Rheumatica,fatigue
+Bone Cancer,bone_pain
+Bone Cancer,fractures
+Bone Cancer,fatigue
+Bone Cancer,unexplained_weight_loss
+Preeclampsia,high_blood_pressure
+Preeclampsia,proteinuria
+Preeclampsia,swelling
+Preeclampsia,headaches
+Preeclampsia,visual_disturbances
+Hypertrophic Obstructive Cardiomyopathy (Hocm),shortness_of_breath
+Hypertrophic Obstructive Cardiomyopathy (Hocm),especially_during_physical_activity_or_exertion
+Hypertrophic Obstructive Cardiomyopathy (Hocm),chest_pain_or_discomfort
+Hypertrophic Obstructive Cardiomyopathy (Hocm),dizziness_or_lightheadedness
+Hypertrophic Obstructive Cardiomyopathy (Hocm),fainting_or_near-fainting_episodes
+Hypertrophic Obstructive Cardiomyopathy (Hocm),heart_palpitations_(rapid_or_irregular_heartbeat)
+Hypertrophic Obstructive Cardiomyopathy (Hocm),fatigue
+Hypertrophic Obstructive Cardiomyopathy (Hocm),swelling_in_the_ankles
+Hypertrophic Obstructive Cardiomyopathy (Hocm),feet
+Hypertrophic Obstructive Cardiomyopathy (Hocm),or_legs
+Nonalcoholic Liver Disease (Nash),fatigue
+Nonalcoholic Liver Disease (Nash),abdominal_swelling_or_pain
+Nonalcoholic Liver Disease (Nash),enlarged_liver
+Nonalcoholic Liver Disease (Nash),elevated_liver_enzymes
+Nonalcoholic Liver Disease (Nash),insulin_resistance
+Amyloidosis,fatigue
+Amyloidosis,weight_loss
+Amyloidosis,organ_dysfunction
+Ethylene Glycol Poisoning-3,decreased_urine_output
+Ethylene Glycol Poisoning-3,swelling_in_the_legs_and_ankles
+Ethylene Glycol Poisoning-3,and_signs_of_fluid_overload
+Ethylene Glycol Poisoning-3,severe_kidney_damage
+Fracture Of The Rib,chest_pain
+Fracture Of The Rib,difficulty_breathing
+Fracture Of The Rib,tenderness_or_swelling_over_the_ribcage
+Breast Cancer,breast_lump
+Breast Cancer,changes_in_breast_size_or_shape
+Breast Cancer,nipple_changes
+Breast Cancer,breast_pain
+Neuromyelitis Optica,"optic_neuritis_(vision_loss,_pain_with_eye_movement)"
+Neuromyelitis Optica,"transverse_myelitis_(weakness,_numbness,_or_paralysis_of_the_limbs,_loss_of_bladder_or_bowel_control)"
+Eye Alignment Disorder,double_vision
+Eye Alignment Disorder,eye_fatigue
+Eye Alignment Disorder,poor_depth_perception
+Eye Alignment Disorder,head_tilting
+Meniere Disease,vertigo
+Meniere Disease,hearing_loss
+Meniere Disease,tinnitus
+Meniere Disease,ear_fullness
+Pituitary Adenoma,headaches
+Pituitary Adenoma,vision_problems_(such_as_blurred_vision_or_loss_of_peripheral_vision)
+Pituitary Adenoma,hormonal_imbalances_(such_as_excessive_production_or_deficiency_of_specific_hormones)
+Pituitary Adenoma,fatigue
+Pituitary Adenoma,weight_gain_or_loss
+Pituitary Adenoma,menstrual_irregularities
+Pituitary Adenoma,infertility
+Pituitary Adenoma,erectile_dysfunction
+Pituitary Adenoma,growth_abnormalities_in_children
+Pituitary Adenoma,mood_changes
+Pituitary Adenoma,cognitive_impairments
+Ischemia Of The Bowel,severe_abdominal_pain
+Ischemia Of The Bowel,bloody_stools
+Ischemia Of The Bowel,diarrhea
+Ischemia Of The Bowel,nausea
+Ischemia Of The Bowel,vomiting
+Ischemia Of The Bowel,fever
+Ischemia Of The Bowel,rapid_heart_rate
+Ischemia Of The Bowel,low_blood_pressure
+Hydrocele Of The Testicle,swelling_of_the_scrotum
+Endometrial Cancer,abnormal_vaginal_bleeding
+Endometrial Cancer,pelvic_pain_or_discomfort
+Endometrial Cancer,changes_in_bowel_or_bladder_habits
+Endometriosis,pelvic_pain
+Endometriosis,painful_periods
+Endometriosis,infertility
+Hydronephrosis,flank_pain
+Hydronephrosis,urinary_frequency
+Hydronephrosis,swelling_in_the_abdomen
+Bell Palsy,facial_weakness_or_paralysis
+Bell Palsy,drooping_of_the_mouth_or_eyelid
+Abscess Of Nose,pain
+Abscess Of Nose,swelling
+Abscess Of Nose,redness
+Abscess Of Nose,discharge_from_the_nose
+Bladder Disorder,frequent_urination
+Bladder Disorder,urgency
+Bladder Disorder,pelvic_pain
+Emphysema,shortness_of_breath
+Emphysema,wheezing
+Emphysema,chronic_cough
+Emphysema,chest_tightness
+Emphysema,fatigue
+Emphysema,weight_loss
+Extrapyramidal Effect Of Drugs,muscle_stiffness
+Extrapyramidal Effect Of Drugs,tremors
+Extrapyramidal Effect Of Drugs,involuntary_movements
+Vasculitis,inflammation_of_blood_vessels_leading_to_various_symptoms_depending_on_the_affected_organs
+Vasculitis,including_rash
+Vasculitis,fever
+Vasculitis,fatigue
+Vasculitis,muscle_and_joint_pain
+Vasculitis,shortness_of_breath
+Vasculitis,weight_loss
+Female Infertility Of Unknown Cause,inability_to_conceive_after_one_year_of_unprotected_intercourse
+Female Infertility Of Unknown Cause,irregular_or_absent_menstrual_cycles
+Female Infertility Of Unknown Cause,hormonal_imbalances
+Female Infertility Of Unknown Cause,age-related_factors
+Female Infertility Of Unknown Cause,other
+Syringomyelia,muscle_weakness
+Syringomyelia,loss_of_sensation
+Syringomyelia,chronic_pain
+Von Hippel-Lindau Disease,"hemangioblastomas_(tumors_in_the_brain,_spinal_cord,_or_other_organs)"
+Von Hippel-Lindau Disease,retinal_angiomas_(abnormal_blood_vessel_growth_in_the_retina)
+Von Hippel-Lindau Disease,renal_cell_carcinomas_(kidney_tumors)
+Von Hippel-Lindau Disease,pheochromocytomas_(adrenal_gland_tumors)
+Von Hippel-Lindau Disease,pancreatic_cysts/tumors
+Von Hippel-Lindau Disease,other_tumors_or_cysts
+Hemorrhoids,swollen
+Hemorrhoids,itchy
+Hemorrhoids,or_painful_veins_in_the_rectal_area
+Bursitis,joint_pain
+Bursitis,swelling
+Bursitis,tenderness
+Bursitis,limited_range_of_motion
+Cannabis Use Disorder,increased_appetite
+Cannabis Use Disorder,relaxation
+Cannabis Use Disorder,altered_perception_of_time
+Cannabis Use Disorder,impaired_memory_and_concentration
+Cannabis Use Disorder,bloodshot_eyes
+Cannabis Use Disorder,anxiety_or_paranoia_(in_some_individuals)
+Cannabis Use Disorder,"withdrawal_symptoms_(such_as_irritability,_insomnia)_when_attempting_to_stop_or_reduce_cannabis_use"
+Cannabis Use Disorder,"continued_use_despite_negative_consequences_(such_as_relationship_problems,_job_difficulties)"
+Heart Block,fatigue
+Heart Block,dizziness
+Heart Block,fainting
+Heart Block,chest_pain_or_discomfort
+Heart Block,shortness_of_breath
+Heart Block,irregular_heart_rhythms
+Hemolytic Anemia,fatigue
+Hemolytic Anemia,weakness
+Hemolytic Anemia,pale_skin
+Hemolytic Anemia,shortness_of_breath
+Hemolytic Anemia,jaundice
+Benzodiazepine Use Disorder,sedation
+Benzodiazepine Use Disorder,relaxation
+Benzodiazepine Use Disorder,reduced_anxiety
+Benzodiazepine Use Disorder,drowsiness
+Benzodiazepine Use Disorder,poor_coordination
+Benzodiazepine Use Disorder,memory_impairment
+Benzodiazepine Use Disorder,"withdrawal_symptoms_(such_as_rebound_anxiety,_insomnia,_tremors)_when_attempting_to_stop_or_reduce_benzodiazepine_use"
+Benzodiazepine Use Disorder,"continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_risks)"
+Mitral Valve Disease,fatigue
+Mitral Valve Disease,shortness_of_breath
+Mitral Valve Disease,heart_palpitations
+Varicose Veins,enlarged
+Varicose Veins,swollen_veins
+Varicose Veins,often_in_the_legs
+Recurrent Salivary Stones,frequent_episodes_of_stone_formation
+Ocular Hypertension,elevated_intraocular_pressure_without_optic_nerve_damage
+Colonic Polyp,most_colonic_polyps_do_not_cause_symptoms._some_larger_polyps_or_certain_types_may_cause_rectal_bleeding_or_changes_in_bowel_habits
+Colonic Polyp,such_as_diarrhea_or_constipation.
+Indigestion,abdominal_pain
+Indigestion,bloating
+Indigestion,heartburn
+Indigestion,nausea
+Indigestion,acidic_taste
+Acute Glaucoma,severe_eye_pain
+Acute Glaucoma,blurred_vision
+Acute Glaucoma,halos_around_lights
+Hypoglycemia,shaking
+Hypoglycemia,dizziness
+Hypoglycemia,confusion
+Sciatica,sharp_pain
+Sciatica,tingling
+Sciatica,or_numbness_that_radiates_from_the_lower_back_through_the_hips_and_down_the_leg
+Type 2 Diabetes,increased_hunger
+Type 2 Diabetes,slow_healing_of_wounds
+Cystic Fibrosis,persistent_cough_with_thick_mucus
+Cystic Fibrosis,recurrent_lung_infections
+Cystic Fibrosis,poor_growth_or_weight_gain
+Cystic Fibrosis,salty-tasting_skin
+Insulin Overdose,"low_blood_sugar_(hypoglycemia)_symptoms_(e.g.,_confusion,_sweating)"
+Peritonsillar Abscess,severe_sore_throat
+Peritonsillar Abscess,difficulty_swallowing
+Peritonsillar Abscess,fever
+Peritonsillar Abscess,swollen_tonsils
+Peritonsillar Abscess,voice_changes
+Peritonsillar Abscess,neck_pain_or_stiffness
+Leishmaniasis,skin_sores
+Leishmaniasis,fever
+Leishmaniasis,weight_loss
+Leishmaniasis,enlarged_spleen_or_liver
+Pulmonary Congestion,shortness_of_breath
+Pulmonary Congestion,cough
+Pulmonary Congestion,wheezing
+Pulmonary Congestion,fatigue
+Pulmonary Congestion,chest_discomfort_or_tightness
+Magnesium Deficiency,muscle_twitches_or_cramps
+Magnesium Deficiency,fatigue
+Magnesium Deficiency,weakness
+Magnesium Deficiency,loss_of_appetite
+Magnesium Deficiency,nausea
+Magnesium Deficiency,vomiting
+Magnesium Deficiency,irritability
+Magnesium Deficiency,mental_confusion
+Magnesium Deficiency,irregular_heartbeat
+Magnesium Deficiency,tingling_or_numbness
+Magnesium Deficiency,personality_changes
+Magnesium Deficiency,seizures
+Fracture Of The Shoulder,shoulder_pain
+Fracture Of The Shoulder,swelling
+Fracture Of The Shoulder,limited_range_of_motion
+Thrombophlebitis,redness
+Thrombophlebitis,warmth
+Thrombophlebitis,swelling
+Thrombophlebitis,and_tenderness_along_a_vein
+Thrombophlebitis,pain_or_discomfort
+Thrombophlebitis,skin_discoloration
+Thrombophlebitis,visible_veins
+Thrombophlebitis,fever
+Encephalitis,headache
+Encephalitis,fever
+Encephalitis,confusion
+Encephalitis,seizures
+Encephalitis,neurological_symptoms
+Fat Embolism,respiratory_distress
+Fat Embolism,chest_pain
+Fat Embolism,confusion
+Fat Embolism,petechial_rash_(small_red_or_purple_spots)
+Fat Embolism,neurological_symptoms
+Cyst Of The Eyelid,painful_lump_or_swelling_on_the_eyelid
+Cyst Of The Eyelid,redness
+Cyst Of The Eyelid,tenderness
+Dislocation Of The Patella,knee_pain
+Dislocation Of The Patella,swelling
+Dislocation Of The Patella,inability_to_straighten_the_leg
+Conjunctivitis Due To Allergy,redness
+Conjunctivitis Due To Allergy,itching
+Conjunctivitis Due To Allergy,watery_discharge
+Conjunctivitis Due To Allergy,swollen_eyelids
+Coagulation (Bleeding) Disorder,easy_bruising
+Coagulation (Bleeding) Disorder,prolonged_bleeding_after_injury_or_surgery
+Coagulation (Bleeding) Disorder,excessive_bleeding_from_minor_cuts_or_abrasions
+Coagulation (Bleeding) Disorder,frequent_nosebleeds
+Coagulation (Bleeding) Disorder,heavy_menstrual_bleeding
+Idiopathic Absence Of Menstruation,lack_of_menstrual_periods
+Migraine,severe_headaches
+Migraine,nausea
+Migraine,sensitivity_to_light_and_sound
+Temporomandibular Joint Disorder,jaw_pain_or_tenderness
+Temporomandibular Joint Disorder,clicking_or_popping_sounds_in_the_jaw_joint
+Temporomandibular Joint Disorder,difficulty_chewing_or_opening_the_mouth
+Vitamin A Deficiency,night_blindness
+Vitamin A Deficiency,dry_eyes
+Vitamin A Deficiency,dry_or_rough_skin
+Vitamin A Deficiency,poor_wound_healing
+Vitamin A Deficiency,weakened_immune_system
+Glucocorticoid Deficiency,fatigue
+Glucocorticoid Deficiency,weakness
+Glucocorticoid Deficiency,weight_loss
+Glucocorticoid Deficiency,low_blood_pressure
+Glucocorticoid Deficiency,abdominal_pain
+Astigmatism,blurred_or_distorted_vision
+Astigmatism,eye_strain
+Astigmatism,headaches
+Astigmatism,uneven_curvature_of_cornea
+Low-Tension Glaucoma,gradual_loss_of_vision
+Low-Tension Glaucoma,visual_field_defects
+Headache After Lumbar Puncture,throbbing_headache
+Flat Feet,foot_pain_or_achiness
+Flat Feet,difficulty_with_foot_and_ankle_movement
+Flat Feet,foot_fatigue
+Flat Feet,swelling
+Carbon Monoxide Poisoning,headache
+Carbon Monoxide Poisoning,dizziness
+Carbon Monoxide Poisoning,nausea
+Carbon Monoxide Poisoning,confusion
+Orbital Cellulitis,eye_pain
+Orbital Cellulitis,swelling
+Orbital Cellulitis,redness
+Orbital Cellulitis,vision_changes
+Pulmonary Eosinophilia,cough
+Pulmonary Eosinophilia,shortness_of_breath
+Pulmonary Eosinophilia,wheezing
+Pulmonary Eosinophilia,chest_pain
+Pulmonary Eosinophilia,fever
+Pulmonary Eosinophilia,night_sweats
+Pulmonary Eosinophilia,fatigue
+Pulmonary Eosinophilia,weight_loss
+Pulmonary Eosinophilia,elevated_eosinophil_count_in_the_blood_or_sputum
+Antimicrobial Drugs Poisoning,nausea
+Antimicrobial Drugs Poisoning,vomiting
+Antimicrobial Drugs Poisoning,diarrhea
+Antimicrobial Drugs Poisoning,neurological_symptoms
+Eczema,itchy
+Eczema,red
+Eczema,inflamed_skin
+Eczema,rash
+Pneumonia,fever
+Pneumonia,difficulty_breathing
+Intestinal Malabsorption,chronic_diarrhea
+Intestinal Malabsorption,weight_loss
+Intestinal Malabsorption,abdominal_pain_or_bloating
+Intestinal Malabsorption,"nutrient_deficiencies_(vitamins,_minerals)"
+Intestinal Malabsorption,fatigue
+Intestinal Malabsorption,failure_to_thrive
+Conductive Hearing Loss,reduced_hearing_sensitivity
+Conductive Hearing Loss,muffled_or_blocked_sound
+Pinworm Infection,itching_around_the_anus_or_vagina
+Pinworm Infection,restless_sleep
+Pinworm Infection,irritability
+Pinworm Infection,anal_or_vaginal_discharge
+Pinworm Infection,abdominal_pain_or_discomfort
+Pinworm Infection,loss_of_appetite
+Esophageal Varices,swollen_blood_vessels_in_the_esophagus
+Esophageal Varices,vomiting_blood
+Esophageal Varices,black
+Esophageal Varices,tarry_stools
+Dermatitis Due To Sun Exposure,sunburn-like_rash
+Dermatitis Due To Sun Exposure,redness
+Dermatitis Due To Sun Exposure,itching
+Gonorrhea,painful_urination
+Gonorrhea,abnormal_discharge_from_the_genitals
+Gonorrhea,pelvic_pain
+Chronic Sinusitis,facial_pain_or_pressure
+Chronic Sinusitis,nasal_congestion
+Chronic Sinusitis,thick_nasal_discharge
+Chronic Sinusitis,postnasal_drip
+Chronic Sinusitis,cough
+Chronic Sinusitis,fatigue
+Concussion,headache
+Concussion,dizziness
+Concussion,nausea_or_vomiting
+Concussion,confusion
+Concussion,memory_problems
+Concussion,sensitivity_to_light_or_noise
+Concussion,mood_changes
+Parathyroid Adenoma,fatigue
+Parathyroid Adenoma,weakness
+Parathyroid Adenoma,bone_pain
+Parathyroid Adenoma,frequent_urination
+Parathyroid Adenoma,kidney_stones
+Herpangina,sore_throat
+Herpangina,fever
+Herpangina,painful_sores_or_blisters_in_the_mouth_and_throat
+Herpangina,difficulty_swallowing
+Herpangina,loss_of_appetite
+Conversion Disorder,neurological_symptoms_that_cannot_be_explained_by_a_medical_condition_or_injury
+Conversion Disorder,such_as_paralysis
+Conversion Disorder,blindness
+Conversion Disorder,seizures
+Conversion Disorder,or_difficulty_speaking
+Lymphedema,swelling_in_arms_or_legs
+Lymphedema,feeling_of_heaviness_or_tightness
+Hirschsprung Disease,chronic_constipation
+Hirschsprung Disease,abdominal_distension
+Hirschsprung Disease,failure_to_pass_meconium_(in_newborns)
+Rheumatoid Arthritis,joint_pain
+Rheumatoid Arthritis,stiffness
+Rheumatoid Arthritis,swelling
+Rheumatoid Arthritis,fatigue
+Rheumatoid Arthritis,loss_of_appetite
+Turner Syndrome,short_stature
+Turner Syndrome,gonadal_dysgenesis
+Turner Syndrome,webbed_neck
+Turner Syndrome,lymphedema
+Sciatica,pain_radiating_from_the_lower_back_to_the_leg
+Endophthalmitis,eye_pain
+Endophthalmitis,redness
+Endophthalmitis,swelling
+Endophthalmitis,blurred_vision
+Endophthalmitis,decreased_vision
+Endophthalmitis,floaters_(dark_spots_or_cobwebs_in_the_vision)
+Endophthalmitis,increased_sensitivity_to_light_(photophobia)
+Endophthalmitis,discharge_from_the_eye
+Endophthalmitis,excessive_tearing
+Endophthalmitis,fever
+Myelodysplastic Syndrome,fatigue
+Myelodysplastic Syndrome,frequent_infections
+Myelodysplastic Syndrome,easy_bruising_or_bleeding
+Premature Ventricular Contractions (Pvcs),skipped_or_extra_heartbeats
+Premature Ventricular Contractions (Pvcs),palpitations
+Premature Ventricular Contractions (Pvcs),lightheadedness
+Ludwig'S Angina,severe_swelling_of_the_floor_of_the_mouth
+Ludwig'S Angina,fever
+Ludwig'S Angina,difficulty_swallowing
+Ludwig'S Angina,drooling
+Cryptococcosis,headache
+Cryptococcosis,fever
+Cryptococcosis,fatigue
+Cryptococcosis,cough
+Cryptococcosis,meningitis
+Cryptococcosis,pneumonia
+Diabetic Kidney Disease,high_blood_pressure
+Diabetic Kidney Disease,increased_need_to_urinate
+Diabetic Kidney Disease,swelling_in_the_legs_and_ankles
+Diabetic Kidney Disease,fatigue
+Diabetic Kidney Disease,nausea
+Diabetic Kidney Disease,loss_of_appetite
+Premenstrual Tension Syndrome,mood_swings
+Premenstrual Tension Syndrome,bloating
+Premenstrual Tension Syndrome,breast_tenderness
+Premenstrual Tension Syndrome,irritability
+Drug Abuse (Methamphetamine),increased_energy_and_alertness
+Drug Abuse (Methamphetamine),decreased_appetite
+Drug Abuse (Methamphetamine),rapid_heartbeat
+Urge Incontinence,sudden
+Urge Incontinence,intense_urge_to_urinate_followed_by_involuntary_urine_leakage
+Dengue Fever,high_fever
+Dengue Fever,severe_headache
+Dengue Fever,joint_and_muscle_pain
+Dengue Fever,rash
+Dengue Fever,nausea_or_vomiting
+Dengue Fever,bleeding_tendencies
+Lead Poisoning,fatigue
+Lead Poisoning,abdominal_pain
+Lead Poisoning,joint_pain
+Lead Poisoning,memory_loss_or_cognitive_difficulties
+Lead Poisoning,developmental_delays_(in_children)
+Lead Poisoning,anemia
+Actinic Keratosis,rough
+Actinic Keratosis,scaly_patches_on_the_skin
+Actinic Keratosis,usually_in_sun-exposed_areas
+Choledocholithiasis,abdominal_pain_(often_in_the_upper_right_quadrant)
+Choledocholithiasis,jaundice
+Choledocholithiasis,dark_urine
+Choledocholithiasis,pale_stools
+Choledocholithiasis,nausea
+Choledocholithiasis,vomiting
+Choledocholithiasis,endoscopic_retrograde_cholangiopancreatography_(ercp)_with_stone_removal
+Choledocholithiasis,sphincterotomy
+Choledocholithiasis,cholecystectomy
+Head And Neck Cancer,persistent_sore_throat
+Head And Neck Cancer,difficulty_swallowing
+Head And Neck Cancer,voice_changes
+Head And Neck Cancer,ear_pain
+Head And Neck Cancer,neck_mass
+Head And Neck Cancer,weight_loss
+Sjögren'S Syndrome,dry_mouth_and_eyes
+Sjögren'S Syndrome,fatigue
+Sjögren'S Syndrome,joint_pain
+Sjögren'S Syndrome,dry_skin
+Peritonitis,severe_abdominal_pain
+Peritonitis,tenderness
+Peritonitis,bloating
+Peritonitis,fever
+Peritonitis,nausea
+Peritonitis,vomiting
+Peritonitis,loss_of_appetite
+Peritonitis,increased_heart_rate
+Anemia Of Chronic Disease,fatigue
+Anemia Of Chronic Disease,weakness
+Anemia Of Chronic Disease,pale_skin
+Anemia Of Chronic Disease,shortness_of_breath
+Anemia Of Chronic Disease,decreased_exercise_tolerance
+Ovarian Torsion,sudden_and_severe_abdominal_or_pelvic_pain_on_one_side
+Ovarian Torsion,sharp_or_stabbing_pain
+Ovarian Torsion,nausea
+Ovarian Torsion,vomiting
+Ovarian Torsion,fever
+Ovarian Torsion,rapid_heartbeat
+Ovarian Torsion,abdominal_tenderness
+Ovarian Torsion,bloating
+Ovarian Torsion,swelling
+Ovarian Torsion,pain_during_intercourse
+Ovarian Torsion,abnormal_bleeding_or_spotting
+Sciatica,lower_back_pain
+Sciatica,leg_pain
+Sciatica,numbness_or_tingling
+Lupus,joint_pain
+Lupus,fatigue
+Lupus,skin_rashes
+Neonatal Jaundice,yellowing_of_the_skin_and_eyes
+Neonatal Jaundice,pale_stools
+Neonatal Jaundice,dark_urine
+Gastrointestinal Hemorrhage,abdominal_pain
+Gastrointestinal Hemorrhage,vomiting_blood
+Gastrointestinal Hemorrhage,bloody_or_black_stools
+Dislocation Of The Ankle,swelling
+Dislocation Of The Ankle,severe_pain
+Dislocation Of The Ankle,inability_to_bear_weight
+Vaginal Cyst,small_lump_or_swelling_in_the_vaginal_wall
+Vaginal Cyst,discomfort_or_pain_during_intercourse
+Orthorexia Nervosa,"obsessive_focus_on_""clean""_eating"
+Orthorexia Nervosa,healthy_food_choices
+Urinary Tract Infection (Uti),frequent_urination
+Urinary Tract Infection (Uti),burning_sensation_during_urination
+Urinary Tract Infection (Uti),cloudy_or_bloody_urine
+Urinary Tract Infection (Uti),pelvic_pain
+Placenta Previa,vaginal_bleeding
+Placenta Previa,painless_bleeding_in_the_third_trimester
+Acute Pancreatitis,severe_upper_abdominal_pain
+Acute Pancreatitis,nausea
+Acute Pancreatitis,vomiting
+Acute Pancreatitis,fever
+Acute Pancreatitis,rapid_pulse
+Acute Pancreatitis,swollen_and_tender_abdomen
+Acute Pancreatitis,jaundice
+Gum Disease,swollen
+Gum Disease,red
+Gum Disease,tender_gums
+Gum Disease,bleeding_gums
+Panic Attack,chest_pain
+Panic Attack,shortness_of_breath
+Panic Attack,palpitations
+Lice,itching_and_visible_presence_of_lice_or_nits_(eggs)_in_the_hair
+Pyloric Stenosis,persistent_hunger
+Pyloric Stenosis,weight_loss
+Pyloric Stenosis,dehydration
+Pyloric Stenosis,visible_peristalsis
+Pyloric Stenosis,palpable_mass
+Pyloric Stenosis,fussiness
+Pigmentary Glaucoma,blurred_vision
+Pigmentary Glaucoma,halos_around_lights
+Pigmentary Glaucoma,eye_pain
+Abscess,swelling
+Abscess,pain
+Abscess,redness
+Abscess,fever
+Abscess,pus_formation
+Myositis,muscle_weakness
+Myositis,pain
+Myositis,inflammation
+Von Willebrand Disease,easy_or_excessive_bruising
+Von Willebrand Disease,prolonged_or_excessive_bleeding_from_cuts_or_injuries
+Von Willebrand Disease,frequent_nosebleeds
+Von Willebrand Disease,heavy_or_prolonged_menstrual_periods
+Von Willebrand Disease,bleeding_gums
+Von Willebrand Disease,blood_in_urine_or_stool
+Gastroparesis,nausea
+Gastroparesis,vomiting
+Gastroparesis,early_satiety
+Gastroparesis,bloating
+Gastroparesis,abdominal_pain
+Gastroparesis,poor_appetite
+Chancroid,painful_ulcers_or_sores_on_the_genital_area
+Chancroid,swollen_lymph_nodes_in_the_groin
+Fungal Infection Of The Skin,rash
+Fungal Infection Of The Skin,itching
+Fungal Infection Of The Skin,redness
+Fungal Infection Of The Skin,peeling_skin
+Stimulant Use Disorder,increased_energy_and_alertness
+Stimulant Use Disorder,euphoria
+Stimulant Use Disorder,decreased_appetite
+Stimulant Use Disorder,increased_heart_rate_and_blood_pressure
+Stimulant Use Disorder,insomnia
+Stimulant Use Disorder,restlessness
+Stimulant Use Disorder,irritability
+Stimulant Use Disorder,paranoia
+Stimulant Use Disorder,psychosis_(in_severe_cases)
+Chronic Fatigue Syndrome,extreme_fatigue
+Chronic Fatigue Syndrome,cognitive_difficulties
+Chronic Fatigue Syndrome,unrefreshing_sleep
+Threatened Pregnancy,vaginal_bleeding
+Threatened Pregnancy,abdominal_cramps
+Threatened Pregnancy,pelvic_pain
+Chronic Glaucoma,gradual_vision_loss
+Chronic Glaucoma,peripheral_vision_impairment
+Chronic Glaucoma,eye_pain_or_discomfort
+Chronic Glaucoma,halos_around_lights
+Urticaria (Hives),raised
+Urticaria (Hives),itchy_welts_on_the_skin
+Vitreous Hemorrhage,floaters_in_vision
+Vitreous Hemorrhage,blurry_vision
+Vitreous Hemorrhage,eye_pain
+Binge Eating Disorder,recurrent_episodes_of_binge_eating_without_compensatory_behaviors
+Hypercholesterolemia,high_levels_of_cholesterol_in_the_blood
+Hypercholesterolemia,fatty_deposits_(xanthomas)_on_the_skin_or_tendons
+Hypercholesterolemia,chest_pain_or_angina
+Hypercholesterolemia,heart_attacks
+Hypercholesterolemia,strokes
+Stress Incontinence,unintentional_urine_leakage_during_physical_activity
+Labyrinthitis,vertigo
+Labyrinthitis,dizziness
+Labyrinthitis,nausea
+Labyrinthitis,hearing_loss
+Labyrinthitis,ear_pain
+Dysthymic Disorder,"persistent_depressive_symptoms_(low_mood,_lack_of_interest,_changes_in_sleep_and_appetite)"
+Dysthymic Disorder,lasting_for_at_least_two_years
+Ethylene Glycol Poisoning-1,nausea
+Ethylene Glycol Poisoning-1,vomiting
+Ethylene Glycol Poisoning-1,abdominal_pain
+Ethylene Glycol Poisoning-1,general_malaise
+Ethylene Glycol Poisoning-1,weakness
+Ethylene Glycol Poisoning-1,increased_thirst
+Ethylene Glycol Poisoning-1,frequent_urination
+Impulse Control Disorder,"impulsive_behaviors_(e.g.,_gambling,_stealing)"
+Impulse Control Disorder,difficulty_resisting_urges
+Intracranial Hemorrhage,severe_headache
+Intracranial Hemorrhage,nausea_or_vomiting
+Intracranial Hemorrhage,changes_in_vision
+Intracranial Hemorrhage,loss_of_consciousness
+Intracranial Hemorrhage,seizures
+Postpartum Depression,persistent_feelings_of_sadness
+Postpartum Depression,emptiness
+Postpartum Depression,or_hopelessness
+Postpartum Depression,frequent_crying
+Postpartum Depression,irritability
+Postpartum Depression,loss_of_interest_or_pleasure_in_activities
+Postpartum Depression,difficulty_bonding_with_the_baby
+Postpartum Depression,changes_in_appetite_or_sleep_patterns
+Postpartum Depression,overwhelming_fatigue
+Postpartum Depression,feelings_of_guilt_or_worthlessness
+Postpartum Depression,trouble_concentrating_or_making_decisions
+Postpartum Depression,thoughts_of_self-harm_or_harming_the_baby
+Injury To The Leg,pain
+Injury To The Leg,swelling
+Injury To The Leg,bruising
+Injury To The Leg,difficulty_walking
+Stroke,sudden_numbness_or_weakness_of_the_face
+Stroke,arm
+Stroke,or_leg_(typically_on_one_side_of_the_body)
+Stroke,confusion
+Stroke,trouble_speaking_or_understanding
+Stroke,severe_headache
+Huntington Disease,motor
+Huntington Disease,cognitive
+Huntington Disease,and_psychiatric_symptoms
+Mononucleosis,fatigue
+Mononucleosis,sore_throat
+Mononucleosis,swollen_lymph_nodes
+Hallucinogen Use Disorder,altered_perception_of_reality
+Hallucinogen Use Disorder,visual_or_auditory_hallucinations
+Hallucinogen Use Disorder,changes_in_sensory_experiences
+Hallucinogen Use Disorder,introspective_thoughts
+Hallucinogen Use Disorder,feelings_of_connection_or_disconnection
+Hallucinogen Use Disorder,anxiety_or_paranoia_(in_some_individuals)
+Hallucinogen Use Disorder,flashbacks_(in_some_individuals)
+Ependymoma,headaches
+Ependymoma,nausea
+Ependymoma,seizures
+Ependymoma,changes_in_coordination_or_balance
+Lymphoma,swollen_lymph_nodes
+Lymphoma,unexplained_weight_loss
+Lymphoma,fatigue
+Urinary Tract Infection (Uti),painful_urination
+Urinary Tract Infection (Uti),cloudy_urine
+Transient Ischemic Attack,sudden_onset_of_neurological_symptoms_that_resolve_within_24_hours
+Normal-Tension Glaucoma,gradual_loss_of_vision
+Normal-Tension Glaucoma,visual_field_defects
+Thyroid Disease,fatigue
+Thyroid Disease,weight_changes
+Thyroid Disease,mood_swings
+Thyroid Disease,dry_skin
+Bladder Cancer,blood_in_urine
+Bladder Cancer,frequent_urination
+Bladder Cancer,pelvic_pain
+Fracture Of The Arm,pain
+Fracture Of The Arm,swelling
+Fracture Of The Arm,deformity
+Fracture Of The Arm,limited_mobility_or_difficulty_moving_the_arm
+Fracture Of The Arm,bruising
+Mucocele,painless_swelling
+Mucocele,usually_on_the_lower_lip_or_floor_of_the_mouth
+Kidney Failure,decreased_urine_output
+Kidney Failure,fluid_retention
+Kidney Failure,fatigue
+Kidney Failure,shortness_of_breath
+Kidney Failure,nausea
+Kidney Failure,confusion
+Kidney Failure,chest_pain
+Kidney Failure,seizures
+Chagas Disease,fever
+Chagas Disease,fatigue
+Chagas Disease,body_aches
+Chagas Disease,heart_and_digestive_problems
+Leukemia,fatigue
+Leukemia,pale_skin
+Leukemia,frequent_infections
+Leukemia,easy_bleeding_or_bruising
+Vesicoureteral Reflux,frequent_urinary_tract_infections
+Vesicoureteral Reflux,urinary_urgency_or_frequency
+Vesicoureteral Reflux,bedwetting_(in_children)
+Vesicoureteral Reflux,high_blood_pressure_(in_severe_cases)
+Endometriosis,"pelvic_pain_(during_menstruation,_intercourse,_or_bowel_movements)"
+Endometriosis,heavy_menstrual_bleeding
+Psoriasis,red
+Psoriasis,scaly_patches_on_the_skin
+Psoriasis,itching
+Infection Of Open Wound,redness
+Infection Of Open Wound,swelling
+Infection Of Open Wound,warmth
+Infection Of Open Wound,pain_or_tenderness_at_the_wound_site
+Infection Of Open Wound,pus_or_drainage_from_the_wound
+Infection Of Open Wound,fever
+Infection Of Open Wound,malaise
+Anemia,fatigue
+Anemia,weakness
+Anemia,pale_skin
+Anemia,shortness_of_breath
+Spondylosis,neck_or_back_pain
+Spondylosis,stiffness
+Spondylosis,limited_range_of_motion
+Spondylosis,numbness_or_weakness_in_the_extremities
+Acute Otitis Media,ear_pain
+Acute Otitis Media,fever
+Acute Otitis Media,fluid_drainage_from_the_ear
+Acute Otitis Media,hearing_loss_or_muffled_hearing_in_the_affected_ear
+Fracture,pain
+Fracture,swelling
+Fracture,bruising
+Fracture,deformity
+Fracture,difficulty_moving
+Fracture,loss_of_function
+Round Ligament Pain,sharp_or_aching_pain_in_the_lower_abdomen_or_groin
+Autism,challenges_with_social_interaction
+Autism,communication_difficulties
+Autism,restricted_interests_or_repetitive_behaviors
+Pleomorphic Adenoma,painless_lump_or_swelling
+Pleomorphic Adenoma,facial_changes
+Otosclerosis,hearing_loss_(gradual_and_progressive)
+Otosclerosis,tinnitus_(ringing_in_the_ears)
+Otosclerosis,dizziness_or_balance_problems
+Bulimia Nervosa,recurrent_episodes_of_binge_eating_followed_by_purging_behaviors
+Poisoning Due To Analgesics,nausea
+Poisoning Due To Analgesics,vomiting
+Poisoning Due To Analgesics,abdominal_pain
+Poisoning Due To Analgesics,liver_or_kidney_damage
+Poisoning Due To Analgesics,dizziness
+Poisoning Due To Analgesics,confusion
+Poisoning Due To Analgesics,respiratory_distress
+Pseudohypoparathyroidism,hypocalcemia_(low_calcium_levels)
+Pseudohypoparathyroidism,tetany_(muscle_spasms)
+Pseudohypoparathyroidism,short_stature
+Pseudohypoparathyroidism,rounded_face
+Dermatitis Due To Sun Exposure,rash
+Dermatitis Due To Sun Exposure,blistering
+Anemia Due To Malignancy,fatigue
+Anemia Due To Malignancy,weakness
+Anemia Due To Malignancy,shortness_of_breath
+Anemia Due To Malignancy,pale_skin
+Hyperhidrosis,excessive_sweating_(beyond_what_is_necessary_for_temperature_regulation)
+Hyperhidrosis,"typically_in_specific_areas_(such_as_palms,_soles,_underarms)"
+Hyperhidrosis,may_interfere_with_daily_activities
+Otitis Media,ear_pain
+Otitis Media,fever
+Otitis Media,fluid_drainage_from_the_ear
+Benign Kidney Cyst,abdominal_or_flank_pain
+Benign Kidney Cyst,blood_in_urine
+Benign Kidney Cyst,frequent_urination
+Pain After An Operation,surgical_site_pain
+Pain After An Operation,discomfort
+Pain After An Operation,swelling
+Chronic Knee Pain,persistent_knee_pain
+Chronic Knee Pain,stiffness
+Chronic Knee Pain,swelling
+Chronic Knee Pain,limited_range_of_motion
+Volvulus,abdominal_pain
+Volvulus,nausea
+Volvulus,vomiting
+Volvulus,bloating
+Volvulus,constipation
+Volvulus,bloody_stool
+Scurvy,fatigue
+Scurvy,swollen_and_bleeding_gums
+Scurvy,joint_pain
+Urinary Stones (Kidney Stones),severe_abdominal_or_back_pain
+Urinary Stones (Kidney Stones),blood_in_urine
+Urinary Stones (Kidney Stones),frequent_urination
+Urinary Stones (Kidney Stones),pain_during_urination
+Injury To The Finger,pain
+Injury To The Finger,swelling
+Injury To The Finger,bruising
+Injury To The Finger,deformity
+Injury To The Finger,restricted_range_of_motion
+Injury To The Finger,difficulty_gripping_or_using_the_finger
+Retinal Detachment,floaters_(spots_or_cobweb-like_shapes_in_vision)
+Retinal Detachment,flashes_of_light
+Retinal Detachment,curtain-like_shadow_over_vision
+Retinal Detachment,sudden_vision_loss
+Chronic Rheumatic Fever,joint_pain
+Chronic Rheumatic Fever,fever
+Chronic Rheumatic Fever,rash
+Chronic Rheumatic Fever,heart_inflammation
+Acute Bronchospasm,wheezing
+Acute Bronchospasm,shortness_of_breath
+Acute Bronchospasm,chest_tightness
+Vulvodynia,persistent_pain_or_discomfort_in_the_vulva
+Vulvodynia,burning
+Vulvodynia,stinging
+Vulvodynia,rawness
+Vulvodynia,itching
+Other Specified Feeding Or Eating Disorder (Osfed),symptoms_that_do_not_meet_the_full_criteria_for_a_specific_eating_disorder
+Anemia Due To Chronic Kidney Disease,fatigue
+Anemia Due To Chronic Kidney Disease,weakness
+Anemia Due To Chronic Kidney Disease,pale_skin
+Pemphigus,painful_blisters_on_the_skin_and_mucous_membranes
+Syphilis,primary_stage:_painless_sores_(chancre)_at_the_site_of_infection
+Syphilis,secondary_stage:_skin_rash
+Syphilis,fever
+Syphilis,swollen_lymph_nodes
+Syphilis,sore_throat
+Syphilis,latent_stage:_no_symptoms
+Syphilis,tertiary_stage:_severe_complications_affecting_the_heart
+Syphilis,brain
+Syphilis,and_other_organs
+Omphalitis,redness
+Omphalitis,swelling
+Omphalitis,discharge
+Omphalitis,foul_odor_around_the_umbilical_area
+Idiopathic Nonmenstrual Bleeding,abnormal_vaginal_bleeding_outside_of_the_menstrual_period
+Idiopathic Nonmenstrual Bleeding,unpredictable_bleeding_episodes
+Idiopathic Nonmenstrual Bleeding,bleeding_after_sexual_intercourse
+Idiopathic Nonmenstrual Bleeding,bleeding_after_menopause
+Idiopathic Nonmenstrual Bleeding,spotting_or_light_bleeding_between_periods
+Idiopathic Nonmenstrual Bleeding,prolonged_or_heavy_bleeding
+Myofascial Pain Syndrome,localized_muscle_pain
+Myofascial Pain Syndrome,trigger_points
+Vocal Cord Polyp,hoarseness
+Vocal Cord Polyp,vocal_changes
+Vocal Cord Polyp,vocal_fatigue
+Rotator Cuff Injury,shoulder_pain
+Rotator Cuff Injury,weakness_or_loss_of_strength
+Rotator Cuff Injury,limited_range_of_motion
+Rotator Cuff Injury,shoulder_stiffness
+Fibromyalgia,widespread_musculoskeletal_pain
+Fibromyalgia,fatigue
+Fibromyalgia,sleep_disturbances
+Fibromyalgia,cognitive_difficulties_(fibro_fog)
+Fibromyalgia,mood_changes
+Hypercalcemia,fatigue
+Hypercalcemia,nausea
+Hypercalcemia,excessive_thirst
+Hypercalcemia,kidney_stones
+Secondary Glaucoma,varies_depending_on_the_underlying_cause
+Drug Reaction,rash
+Drug Reaction,swelling
+Drug Reaction,fever
+Drug Reaction,respiratory_symptoms
+Acute Sinusitis,facial_pain_or_pressure
+Acute Sinusitis,nasal_congestion
+Acute Sinusitis,thick_nasal_discharge
+Acute Sinusitis,post-nasal_drip
+Acute Sinusitis,cough
+Acute Sinusitis,headache
+Acute Sinusitis,fatigue
+Acute Sinusitis,fever_(in_some_cases)
+Polycystic Ovarian Syndrome,irregular_periods
+Polycystic Ovarian Syndrome,excessive_hair_growth
+Polycystic Ovarian Syndrome,acne
+Polycystic Ovarian Syndrome,weight_gain
+Polycystic Ovarian Syndrome,ovarian_cysts
+Complex Regional Pain Syndrome (Crps),severe_and_persistent_pain
+Complex Regional Pain Syndrome (Crps),changes_in_skin_color_or_temperature
+Complex Regional Pain Syndrome (Crps),stiffness
+Optic Neuritis,vision_loss_or_blurry_vision
+Optic Neuritis,eye_pain_with_eye_movement
+Optic Neuritis,color_vision_impairment
+Optic Neuritis,flashing_lights_or_floaters
+Adrenal Cancer,abdominal_or_back_pain
+Adrenal Cancer,unexplained_weight_loss
+Adrenal Cancer,hormonal_imbalances
+Intracranial Abscess,headache
+Intracranial Abscess,fever
+Intracranial Abscess,neurological_deficits
+Adenoid Cystic Carcinoma,lump
+Adenoid Cystic Carcinoma,swelling
+Adenoid Cystic Carcinoma,facial_numbness
+Adenoid Cystic Carcinoma,tingling
+Fracture Of The Patella,severe_pain
+Fracture Of The Patella,swelling
+Fracture Of The Patella,bruising
+Fracture Of The Patella,difficulty_straightening_or_bending_the_knee
+Fracture Of The Patella,deformity
+Restless Leg Syndrome,uncomfortable_sensation_in_the_legs
+Restless Leg Syndrome,usually_in_the_evening_or_at_night
+Restless Leg Syndrome,urge_to_move_legs_for_relief
+Cold Sore,small
+Cold Sore,painful_blisters_on_the_lips_or_around_the_mouth
+Chronic Kidney Disease,fatigue
+Chronic Kidney Disease,swelling_of_the_legs_or_ankles
+Chronic Kidney Disease,decreased_appetite
+Chronic Kidney Disease,difficulty_concentrating
+Chronic Kidney Disease,increased_urination_or_urine_changes
+Chronic Kidney Disease,blood_in_urine
+Chronic Kidney Disease,high_blood_pressure
+Goiter,enlarged_thyroid_gland_in_the_neck
+Goiter,swelling_or_visible_protrusion
+Goiter,difficulty_swallowing_or_breathing
+Type 1 Diabetes,frequent_urination
+Type 1 Diabetes,increased_thirst
+Type 1 Diabetes,weight_loss
+Dislocation Of The Elbow,severe_pain
+Dislocation Of The Elbow,visible_deformity
+Dislocation Of The Elbow,swelling
+Dislocation Of The Elbow,inability_to_move_the_elbow
+Dislocation Of The Elbow,numbness_or_tingling_in_the_hand/arm
+Rabies,"flu-like_symptoms_(fever,_headache,_fatigue)"
+Rabies,anxiety
+Rabies,confusion
+Rabies,hallucinations
+Rabies,difficulty_swallowing
+Contact Dermatitis,itchy
+Contact Dermatitis,red_rash_caused_by_contact_with_irritants_or_allergens
+Hemophilia,excessive_bleeding_and_bruising
+Hemophilia,prolonged_bleeding_from_wounds_or_after_dental_work_or_surgery
+Hemophilia,spontaneous_bleeding_in_joints_or_muscles
+Open Wound From Surgical Incision,redness
+Open Wound From Surgical Incision,swelling
+Open Wound From Surgical Incision,discharge_from_the_wound
+Chronic Migraine,recurrent
+Chronic Migraine,disabling_migraines
+Hyperkalemia,muscle_weakness_or_fatigue
+Hyperkalemia,irregular_heartbeat_or_palpitations
+Hyperkalemia,numbness_or_tingling
+Hyperkalemia,nausea_or_vomiting
+Bipolar Disorder,mood_swings
+Bipolar Disorder,manic_episodes
+Bipolar Disorder,depressive_episodes
+Sedatives Poisoning,drowsiness
+Sedatives Poisoning,confusion
+Sedatives Poisoning,slowed_breathing
+Migraine,sensitivity_to_light
+Plantar Fasciitis,heel_pain
+Plantar Fasciitis,tenderness
+Plantar Fasciitis,difficulty_walking
+Priapism,persistent
+Priapism,painful_erection
+Gestational Hypertension,high_blood_pressure_without_proteinuria_(preeclampsia)
+Pyelonephritis,fever
+Pyelonephritis,chills
+Pyelonephritis,back_or_flank_pain
+Pyelonephritis,frequent_urination
+Drug Abuse (Cocaine),euphoria
+Drug Abuse (Cocaine),increased_energy
+Drug Abuse (Cocaine),dilated_pupils
+Drug Abuse (Cocaine),rapid_heart_rate
+Drug Abuse (Cocaine),high_blood_pressure
+Drug Abuse (Cocaine),risk_of_heart_attack_or_stroke
+Gout,intense_joint_pain
+Gout,swelling
+Gout,redness
+Narcolepsy,excessive_daytime_sleepiness
+Narcolepsy,sudden_loss_of_muscle_tone_(cataplexy)
+Submandibular Stones,swelling
+Submandibular Stones,pain
+Submandibular Stones,dry_mouth
+Submandibular Stones,bad_taste
+Dental Caries,toothache
+Dental Caries,tooth_sensitivity
+Dental Caries,visible_pits_or_holes_in_the_teeth
+Dental Caries,dark_spots_on_the_teeth
+Dental Caries,bad_breath
+Vitamin B12 Deficiency,fatigue
+Vitamin B12 Deficiency,weakness
+Vitamin B12 Deficiency,pale_skin
+Vitamin B12 Deficiency,shortness_of_breath
+Vitamin B12 Deficiency,tingling_or_numbness_in_the_hands_and_feet
+Vitamin B12 Deficiency,balance_problems
+Vitamin B12 Deficiency,sore_tongue
+Testicular Cancer,lump_or_swelling_in_the_testicles
+Testicular Cancer,pain_or_discomfort
+Testicular Cancer,changes_in_testicular_size_or_shape
+Peyronie Disease,curvature_of_the_penis
+Peyronie Disease,pain_during_erections
+Hepatitis Due To A Toxin,fatigue
+Hepatitis Due To A Toxin,jaundice
+Hepatitis Due To A Toxin,abdominal_pain
+Hepatitis Due To A Toxin,nausea
+Hepatitis Due To A Toxin,vomiting
+Foreign Body In The Throat,sensation_of_a_foreign_object_stuck_in_the_throat
+Foreign Body In The Throat,difficulty_swallowing_or_speaking
+Stenosis Of The Tear Duct,excessive_tearing
+Stenosis Of The Tear Duct,eye_discharge
+Stenosis Of The Tear Duct,recurrent_eye_infections
+Lateral Epicondylitis (Tennis Elbow),pain_or_tenderness_on_the_outer_side_of_the_elbow
+Lateral Epicondylitis (Tennis Elbow),weak_grip_strength
+Lateral Epicondylitis (Tennis Elbow),difficulty_with_forearm_movements
+Attention Deficit Hyperactivity Disorder (Adhd),inattention
+Attention Deficit Hyperactivity Disorder (Adhd),hyperactivity
+Attention Deficit Hyperactivity Disorder (Adhd),impulsivity
+Tuberous Sclerosis,benign_tumors_in_various_organs
+Tuberous Sclerosis,seizures
+Tuberous Sclerosis,developmental_delays
+Tuberous Sclerosis,skin_abnormalities
+Pulmonic Valve Disease,fatigue
+Pulmonic Valve Disease,shortness_of_breath
+Pulmonic Valve Disease,chest_pain_or_discomfort
+Pulmonic Valve Disease,heart_palpitations
+Pulmonic Valve Disease,fainting_or_lightheadedness
+Pulmonic Valve Disease,swollen_legs_or_ankles
+Pelvic Organ Prolapse,pelvic_pressure_or_heaviness
+Pelvic Organ Prolapse,urinary_incontinence
+Pelvic Organ Prolapse,bowel_movement_difficulties
+Pelvic Organ Prolapse,discomfort_or_pain_during_intercourse
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",sedation
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",relaxation
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",reduced_anxiety
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",drowsiness
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",poor_coordination
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder",memory_impairment
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder","withdrawal_symptoms_(such_as_rebound_anxiety,_insomnia,_tremors)_when_attempting_to_stop_or_reduce_use"
+"Sedative, Hypnotic, Or Anxiolytic Use Disorder","continued_use_despite_negative_consequences_(such_as_relationship_problems,_health_risks)"
+Atrial Fibrillation,irregular_or_rapid_heartbeat
+Atrial Fibrillation,palpitations
+Atrial Fibrillation,shortness_of_breath
+Atrial Fibrillation,chest_pain_or_discomfort
+Atrial Fibrillation,dizziness_or_lightheadedness
+Atrial Fibrillation,fatigue
+Asthma,recurrent_episodes_of_wheezing
+Asthma,shortness_of_breath
+Asthma,chest_tightness
+Asthma,coughing
+Asthma,especially_at_night_or_in_response_to_triggers_such_as_allergens_or_exercise
+Edward Syndrome,developmental_delays
+Edward Syndrome,intellectual_disability
+Edward Syndrome,"distinct_facial_features_(small_jaw,_low-set_ears)"
+Edward Syndrome,heart_defects
+West Nile Virus,fever
+West Nile Virus,headache
+West Nile Virus,body_aches
+West Nile Virus,rash
+Obesity,excessive_body_weight
+Obesity,increased_risk_of_chronic_conditions
+Hypertension,blurred_vision
+Sialolithiasis,swelling
+Sialolithiasis,pain
+Sialolithiasis,tenderness
+Sialolithiasis,difficulty_eating
+Hyperopia,difficulty_seeing_objects_up_close
+Hyperopia,blurred_vision_when_focusing_on_near_objects
+Liver Cancer,abdominal_pain
+Liver Cancer,jaundice_(yellowing_of_the_skin_and_eyes)
+Liver Cancer,unexplained_weight_loss
+Liver Cancer,loss_of_appetite
+Liver Cancer,fatigue
+Liver Cancer,nausea
+Liver Cancer,vomiting
+Chalazion,painful
+Chalazion,red_lump_or_swelling_on_the_eyelid
+Chalazion,usually_on_the_upper_eyelid
+Chalazion,sensitivity_to_light
+Chalazion,blurred_vision_(if_the_chalazion_affects_the_line_of_sight)
+Chalazion,mild_discomfort
+Chalazion,tenderness
+Chalazion,localized_inflammation_and_swelling
+Hypocalcemia,numbness_or_tingling_in_fingers_or_around_the_mouth
+Hypocalcemia,muscle_cramps
+Viral Warts,small
+Viral Warts,rough_growths_on_the_skin_or_mucous_membranes
+Viral Warts,typically_painless
+Viral Warts,may_appear_in_clusters_or_as_single_lesions
+Spondylitis,chronic_back_pain_and_stiffness
+Spondylitis,especially_in_the_morning_or_after_periods_of_inactivity
+Spondylitis,limited_range_of_motion_in_the_spine
+Spondylitis,fatigue
+Spondylitis,"inflammation_and_pain_in_other_joints_(such_as_hips,_shoulders,_knees)"
+Spondylitis,discomfort_or_pain_in_the_neck
+Spondylitis,difficulty_maintaining_proper_posture
+Spondylitis,tenderness_or_swelling_in_affected_areas
+Spondylitis,tingling_or_numbness_in_extremities_in_severe_cases

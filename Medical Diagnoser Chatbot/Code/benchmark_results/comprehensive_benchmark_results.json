@@ -1,0 +1,72 @@
+{
+  "mental_vs_physical": {
+    "task": "mental_vs_physical",
+    "num_samples": 500,
+    "current_chatbot": {
+      "accuracy": 0.998,
+      "precision": 0.9980040983606558,
+      "recall": 0.998,
+      "f1_score": 0.9979610256410257
+    },
+    "baseline": {
+      "accuracy": 0.522,
+      "precision": 0.9753412698412699,
+      "recall": 0.522,
+      "f1_score": 0.659835297137723
+    },
+    "improvement": {
+      "accuracy_diff": 0.476,
+      "precision_diff": 0.022662828519385947,
+      "recall_diff": 0.476,
+      "f1_diff": 0.3381257285033027,
+      "accuracy_improvement_pct": 91.18773946360153
+    }
+  },
+  "mental_subtype": {
+    "task": "mental_subtype",
+    "num_samples": 691,
+    "unknown_predictions_chatbot": 309,
+    "unknown_predictions_baseline": 421,
+    "current_chatbot": {
+      "accuracy": 0.8668596237337193,
+      "precision": 0.9001013739169356,
+      "recall": 0.8668596237337193,
+      "f1_score": 0.8737871597702215
+    },
+    "baseline": {
+      "accuracy": 0.5803183791606368,
+      "precision": 0.8152054573173129,
+      "recall": 0.5803183791606368,
+      "f1_score": 0.6713656226717996
+    },
+    "improvement": {
+      "accuracy_diff": 0.2865412445730825,
+      "precision_diff": 0.0848959165996227,
+      "recall_diff": 0.2865412445730825,
+      "f1_diff": 0.20242153709842192,
+      "accuracy_improvement_pct": 49.37655860349127
+    }
+  },
+  "disease_matching": {
+    "task": "disease_matching",
+    "num_test_cases": 100,
+    "current_chatbot": {
+      "top1_accuracy": 0.08,
+      "top3_accuracy": 0.18,
+      "top1_correct": 8,
+      "top3_correct": 18
+    },
+    "baseline": {
+      "top1_accuracy": 0.31,
+      "top3_accuracy": 0.47,
+      "top1_correct": 31,
+      "top3_correct": 47
+    },
+    "improvement": {
+      "top1_accuracy_diff": -0.22999999999999998,
+      "top3_accuracy_diff": -0.29,
+      "top1_improvement_pct": -74.19354838709677,
+      "top3_improvement_pct": -61.702127659574465
+    }
+  }
+}

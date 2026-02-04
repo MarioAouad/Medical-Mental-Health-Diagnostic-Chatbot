@@ -1,0 +1,163 @@
+disease_name,prec_idx,precaution
+Drug Reaction,Precaution_1,stop irritation
+Malaria,Precaution_1,Consult nearest hospital
+Allergy,Precaution_1,apply calamine
+Hypothyroidism,Precaution_1,reduce stress
+Psoriasis,Precaution_1,wash hands with warm soapy water
+GERD,Precaution_1,avoid fatty spicy food
+Chronic Cholestasis,Precaution_1,cold baths
+Hepatitis A,Precaution_1,Consult nearest hospital
+Osteoarthritis,Precaution_1,acetaminophen
+(Vertigo) Paroymsal Positional Vertigo,Precaution_1,lie down
+Hypoglycemia,Precaution_1,lie down on side
+Acne,Precaution_1,bath twice
+Diabetes,Precaution_1,have balanced diet
+Impetigo,Precaution_1,soak affected area in warm water
+Hypertension,Precaution_1,meditation
+Peptic ulcer disease,Precaution_1,avoid fatty spicy food
+Hemorrhoids,Precaution_1,avoid fatty spicy food
+Common cold,Precaution_1,drink vitamin c rich drinks
+Chickenpox,Precaution_1,use neem in bathing
+Cervical Spondylosis,Precaution_1,use heating pad or cold pack
+Hyperthyroidism,Precaution_1,eat healthy
+Urinary Tract Infection,Precaution_1,drink plenty of water
+Varicose Veins,Precaution_1,lie down flat and raise the leg high
+AIDS,Precaution_1,avoid open cuts
+Intracerebral hemorrhage,Precaution_1,massage
+Typhoid fever,Precaution_1,eat high calorie vegitables
+Hepatitis B,Precaution_1,consult nearest hospital
+Fungal Infection,Precaution_1,bath twice
+Hepatitis C,Precaution_1,Consult nearest hospital
+Migraine,Precaution_1,meditation
+Asthma,Precaution_1,switch to loose cloothing
+Alcoholic Hepatitis,Precaution_1,stop alcohol consumption
+Jaundice,Precaution_1,drink plenty of water
+Hepatitis E,Precaution_1,stop alcohol consumption
+Dengue,Precaution_1,drink papaya leaf juice
+Hepatitis D,Precaution_1,consult doctor
+Myocardial infarction,Precaution_1,call ambulance
+Pneumonia,Precaution_1,consult doctor
+Arthritis,Precaution_1,exercise
+Gastroenteritis,Precaution_1,stop eating solid food for while
+Tuberculosis,Precaution_1,cover mouth
+Drug Reaction,Precaution_2,consult nearest hospital
+Malaria,Precaution_2,avoid oily food
+Allergy,Precaution_2,cover area with bandage
+Hypothyroidism,Precaution_2,exercise
+Psoriasis,Precaution_2,stop bleeding using pressure
+GERD,Precaution_2,avoid lying down after eating
+Chronic Cholestasis,Precaution_2,anti itch medicine
+Hepatitis A,Precaution_2,wash hands through
+Osteoarthritis,Precaution_2,consult nearest hospital
+(Vertigo) Paroymsal Positional Vertigo,Precaution_2,avoid sudden change in body
+Hypoglycemia,Precaution_2,check in pulse
+Acne,Precaution_2,avoid fatty spicy food
+Diabetes,Precaution_2,exercise
+Impetigo,Precaution_2,use antibiotics
+Hypertension,Precaution_2,salt baths
+Peptic ulcer disease,Precaution_2,consume probiotic food
+Hemorrhoids,Precaution_2,consume witch hazel
+Common cold,Precaution_2,take vapour
+Chickenpox,Precaution_2,consume neem leaves
+Cervical Spondylosis,Precaution_2,exercise
+Hyperthyroidism,Precaution_2,massage
+Urinary Tract Infection,Precaution_2,increase vitamin c intake
+Varicose Veins,Precaution_2,use oinments
+AIDS,Precaution_2,wear ppe if possible
+Intracerebral hemorrhage,Precaution_2,eat healthy
+Typhoid fever,Precaution_2,antiboitic therapy
+Hepatitis B,Precaution_2,vaccination
+Fungal Infection,Precaution_2,use detol or neem in bathing water
+Hepatitis C,Precaution_2,vaccination
+Migraine,Precaution_2,reduce stress
+Asthma,Precaution_2,take deep breaths
+Alcoholic Hepatitis,Precaution_2,consult doctor
+Jaundice,Precaution_2,consume milk thistle
+Hepatitis E,Precaution_2,rest
+Dengue,Precaution_2,avoid fatty spicy food
+Hepatitis D,Precaution_2,medication
+Myocardial infarction,Precaution_2,chew or swallow asprin
+Pneumonia,Precaution_2,medication
+Arthritis,Precaution_2,use hot and cold therapy
+Gastroenteritis,Precaution_2,try taking small sips of water
+Tuberculosis,Precaution_2,consult doctor
+Drug Reaction,Precaution_3,stop taking drug
+Malaria,Precaution_3,avoid non veg food
+Hypothyroidism,Precaution_3,eat healthy
+Psoriasis,Precaution_3,consult doctor
+GERD,Precaution_3,maintain healthy weight
+Chronic Cholestasis,Precaution_3,consult doctor
+Hepatitis A,Precaution_3,avoid fatty spicy food
+Osteoarthritis,Precaution_3,follow up
+(Vertigo) Paroymsal Positional Vertigo,Precaution_3,avoid abrupt head movment
+Hypoglycemia,Precaution_3,drink sugary drinks
+Acne,Precaution_3,drink plenty of water
+Diabetes,Precaution_3,consult doctor
+Impetigo,Precaution_3,remove scabs with wet compressed cloth
+Hypertension,Precaution_3,reduce stress
+Peptic ulcer disease,Precaution_3,eliminate milk
+Hemorrhoids,Precaution_3,warm bath with epsom salt
+Common cold,Precaution_3,avoid cold food
+Chickenpox,Precaution_3,take vaccine
+Cervical Spondylosis,Precaution_3,take otc pain reliver
+Hyperthyroidism,Precaution_3,use lemon balm
+Urinary Tract Infection,Precaution_3,drink cranberry juice
+Varicose Veins,Precaution_3,use vein compression
+AIDS,Precaution_3,consult doctor
+Intracerebral hemorrhage,Precaution_3,exercise
+Typhoid fever,Precaution_3,consult doctor
+Hepatitis B,Precaution_3,eat healthy
+Fungal Infection,Precaution_3,keep infected area dry
+Hepatitis C,Precaution_3,eat healthy
+Migraine,Precaution_3,use poloroid glasses in sun
+Asthma,Precaution_3,get away from trigger
+Alcoholic Hepatitis,Precaution_3,medication
+Jaundice,Precaution_3,eat fruits and high fiberous food
+Hepatitis E,Precaution_3,consult doctor
+Dengue,Precaution_3,keep mosquitos away
+Hepatitis D,Precaution_3,eat healthy
+Myocardial infarction,Precaution_3,keep calm
+Pneumonia,Precaution_3,rest
+Arthritis,Precaution_3,try acupuncture
+Gastroenteritis,Precaution_3,rest
+Tuberculosis,Precaution_3,medication
+Drug Reaction,Precaution_4,follow up
+Malaria,Precaution_4,keep mosquitos out
+Allergy,Precaution_4,use ice to compress itching
+Hypothyroidism,Precaution_4,get proper sleep
+Psoriasis,Precaution_4,salt baths
+GERD,Precaution_4,exercise
+Chronic Cholestasis,Precaution_4,eat healthy
+Hepatitis A,Precaution_4,medication
+Osteoarthritis,Precaution_4,salt baths
+(Vertigo) Paroymsal Positional Vertigo,Precaution_4,relax
+Hypoglycemia,Precaution_4,consult doctor
+Acne,Precaution_4,avoid too many products
+Diabetes,Precaution_4,follow up
+Impetigo,Precaution_4,consult doctor
+Hypertension,Precaution_4,get proper sleep
+Peptic ulcer disease,Precaution_4,limit alcohol
+Hemorrhoids,Precaution_4,consume alovera juice
+Common cold,Precaution_4,keep fever in check
+Chickenpox,Precaution_4,avoid public places
+Cervical Spondylosis,Precaution_4,consult doctor
+Hyperthyroidism,Precaution_4,take radioactive iodine treatment
+Urinary Tract Infection,Precaution_4,take probiotics
+Varicose Veins,Precaution_4,dont stand still for long
+AIDS,Precaution_4,follow up
+Intracerebral hemorrhage,Precaution_4,consult doctor
+Typhoid fever,Precaution_4,medication
+Hepatitis B,Precaution_4,medication
+Fungal Infection,Precaution_4,use clean cloths
+Hepatitis C,Precaution_4,medication
+Migraine,Precaution_4,consult doctor
+Asthma,Precaution_4,seek help
+Alcoholic Hepatitis,Precaution_4,follow up
+Jaundice,Precaution_4,medication
+Hepatitis E,Precaution_4,medication
+Dengue,Precaution_4,keep hydrated
+Hepatitis D,Precaution_4,follow up
+Pneumonia,Precaution_4,follow up
+Arthritis,Precaution_4,massage
+Gastroenteritis,Precaution_4,ease back into eating
+Tuberculosis,Precaution_4,rest
